@@ -300,7 +300,7 @@
     "category": "Física",
     "description_pt": "Mostra as fontes do som e as características das ondas sonoras com osciloscópios e diagramas animados.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/SoundWavesAn/SoundWavesAn.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/soundwavesan.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/SoundWavesAn",
@@ -311,7 +311,10 @@
     "thumbnail_url": "https://archive.org/services/img/SoundWavesAn",
     "source": "Internet Archive",
     "source_id": "SoundWavesAn",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/soundwavesan.pt.vtt",
+    "subtitle_en_url": "subs/soundwavesan.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Nature of Sound",
@@ -1638,7 +1641,7 @@
     "category": "História",
     "description_pt": "Revisita a exposição de São Francisco de 1915 com imagens de arquivo e narração.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/PanamaPa1940/PanamaPa1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/panamapa1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/PanamaPa1940",
@@ -1649,7 +1652,10 @@
     "thumbnail_url": "https://archive.org/services/img/PanamaPa1940",
     "source": "Internet Archive",
     "source_id": "PanamaPa1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/panamapa1940.pt.vtt",
+    "subtitle_en_url": "subs/panamapa1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "One Hundred Crowded Years",
@@ -2803,7 +2809,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Apresenta as causas e o tratamento da tuberculose e a doença como fenômeno social.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Tubercul1955/Tubercul1955.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/tubercul1955.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Tubercul1955",
@@ -2814,7 +2820,10 @@
     "thumbnail_url": "https://archive.org/services/img/Tubercul1955",
     "source": "Internet Archive",
     "source_id": "Tubercul1955",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/tubercul1955.pt.vtt",
+    "subtitle_en_url": "subs/tubercul1955.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "How the Ear Functions",
@@ -2957,7 +2966,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Animação do Serviço de Saúde Pública dos EUA, vencedora do Oscar, sobre saúde pública e prevenção de doenças.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-so-much-for-so-little-webm.pt.vtt",
     "license": "Domínio público (PD-USGov-PHS)",
     "license_basis": "Wikimedia Commons: {{PD-USGov-PHS}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:So_Much_for_So_Little.webm",
@@ -2968,7 +2977,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/So_Much_for_So_Little.webm/330px-So_Much_for_So_Little.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:So Much for So Little.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-so-much-for-so-little-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-so-much-for-so-little-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Work of the Public Health Service",
@@ -5968,7 +5980,7 @@
     "category": "Florestas",
     "description_pt": "Rangers florestais no trabalho e pessoas envolvidas em colheita, processamento e distribuição de produtos florestais.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Forestry1946/Forestry1946.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/forestry1946.pt.vtt",
     "license": "Domínio público (USDA Forest Service / NPS / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pelo USDA Forest Service / NPS / NASA, sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/Forestry1946",
@@ -5980,7 +5992,10 @@
     "source": "Internet Archive",
     "source_id": "Forestry1946",
     "link_check": "200 OK",
-    "creator": "Holmes (Burton) Films"
+    "creator": "Holmes (Burton) Films",
+    "subtitle_pt_url": "subs/forestry1946.pt.vtt",
+    "subtitle_en_url": "subs/forestry1946.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Little Smokey: The True Story of America's Forest Fire Preventin' Bear",
