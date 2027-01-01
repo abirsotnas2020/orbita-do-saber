@@ -55,13 +55,22 @@ function idiomaLongo(x) {
   if (/mudo/i.test(l)) return "Mudo";
   return "Inglês";
 }
+function temLegendaPT(x) { return !!(x && x.subtitle_pt_url); }
+function emPortugues(x) { return /portugu/i.test(String(x.language || "")) || temLegendaPT(x); }
+function selosHtml(x) {
+  var lg = idioma(x);
+  var out = '<span class="selo ' + lg[1] + '">' + lg[0] + '</span>';
+  if (temLegendaPT(x) && lg[1] !== "portugues") out += '<span class="selo legenda">Legenda PT</span>';
+  return out;
+}
 function legendas(x) {
+  if (temLegendaPT(x)) return 'Legendas em português (<a href="' + esc(x.subtitle_pt_url) + '" target="_blank" rel="noopener noreferrer">arquivo .vtt</a>)';
   var s = String(x.subtitles || "");
   var m = s.match(/https?:\/\/\S+/);
   if (/autom[aá]ticas em ingl[eê]s/i.test(s) && m) return 'Legendas automáticas em inglês (<a href="' + esc(m[0]) + '" target="_blank" rel="noopener noreferrer">arquivo .srt</a>)';
   if (/portugu/i.test(x.language || "")) return "Narração em português";
   if (/mudo/i.test(x.language || "")) return "Cartelas no próprio filme";
-  return "Sem legendas em português";
+  return "Legenda PT em processamento";
 }
 function duracaoLonga(x) {
   var s = Number(x.duration_seconds) || 0;
