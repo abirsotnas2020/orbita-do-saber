@@ -99,7 +99,7 @@
     "category": "Química",
     "description_pt": "Filme educativo sobre a natureza do fogo, seus benefícios e seus perigos.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Fire1946/Fire1946.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/fire1946.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Fire1946",
@@ -110,7 +110,10 @@
     "thumbnail_url": "https://archive.org/services/img/Fire1946",
     "source": "Internet Archive",
     "source_id": "Fire1946",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/fire1946.pt.vtt",
+    "subtitle_en_url": "subs/fire1946.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Inside Story of Modern Gasoline",
@@ -1531,7 +1534,7 @@
     "category": "História",
     "description_pt": "Acompanha a jornada de uma família pioneira de Illinois até as planícies do Meio-Oeste.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Pioneers1942/Pioneers1942.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/pioneers1942.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Pioneers1942",
@@ -1542,7 +1545,10 @@
     "thumbnail_url": "https://archive.org/services/img/Pioneers1942",
     "source": "Internet Archive",
     "source_id": "Pioneers1942",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/pioneers1942.pt.vtt",
+    "subtitle_en_url": "subs/pioneers1942.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "A Trip Down Market Street Before the Fire",
@@ -2077,7 +2083,7 @@
     "category": "Geopolítica",
     "description_pt": "Revê a história da imigração para os Estados Unidos até a lei restritiva de 1924 e os motivos econômicos, políticos e religiosos dos imigrantes.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Immigrat1946/Immigrat1946.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/immigrat1946.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Immigrat1946",
@@ -2088,7 +2094,10 @@
     "thumbnail_url": "https://archive.org/services/img/Immigrat1946",
     "source": "Internet Archive",
     "source_id": "Immigrat1946",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/immigrat1946.pt.vtt",
+    "subtitle_en_url": "subs/immigrat1946.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Powers of Congress",
@@ -5744,7 +5753,7 @@
     "category": "Desertos",
     "description_pt": " Passeio ferroviário pelo estado de Utah, parando em muitas atrações naturais e em Salt Lake City. Mostra Arches National Monument e os recursos minerais de Utah, incluindo carvão e cobre. Diretor: Carlton T. Sills.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/DesertEm1948/DesertEm1948.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/desertem1948.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/DesertEm1948",
@@ -5756,7 +5765,10 @@
     "source": "Internet Archive",
     "source_id": "DesertEm1948",
     "link_check": "200 OK",
-    "creator": "New Universal Pictures Commercial Department"
+    "creator": "New Universal Pictures Commercial Department",
+    "subtitle_pt_url": "subs/desertem1948.pt.vtt",
+    "subtitle_en_url": "subs/desertem1948.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Navajo Canyon Country",
@@ -5816,7 +5828,7 @@
     "category": "Desertos",
     "description_pt": " Passeio ferroviário pelo estado de Utah, parando em muitas atrações naturais e em Salt Lake City. Mostra Great Salt Lake, Ogden, Salt Lake City, e visita marcos do assentamento mórmon. Diretor: Carlton T. Sills.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/DesertEm1948_3/DesertEm1948_3.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/desertem1948-3.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/DesertEm1948_3",
@@ -5828,7 +5840,10 @@
     "source": "Internet Archive",
     "source_id": "DesertEm1948_3",
     "link_check": "200 OK",
-    "creator": "New Universal Pictures Commercial Department"
+    "creator": "New Universal Pictures Commercial Department",
+    "subtitle_pt_url": "subs/desertem1948-3.pt.vtt",
+    "subtitle_en_url": "subs/desertem1948-3.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Constellation: Desert Research and Technologies Studies",
