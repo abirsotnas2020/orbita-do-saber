@@ -1955,7 +1955,7 @@
     "category": "Geografia",
     "description_pt": "Mostra como os mapas rodoviários são desenhados, verificados em campo e impressos.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/CaughtMa1940/CaughtMa1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/caughtma1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/CaughtMa1940",
@@ -1966,7 +1966,10 @@
     "thumbnail_url": "https://archive.org/services/img/CaughtMa1940",
     "source": "Internet Archive",
     "source_id": "CaughtMa1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/caughtma1940.pt.vtt",
+    "subtitle_en_url": "subs/caughtma1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Great White Silence",
@@ -3714,7 +3717,7 @@
     "category": "Engenharia",
     "description_pt": "Registro histórico em português sobre a concepção arquitetônica e a engenharia por trás da construção de Brasília.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-arquivo-s-o-congresso-nacional-na-construcao-de-brasilia-webm.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — Senado Federal",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Arquivo_S_-_O_Congresso_Nacional_na_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia.webm",
@@ -3725,7 +3728,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Arquivo_S_-_O_Congresso_Nacional_na_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia.webm/960px-Arquivo_S_-_O_Congresso_Nacional_na_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-arquivo-s-o-congresso-nacional-na-construcao-de-brasilia-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Anoiteceu em Porto Alegre - percepção de riscos e planejamento urbano e regional - Ricardo Dagnino, 25.09.2024",
@@ -3942,7 +3947,7 @@
     "category": "História",
     "description_pt": "Documentário histórico em português sobre a participação brasileira na Primeira Guerra Mundial.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-arquivo-s-o-brasil-na-primeira-guerra-mundial-webm.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — Senado Federal",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Arquivo_S_-_O_Brasil_na_Primeira_Guerra_Mundial.webm",
@@ -3953,7 +3958,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Arquivo_S_-_O_Brasil_na_Primeira_Guerra_Mundial.webm/500px-Arquivo_S_-_O_Brasil_na_Primeira_Guerra_Mundial.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Arquivo S - O Brasil na Primeira Guerra Mundial.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-arquivo-s-o-brasil-na-primeira-guerra-mundial-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "O Brasil vai às urnas para escolher o presidente pela 1ª vez",
@@ -5771,7 +5778,7 @@
     "category": "Desertos",
     "description_pt": " Passeio ferroviário pelo estado de Utah, parando em muitas atrações naturais e em Salt Lake City. Mostra Bingham e outras cidades em Utah. Diretor: Carlton T. Sills.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/DesertEm1948_2/DesertEm1948_2.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/desertem1948-2.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/DesertEm1948_2",
@@ -5783,7 +5790,10 @@
     "source": "Internet Archive",
     "source_id": "DesertEm1948_2",
     "link_check": "200 OK",
-    "creator": "New Universal Pictures Commercial Department"
+    "creator": "New Universal Pictures Commercial Department",
+    "subtitle_pt_url": "subs/desertem1948-2.pt.vtt",
+    "subtitle_en_url": "subs/desertem1948-2.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Desert Empire (Part III)",
@@ -5817,7 +5827,7 @@
     "category": "Desertos",
     "description_pt": "Constellation: Estudos de Pesquisa e Tecnologia no Deserto",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/constellationdesertresearchandtechnologiesstudies.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/ConstellationDesertResearchAndTechnologiesStudies",
@@ -5829,7 +5839,10 @@
     "source": "Internet Archive",
     "source_id": "ConstellationDesertResearchAndTechnologiesStudies",
     "link_check": "200 OK",
-    "creator": "NASA"
+    "creator": "NASA",
+    "subtitle_pt_url": "subs/constellationdesertresearchandtechnologiesstudies.pt.vtt",
+    "subtitle_en_url": "subs/constellationdesertresearchandtechnologiesstudies.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Redwood Saga",
