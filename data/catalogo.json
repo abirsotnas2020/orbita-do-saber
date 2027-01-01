@@ -1077,7 +1077,7 @@
     "category": "Biologia",
     "description_pt": "Descreve os efeitos biológicos de radiações de alta energia sobre células de plantas e animais e as medidas de proteção usadas nos experimentos.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/atom_and_biological_science/atom_and_biological_science.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/atom-and-biological-science.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/atom_and_biological_science",
@@ -1088,7 +1088,10 @@
     "thumbnail_url": "https://archive.org/services/img/atom_and_biological_science",
     "source": "Internet Archive",
     "source_id": "atom_and_biological_science",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/atom-and-biological-science.pt.vtt",
+    "subtitle_en_url": "subs/atom-and-biological-science.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Universe",
@@ -2729,7 +2732,7 @@
     "category": "Tecnologia e Indústria",
     "description_pt": "Apresenta o sistema SAGE de defesa aérea e as inovações em computação da Guerra Fria.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/OnGuard1956/OnGuard1956.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/onguard1956.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/OnGuard1956",
@@ -2740,7 +2743,10 @@
     "thumbnail_url": "https://archive.org/services/img/OnGuard1956",
     "source": "Internet Archive",
     "source_id": "OnGuard1956",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/onguard1956.pt.vtt",
+    "subtitle_en_url": "subs/onguard1956.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Helicopter",
@@ -2870,7 +2876,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Mostra a estrutura e o funcionamento do sistema auditivo humano, com ótimas animações.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/HowtheEa1940/HowtheEa1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/howtheea1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/HowtheEa1940",
@@ -2881,7 +2887,10 @@
     "thumbnail_url": "https://archive.org/services/img/HowtheEa1940",
     "source": "Internet Archive",
     "source_id": "HowtheEa1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/howtheea1940.pt.vtt",
+    "subtitle_en_url": "subs/howtheea1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Alcohol and the Human Body",
@@ -4829,7 +4838,7 @@
     "category": "Física",
     "description_pt": "Filme científico sobre física atmosférica, balanço energético da Terra e radiação eletromagnética.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/4122_Solar_And_Terrestrial_Radiation/4122_Solar_And_Terrestrial_Radiation.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/4122-solar-and-terrestrial-radiation.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1950",
     "license_evidence_url": "https://archive.org/details/4122_Solar_And_Terrestrial_Radiation",
@@ -4840,7 +4849,10 @@
     "thumbnail_url": "https://archive.org/services/img/4122_Solar_And_Terrestrial_Radiation",
     "source": "Internet Archive",
     "source_id": "4122_Solar_And_Terrestrial_Radiation",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/4122-solar-and-terrestrial-radiation.pt.vtt",
+    "subtitle_en_url": "subs/4122-solar-and-terrestrial-radiation.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Sound Recording and Reproduction (Sound on Film)",
@@ -5835,7 +5847,7 @@
     "category": "Desertos",
     "description_pt": " Cultura e vida do povo de Dine na década de 1950.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/NavajoCa1954/NavajoCa1954.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/navajoca1954.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/NavajoCa1954",
@@ -5847,7 +5859,10 @@
     "source": "Internet Archive",
     "source_id": "NavajoCa1954",
     "link_check": "200 OK",
-    "creator": "Daggett (Avalon) Productions"
+    "creator": "Daggett (Avalon) Productions",
+    "subtitle_pt_url": "subs/navajoca1954.pt.vtt",
+    "subtitle_en_url": "subs/navajoca1954.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Desert Empire (Part II)",
