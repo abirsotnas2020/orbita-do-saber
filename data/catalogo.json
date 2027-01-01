@@ -3870,7 +3870,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Vídeo informativo em português apresentando as diretrizes essenciais do Guia Alimentar para a população brasileira.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-guia-traz-dez-novas-regras-para-uma-alimentacao-saudavel-webm.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — Senado Federal",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Guia_traz_dez_novas_regras_para_uma_alimenta%C3%A7%C3%A3o_saud%C3%A1vel.webm",
@@ -3881,7 +3881,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Guia_traz_dez_novas_regras_para_uma_alimenta%C3%A7%C3%A3o_saud%C3%A1vel.webm/960px-Guia_traz_dez_novas_regras_para_uma_alimenta%C3%A7%C3%A3o_saud%C3%A1vel.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Guia traz dez novas regras para uma alimentação saudável.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-guia-traz-dez-novas-regras-para-uma-alimentacao-saudavel-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Acompanhe ação do Ibama contra o desmatamento ilegal na Amazônia",
@@ -3960,7 +3962,7 @@
     "category": "História",
     "description_pt": "Mini-documentário em português sobre as origens da República e o primeiro pleito presidencial brasileiro.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-o-brasil-vai-as-urnas-para-escolher-o-presidente-pela-1a-vez-webm.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — Senado Federal",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:O_Brasil_vai_%C3%A0s_urnas_para_escolher_o_presidente_pela_1%C2%AA_vez.webm",
@@ -3971,7 +3973,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/O_Brasil_vai_%C3%A0s_urnas_para_escolher_o_presidente_pela_1%C2%AA_vez.webm/960px-O_Brasil_vai_%C3%A0s_urnas_para_escolher_o_presidente_pela_1%C2%AA_vez.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:O Brasil vai às urnas para escolher o presidente pela 1ª vez.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-o-brasil-vai-as-urnas-para-escolher-o-presidente-pela-1a-vez-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Ciência aberta e difusão científica no contexto brasileiro",
@@ -5396,7 +5400,7 @@
     "category": "Clima e Tempo",
     "description_pt": " Como é que a NASA está usando SAGE-III para nos ajudar a aprender sobre o ar que respiramos? Veja como as cores do pôr-do-sol nos dizem sobre as partículas no ar. Descubra como colocar um instrumento na Estação Espacial Internacional permitirá que a NASA faça medições repetidas ao longo do tempo para nos ajudar a cuidar melhor da nossa atmosfera.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/NASA_OurWorld_SageIII__HD/NASA_OurWorld_SageIII.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/nasa-ourworld-sageiii-hd.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/NASA_OurWorld_SageIII__HD",
@@ -5408,7 +5412,10 @@
     "source": "Internet Archive",
     "source_id": "NASA_OurWorld_SageIII__HD",
     "link_check": "200 OK",
-    "creator": "NASA eClips"
+    "creator": "NASA eClips",
+    "subtitle_pt_url": "subs/nasa-ourworld-sageiii-hd.pt.vtt",
+    "subtitle_en_url": "subs/nasa-ourworld-sageiii-hd.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Feeling the Sting of Climate Change",
@@ -5419,7 +5426,7 @@
     "category": "Clima e Tempo",
     "description_pt": "O cientista de pesquisa da NASA Wayne Isaías usa abelhas de mel como pequenos coletores de dados para entender como as mudanças climáticas estão afetando a polinização. Seu projeto cientista cidadão, HoneyBeeNet, compara dados de abelhas de toda a América do Norte a imagens de satélite, a fim de obter uma grande perspectiva de como nosso clima de aquecimento é af",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/gmm-10481.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/GMM-10481",
@@ -5431,7 +5438,10 @@
     "source": "Internet Archive",
     "source_id": "GMM-10481",
     "link_check": "200 OK",
-    "creator": "NASA/Goddard Space Flight Center"
+    "creator": "NASA/Goddard Space Flight Center",
+    "subtitle_pt_url": "subs/gmm-10481.pt.vtt",
+    "subtitle_en_url": "subs/gmm-10481.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "NASA Connect - PW - Weather and Aviation",
@@ -5442,7 +5452,7 @@
     "category": "Clima e Tempo",
     "description_pt": "NASA Connect Segment explicando o canal meteorológico da aviação e por que os pilotos precisam ter uma consciência contínua da natureza em mudança da atmosfera em sua rota de voo.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/nasaconnect-pw-weatherandaviation.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/NasaConnect-Pw-WeatherAndAviation",
@@ -5454,7 +5464,10 @@
     "source": "Internet Archive",
     "source_id": "NasaConnect-Pw-WeatherAndAviation",
     "link_check": "200 OK",
-    "creator": "NASA LaRC Office of Education"
+    "creator": "NASA LaRC Office of Education",
+    "subtitle_pt_url": "subs/nasaconnect-pw-weatherandaviation.pt.vtt",
+    "subtitle_en_url": "subs/nasaconnect-pw-weatherandaviation.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Space Station Cameras Capture Stark View of Hurricane Florence",
