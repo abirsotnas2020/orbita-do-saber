@@ -404,7 +404,7 @@
     "category": "Física",
     "description_pt": "Apresenta a física da luz, suas propriedades e aplicações.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/WhiteMag1940/WhiteMag1940.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/whitemag1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/WhiteMag1940",
@@ -415,7 +415,9 @@
     "thumbnail_url": "https://archive.org/services/img/WhiteMag1940",
     "source": "Internet Archive",
     "source_id": "WhiteMag1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/whitemag1940.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "How Magnets Produce Electricity",
@@ -426,7 +428,7 @@
     "category": "Física",
     "description_pt": "Filme do Departamento de Defesa dos EUA que mostra como um campo magnético age sobre átomos e sobre um fio em circuito fechado.",
     "language": "Inglês",
-    "subtitles": "Sem legendas no arquivo",
+    "subtitles": "Legendas em português (WebVTT): subs/gov-dod-dimoc-24110.pt.vtt",
     "license": "Domínio público (CC0 1.0)",
     "license_basis": "FedFlix / filmes do governo dos EUA (Internet Archive): obra do governo federal americano, marcada como domínio público",
     "license_evidence_url": "https://archive.org/details/gov.dod.dimoc.24110",
@@ -437,7 +439,9 @@
     "thumbnail_url": "https://archive.org/services/img/gov.dod.dimoc.24110",
     "source": "Internet Archive",
     "source_id": "gov.dod.dimoc.24110",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/gov-dod-dimoc-24110.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Liquid Helium II: The Superfluid",
@@ -1224,7 +1228,7 @@
     "category": "Cosmologia",
     "description_pt": "Explica como o Hubble observa o passado do Universo ao captar a luz de objetos muito distantes.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-68-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_68.webm",
@@ -1235,7 +1239,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hubblecast_68.webm/960px-Hubblecast_68.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 68.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-68-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 89: Edwin Hubble",
@@ -1294,7 +1300,7 @@
     "category": "Cosmologia",
     "description_pt": "Episódio sobre a posição da Terra e do Sistema Solar no contexto do Universo.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-101-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_101.webm",
@@ -1305,7 +1311,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hubblecast_101.webm/960px-Hubblecast_101.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 101.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-101-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 118: The first stars",
@@ -1362,7 +1370,7 @@
     "category": "Cosmologia",
     "description_pt": "Primeira parte de uma retrospectiva das maiores descobertas feitas pelo Telescópio Espacial Hubble.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-98-hubble-s-biggest-discoveries-part-1-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_98_%E2%80%93_Hubble's_biggest_discoveries_(part_1).webm",
@@ -1373,7 +1381,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hubblecast_98_%E2%80%93_Hubble%27s_biggest_discoveries_%28part_1%29.webm/960px-Hubblecast_98_%E2%80%93_Hubble%27s_biggest_discoveries_%28part_1%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 98 – Hubble's biggest discoveries (part 1).webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-98-hubble-s-biggest-discoveries-part-1-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Plow That Broke the Plains",
