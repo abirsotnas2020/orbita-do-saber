@@ -1667,7 +1667,7 @@
     "category": "História",
     "description_pt": "Documentário da Marinha dos EUA dirigido por John Ford sobre a Batalha de Midway, na Segunda Guerra Mundial.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-the-battle-of-midway-1942-webm.pt.vtt",
     "license": "Domínio público (PD-USgov)",
     "license_basis": "Wikimedia Commons: {{PD-USgov}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Midway_(1942).webm",
@@ -1678,7 +1678,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_Battle_of_Midway_%281942%29.webm/960px-The_Battle_of_Midway_%281942%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:The Battle of Midway (1942).webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-the-battle-of-midway-1942-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-the-battle-of-midway-1942-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Panama-Pacific International Exposition",
@@ -2557,7 +2560,7 @@
     "category": "Tecnologia e Indústria",
     "description_pt": "Apresentação dramática da produção de aço.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/SteelASy1936/SteelASy1936.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/steelasy1936.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/SteelASy1936",
@@ -2568,7 +2571,10 @@
     "thumbnail_url": "https://archive.org/services/img/SteelASy1936",
     "source": "Internet Archive",
     "source_id": "SteelASy1936",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/steelasy1936.pt.vtt",
+    "subtitle_en_url": "subs/steelasy1936.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Master Hands",
@@ -4533,7 +4539,7 @@
     "category": "Engenharia",
     "description_pt": "Documentário clássico de 1936 sobre metalurgia, altos-fornos e a engenharia da produção de aço.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/0525_Steel_A_Symphony_of_Industry_00_11_34_12/0525_Steel_A_Symphony_of_Industry_00_11_34_12.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/0525-steel-a-symphony-of-industry-00-11-34-12.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1936",
     "license_evidence_url": "https://archive.org/details/0525_Steel_A_Symphony_of_Industry_00_11_34_12",
@@ -4544,7 +4550,10 @@
     "thumbnail_url": "https://archive.org/services/img/0525_Steel_A_Symphony_of_Industry_00_11_34_12",
     "source": "Internet Archive",
     "source_id": "0525_Steel_A_Symphony_of_Industry_00_11_34_12",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/0525-steel-a-symphony-of-industry-00-11-34-12.pt.vtt",
+    "subtitle_en_url": "subs/0525-steel-a-symphony-of-industry-00-11-34-12.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Look to Lockheed for Leadership (Part I)",
@@ -5069,7 +5078,7 @@
     "category": "Química",
     "description_pt": "Documentário clássico de 1936 sobre síntese química, laboratório industrial e ciência dos materiais.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/6143_Wonder_World_of_Chemistry_A_Film_Story_of_Better_Things_for_Bet_01_19_13_16/6143_Wonder_World_of_Chemistry_A_Film_Story_of_Better_Things_for_Bet_01_19_13_16.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/6143-wonder-world-of-chemistry-a-film-story-of-better-things-for-bet-01-.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1936",
     "license_evidence_url": "https://archive.org/details/6143_Wonder_World_of_Chemistry_A_Film_Story_of_Better_Things_for_Bet_01_19_13_16",
@@ -5080,7 +5089,10 @@
     "thumbnail_url": "https://archive.org/services/img/6143_Wonder_World_of_Chemistry_A_Film_Story_of_Better_Things_for_Bet_01_19_13_16",
     "source": "Internet Archive",
     "source_id": "6143_Wonder_World_of_Chemistry_A_Film_Story_of_Better_Things_for_Bet_01_19_13_16",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/6143-wonder-world-of-chemistry-a-film-story-of-better-things-for-bet-01-.pt.vtt",
+    "subtitle_en_url": "subs/6143-wonder-world-of-chemistry-a-film-story-of-better-things-for-bet-01-.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Belo Horizonte",
@@ -6076,7 +6088,7 @@
     "category": "Florestas",
     "description_pt": " Grandes tiros de incêndios florestais e militares florestais ou militares do parque nacional que pesquisam florestas no Vale do Pão de Açúcar, Sequoia e Kings Canyon National Park nas Montanhas Sierra Nevada da Califórnia. Bons tiros de Sequoias, Pines e outras árvores coníferas, bem como arbustos queimados Manzanita e outros arbustos e arbustos",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/0894_Forest_Fire_Naturally_08_01_02_00/0894_Forest_Fire_Naturally_08_01_02_00_3mb.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/0894-forest-fire-naturally-08-01-02-00.pt.vtt",
     "license": "Domínio público (USDA Forest Service / NPS / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pelo USDA Forest Service / NPS / NASA, sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/0894_Forest_Fire_Naturally_08_01_02_00",
@@ -6088,7 +6100,10 @@
     "source": "Internet Archive",
     "source_id": "0894_Forest_Fire_Naturally_08_01_02_00",
     "link_check": "200 OK",
-    "creator": "U.S. Department of the Interior, National Park Service"
+    "creator": "U.S. Department of the Interior, National Park Service",
+    "subtitle_pt_url": "subs/0894-forest-fire-naturally-08-01-02-00.pt.vtt",
+    "subtitle_en_url": "subs/0894-forest-fire-naturally-08-01-02-00.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Felling Forest Giants",
