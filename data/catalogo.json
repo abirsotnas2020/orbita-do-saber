@@ -1004,7 +1004,7 @@
     "category": "Biologia",
     "description_pt": "Mostra a habilidade das aranhas na construção de teias, com quatro espécies típicas.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/SpiderEngine/SpiderEngine.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/spiderengine.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/SpiderEngine",
@@ -1015,7 +1015,10 @@
     "thumbnail_url": "https://archive.org/services/img/SpiderEngine",
     "source": "Internet Archive",
     "source_id": "SpiderEngine",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/spiderengine.pt.vtt",
+    "subtitle_en_url": "subs/spiderengine.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Spring Comes to a Pond",
@@ -1514,7 +1517,7 @@
     "category": "História",
     "description_pt": "Dramatização de eventos militares importantes da Guerra Civil americana e imagens dos locais onde ocorreram.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/CivilWar1954/CivilWar1954.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/civilwar1954.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/CivilWar1954",
@@ -1525,7 +1528,10 @@
     "thumbnail_url": "https://archive.org/services/img/CivilWar1954",
     "source": "Internet Archive",
     "source_id": "CivilWar1954",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/civilwar1954.pt.vtt",
+    "subtitle_en_url": "subs/civilwar1954.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Early Settlers of New England (Salem 1626-1629)",
@@ -1975,7 +1981,7 @@
     "category": "Geografia",
     "description_pt": "Episódio do programa científico dos anos 1950 dedicado às geleiras.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Sciencei1956_8/Sciencei1956_8.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/sciencei1956-8.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Sciencei1956_8",
@@ -1986,7 +1992,10 @@
     "thumbnail_url": "https://archive.org/services/img/Sciencei1956_8",
     "source": "Internet Archive",
     "source_id": "Sciencei1956_8",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/sciencei1956-8.pt.vtt",
+    "subtitle_en_url": "subs/sciencei1956-8.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Caught Mapping",
@@ -4525,7 +4534,7 @@
     "category": "Engenharia",
     "description_pt": "Mostra o projeto aerodinâmico, testes estruturais e montagem de aeronaves comerciais nos anos 1940.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/LooktoLo1940/LooktoLo1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/looktolo1940.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1940",
     "license_evidence_url": "https://archive.org/details/LooktoLo1940",
@@ -4536,7 +4545,10 @@
     "thumbnail_url": "https://archive.org/services/img/LooktoLo1940",
     "source": "Internet Archive",
     "source_id": "LooktoLo1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/looktolo1940.pt.vtt",
+    "subtitle_en_url": "subs/looktolo1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "[Golden Gate Bridge Opening]",
@@ -6080,7 +6092,7 @@
     "category": "Florestas",
     "description_pt": " Versão condensada da Golden Spike Celebration em 23/10/14 para a conclusão da Northwestern Pacific Railroad, realizada em Cain Rock, no Condado de Humboldt, Califórnia.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/RedwoodE1914/RedwoodE1914.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/redwoode1914.pt.vtt",
     "license": "Domínio público (USDA Forest Service / NPS / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pelo USDA Forest Service / NPS / NASA, sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/RedwoodE1914",
@@ -6092,7 +6104,10 @@
     "source": "Internet Archive",
     "source_id": "RedwoodE1914",
     "link_check": "200 OK",
-    "creator": "Unknown"
+    "creator": "Unknown",
+    "subtitle_pt_url": "subs/redwoode1914.pt.vtt",
+    "subtitle_en_url": "subs/redwoode1914.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Trees to Tribunes",
