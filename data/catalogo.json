@@ -1130,7 +1130,7 @@
     "category": "Cosmologia",
     "description_pt": "Apresenta a descoberta, pelo Hubble, de um anel de matéria escura formado numa colisão de aglomerados de galáxias.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-05-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_05.webm",
@@ -1141,7 +1141,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hubblecast_05.webm/500px-Hubblecast_05.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 05.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-05-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 08: The Hubble Ultra Deep Field",
@@ -1198,7 +1200,7 @@
     "category": "Cosmologia",
     "description_pt": "Episódio conjunto Hubblecast/ESOcast sobre Abell 2744, aglomerado de galáxias estudado por suas galáxias, gás e matéria escura.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-47-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_47.webm",
@@ -1209,7 +1211,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Hubblecast_47.webm/960px-Hubblecast_47.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 47.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-47-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 68: Hubble as a time machine",
@@ -1264,7 +1268,7 @@
     "category": "Cosmologia",
     "description_pt": "Discute as estimativas do número de galáxias no Universo a partir das observações do Hubble.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-96-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_96.webm",
@@ -1275,7 +1279,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hubblecast_96.webm/960px-Hubblecast_96.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 96.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-96-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 101: Our Place in Space",
@@ -1464,7 +1470,7 @@
     "category": "História",
     "description_pt": "Recria de forma dramatizada a vida dos primeiros colonos de uma colônia da Nova Inglaterra.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/EarlySet1940/EarlySet1940.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/earlyset1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/EarlySet1940",
@@ -1475,7 +1481,9 @@
     "thumbnail_url": "https://archive.org/services/img/EarlySet1940",
     "source": "Internet Archive",
     "source_id": "EarlySet1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/earlyset1940.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Pioneers of the Plains",
@@ -4018,7 +4026,7 @@
     "category": "Astronomia",
     "description_pt": "Documentário da ESA/Hubble sobre o nascimento de estrelas em nuvens gigantes de gás e poeira cósmica.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em geração",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-04-webm.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — see above",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_04.webm",
@@ -4029,7 +4037,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hubblecast_04.webm/500px-Hubblecast_04.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 04.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-hubblecast-04-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 06",
