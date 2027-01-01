@@ -218,7 +218,7 @@
     "category": "Química",
     "description_pt": "Explica os processos químicos do laboratório cinematográfico: exposição, reações fotoquímicas, revelação e copiagem.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Alchemis1940/Alchemis1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/alchemis1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Alchemis1940",
@@ -229,7 +229,10 @@
     "thumbnail_url": "https://archive.org/services/img/Alchemis1940",
     "source": "Internet Archive",
     "source_id": "Alchemis1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/alchemis1940.pt.vtt",
+    "subtitle_en_url": "subs/alchemis1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "A is for Atom",
@@ -406,7 +409,7 @@
     "category": "Física",
     "description_pt": "Episódio do programa de TV científico dos anos 1950 com discussões e demonstrações sobre a transferência de calor.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Sciencei1956_11/Sciencei1956_11.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/sciencei1956-11.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Sciencei1956_11",
@@ -417,7 +420,10 @@
     "thumbnail_url": "https://archive.org/services/img/Sciencei1956_11",
     "source": "Internet Archive",
     "source_id": "Sciencei1956_11",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/sciencei1956-11.pt.vtt",
+    "subtitle_en_url": "subs/sciencei1956-11.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "White Magic",
@@ -2966,7 +2972,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Conta o desenvolvimento da vacina contra a poliomielite e a importância dessa descoberta.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Uncondit1956/Uncondit1956.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/uncondit1956.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Uncondit1956",
@@ -2977,7 +2983,10 @@
     "thumbnail_url": "https://archive.org/services/img/Uncondit1956",
     "source": "Internet Archive",
     "source_id": "Uncondit1956",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/uncondit1956.pt.vtt",
+    "subtitle_en_url": "subs/uncondit1956.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Human Reproduction",
@@ -4767,7 +4776,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Programa científico de 1956 demonstrando princípios eletromagnéticos e engenharia de sistemas de radar.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Sciencei1956_5/50504A.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/sciencei1956-5.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1956",
     "license_evidence_url": "https://archive.org/details/Sciencei1956_5",
@@ -4778,7 +4787,10 @@
     "thumbnail_url": "https://archive.org/services/img/Sciencei1956_5",
     "source": "Internet Archive",
     "source_id": "Sciencei1956_5",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/sciencei1956-5.pt.vtt",
+    "subtitle_en_url": "subs/sciencei1956-5.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Nature of Light, The",
@@ -5681,7 +5693,7 @@
     "category": "Clima e Tempo",
     "description_pt": "Furacão Abaixo\" apresenta a emocionante história da situação de um navio de pesca comercial, preso no caminho de um furacão \"assassino\". O filme mostra dramaticamente o nascimento de \"Mimi\" ao largo da costa da África, traçando cuidadosamente o seu crescimento e desenvolvimento, uma vez que, eventualmente, traz incrível destruição para o Atlan Central",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/hurricanebelow.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/HurricaneBelow",
@@ -5693,7 +5705,10 @@
     "source": "Internet Archive",
     "source_id": "HurricaneBelow",
     "link_check": "200 OK",
-    "creator": "NASA"
+    "creator": "NASA",
+    "subtitle_pt_url": "subs/hurricanebelow.pt.vtt",
+    "subtitle_en_url": "subs/hurricanebelow.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Why? Files: Case Of The Phenomenal Weather",
