@@ -186,3 +186,5 @@ video::cue{background:rgba(7,9,15,.82);color:#f8fafc;font:600 16px/1.35 system-u
 .pl-pill.on{background:#38bdf8;border-color:#38bdf8;color:#07131f}
 .selo.oficial{background:rgba(244,63,94,.22);color:#fda4af;border:1px solid rgba(244,63,94,.4)}
 .selo.en{background:rgba(56,189,248,.18);color:#7dd3fc;border:1px solid rgba(56,189,248,.35)}
+
+.dados dd,.fonte,.desc,.orig{overflow-wrap:anywhere;word-break:break-word}

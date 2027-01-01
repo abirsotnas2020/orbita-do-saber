@@ -79,18 +79,13 @@ function selosHtml(x) {
 }
 
 function legendas(x) {
-  if (x.is_official_embed) return "Legendas disponíveis no player oficial do YouTube (quando fornecidas pelo canal)";
+  if (x.is_official_embed) return "No player oficial, quando fornecidas pelo canal";
   var parts = [];
-  if (temLegendaPT(x)) parts.push('<a href="' + esc(x.subtitle_pt_url) + '" target="_blank" rel="noopener noreferrer">Português (.vtt)</a>');
-  if (temLegendaEN(x)) parts.push('<a href="' + esc(x.subtitle_en_url) + '" target="_blank" rel="noopener noreferrer">Inglês (.vtt)</a>');
-  if (parts.length) return "Disponíveis no player: " + parts.join(" · ");
+  if (temLegendaPT(x)) parts.push("Português");
+  if (temLegendaEN(x)) parts.push("Inglês");
+  if (parts.length) return parts.join(" e ");
   if (/mudo/i.test(x.language || "")) return "Cartelas no próprio filme";
-  var s = String(x.subtitles || "");
-  var m = s.match(/https?:\/\/\S+/);
-  if (m && /\.srt/i.test(m[0])) {
-    return 'Legenda PT em processamento · <a href="' + esc(m[0]) + '" target="_blank" rel="noopener noreferrer">Legenda original em inglês do acervo (download)</a>';
-  }
-  return "Legenda PT em processamento";
+  return "Português (em preparação)";
 }
 
 function duracaoLonga(x) {
@@ -101,11 +96,11 @@ function duracaoLonga(x) {
   return (h ? h + " h " : "") + (m || !h ? m + " min" : "");
 }
 function ano(x) { var y = String(x.year || ""); return /^n[aã]o informado/i.test(y) ? "" : y; }
+function semUrl(t) { return String(t || "").replace(/\s*\(?https?:\/\/[^\s)]*\)?/g, "").replace(/\s{2,}/g, " ").trim(); }
 function ehCCBY(x) { return /CC BY/i.test(x.license || ""); }
 function credito(x) {
   if (x.is_official_embed) return (x.creator || x.source) + " · Incorporação oficial";
   if (x.creator) return x.creator;
-  if (ehCCBY(x)) return "ESA/Hubble · CC BY 4.0";
   return "";
 }
 
@@ -444,7 +439,7 @@ function atualizarInfo(x) {
     + '<div><dt>Idioma</dt><dd>' + esc(idiomaLongo(x)) + '</dd></div>'
     + '<div><dt>Legendas</dt><dd>' + legendas(x) + '</dd></div>'
     + '<div><dt>Acervo / Canal</dt><dd>' + esc(x.source) + '</dd></div>'
-    + '<div><dt>Direitos / Licença</dt><dd>' + esc(x.license) + (x.license_basis ? " — " + esc(x.license_basis) : "") + '</dd></div></dl>'
+    + '<div><dt>Direitos / Licença</dt><dd>' + esc(semUrl(x.license)) + (x.license_basis ? " — " + esc(semUrl(x.license_basis)) : "") + '</dd></div></dl>'
     + '<p class="fonte">' + fonteTxt + ': <a href="' + esc(x.license_evidence_url || x.page_url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.source) + '</a>'
     + (credito(x) ? ' · Crédito: ' + esc(credito(x)) : "") + '</p>';
   var rel = itens.filter(function (i) { return i.category === x.category && i.id !== x.id; });
