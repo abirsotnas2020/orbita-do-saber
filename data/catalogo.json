@@ -3552,7 +3552,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Explicação em português sobre os processos de engenharia e extração de petróleo em terra e no mar.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-entenda-os-diferentes-metodos-de-producao-de-petroleo-webm.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — CartaCapital",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Entenda_os_diferentes_m%C3%A9todos_de_produ%C3%A7%C3%A3o_de_petr%C3%B3leo.webm",
@@ -3563,7 +3563,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Entenda_os_diferentes_m%C3%A9todos_de_produ%C3%A7%C3%A3o_de_petr%C3%B3leo.webm/960px-Entenda_os_diferentes_m%C3%A9todos_de_produ%C3%A7%C3%A3o_de_petr%C3%B3leo.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Entenda os diferentes métodos de produção de petróleo.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-entenda-os-diferentes-metodos-de-producao-de-petroleo-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Efeito piezoelétrico - Piezoelectric effect",
@@ -3822,7 +3824,7 @@
     "category": "Biologia",
     "description_pt": "Vídeo educativo em português sobre a biologia e a importância ecológica das abelhas nativas sem ferrão.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-lugares-do-campus-meliponario-webm.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — TV USP Piracicaba",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Lugares_do_Campus_-_Melipon%C3%A1rio.webm",
@@ -3833,7 +3835,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Lugares_do_Campus_-_Melipon%C3%A1rio.webm/960px-Lugares_do_Campus_-_Melipon%C3%A1rio.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Lugares do Campus - Meliponário.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-lugares-do-campus-meliponario-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Farmacologia - Módulo 1 - Aula 1 (Wikiversidade)",
@@ -5153,7 +5157,7 @@
     "category": "Oceanos",
     "description_pt": "Este vídeo explica como a NASA usa um novo satélite chamado Jason 2 para medir as alturas dos oceanos.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/ow-jason2.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/OW-Jason2",
@@ -5165,7 +5169,10 @@
     "source": "Internet Archive",
     "source_id": "OW-Jason2",
     "link_check": "200 OK",
-    "creator": "Felicia Dames"
+    "creator": "Felicia Dames",
+    "subtitle_pt_url": "subs/ow-jason2.pt.vtt",
+    "subtitle_en_url": "subs/ow-jason2.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Topography of the Ocean",
@@ -5317,7 +5324,7 @@
     "category": "Oceanos",
     "description_pt": "O oitavo segmento da Ocean Odyssey descreve a topografia do oceano e de onde vem a infiltração de petróleo.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/nasascifiles-oceantopology.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/NasaSciFiles-OceanTopology",
@@ -5329,7 +5336,10 @@
     "source": "Internet Archive",
     "source_id": "NasaSciFiles-OceanTopology",
     "link_check": "200 OK",
-    "creator": "NASA LaRC Office of Education"
+    "creator": "NASA LaRC Office of Education",
+    "subtitle_pt_url": "subs/nasascifiles-oceantopology.pt.vtt",
+    "subtitle_en_url": "subs/nasascifiles-oceantopology.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "ISS Benefits For Humanity: Found at Sea",
@@ -5639,7 +5649,7 @@
     "category": "Desertos",
     "description_pt": "Travelogue, feito para exibição teatral, promovendo o turismo no Arizona.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/RoadstoR1950_2/RoadstoR1950_2.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/roadstor1950-2.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/RoadstoR1950_2",
@@ -5651,7 +5661,10 @@
     "source": "Internet Archive",
     "source_id": "RoadstoR1950_2",
     "link_check": "200 OK",
-    "creator": "Handy (Jam) Organization"
+    "creator": "Handy (Jam) Organization",
+    "subtitle_pt_url": "subs/roadstor1950-2.pt.vtt",
+    "subtitle_en_url": "subs/roadstor1950-2.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Desert Venture (Part I)",
