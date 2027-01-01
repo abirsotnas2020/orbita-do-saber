@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Órbita do Saber — Streaming de Documentários e Educação</title>
+<meta name="description" content="Órbita do Saber: documentários clássicos, ciência e vídeos educativos em domínio público e licença livre — com legendas em português e títulos em português.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="orbita.css?v=20270101b">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top" id="topo">
+  <div class="top-in">
+    <a class="brand" href="#/" aria-label="Órbita do Saber — início">
+      <span class="brand-orbit" aria-hidden="true"></span>
+      <span class="brand-txt"><b>Órbita</b> <span>do Saber</span></span>
+    </a>
+    <nav class="menu" aria-label="Órbita do Saber">
+      <a href="#/" data-nav="inicio">Início</a>
+      <a href="#/portugues" data-nav="portugues">Em português</a>
+      <a href="#/lista" data-nav="lista">Minha lista</a>
+    </nav>
+  </div>
+  <div class="tools">
+    <label class="search">
+      <span class="sr">Buscar documentários</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="busca" type="search" placeholder="Buscar por título, tema, idioma ou ano" autocomplete="off" enterkeyhint="search">
+      <button type="button" id="busca-limpar" class="search-clear" aria-label="Limpar busca" hidden>×</button>
+    </label>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <div id="vista-inicio">
+    <section class="hero" id="hero" aria-label="Destaque"></section>
+    <div id="fileiras"></div>
+  </div>
+  <section id="vista-resultados" class="resultados" hidden aria-live="polite"></section>
+  <section id="vista-lista" class="resultados" hidden></section>
+  <noscript><p class="aviso">Ative o JavaScript para explorar a Órbita do Saber.</p></noscript>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-in">
+    <p class="rodape-brand">Órbita do Saber</p>
+    <p>Todos os documentários e vídeos educativos deste catálogo são de domínio público no Brasil ou estão sob licença livre Creative Commons, conforme a página de origem de cada título. Os vídeos são reproduzidos diretamente dos acervos públicos Internet Archive e Wikimedia Commons.</p>
+    <p>Legendas em português geradas localmente para ampliar o acesso ao acervo internacional.</p>
+  </div>
+</footer>
+
+<div class="player" id="player" hidden role="dialog" aria-modal="true" aria-labelledby="pl-titulo">
+  <div class="player-top">
+    <button type="button" class="icon-btn" id="pl-fechar" aria-label="Voltar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <span class="player-top-title" id="pl-topo-titulo"></span>
+  </div>
+  <div class="player-scroll" id="pl-scroll">
+    <div class="palco" id="pl-palco"></div>
+    <div class="pl-info" id="pl-info"></div>
+    <section class="pl-rel" id="pl-rel"></section>
+  </div>
+</div>
+
+<script src="orbita.js?v=20270101b"></script>
+</body>
+</html>
