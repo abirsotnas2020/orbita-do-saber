@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.640
+funcionamento do protocolo de acesso aleatório CSMA-CA, que em português significa
+
+00:00:06.640 --> 00:00:14.030
+acesso múltiplo com verificação de portadora e prevenção de colisão.
+
+00:00:14.030 --> 00:00:20.200
+Esse algoritmo conta todas as etapas em que um dado submetido ao CSMA-CA passa.
+
+00:00:20.200 --> 00:00:25.680
+Após o início a definido zero, uma variável K, K é igual a um número de tentativas
+
+00:00:25.680 --> 00:00:27.680
+de envio do frame.
+
+00:00:27.680 --> 00:00:30.720
+Logopazir o subverifico se se o mês está livre.
+
+00:00:30.720 --> 00:00:37.570
+Caso não esteja, verifica-se constantemente até que o mês esteja realmente disponível.
+
+00:00:37.570 --> 00:00:43.630
+Assim que estiver disponível, é guardado um MFS-time, que é o tempo de envio entre um
+
+00:00:43.630 --> 00:00:45.530
+frame e outro.
+
+00:00:45.530 --> 00:00:50.010
+Caso meio não esteja mais livre é esperado até que ele realmente esteja.
+
+00:00:50.010 --> 00:00:55.370
+Se a rede permanecer disponível, o algoritmo definiu o valor R aleatório entre zero e
+
+00:00:55.370 --> 00:00:58.040
+dois elevado a K-1.
+
+00:00:58.040 --> 00:01:02.720
+Essa é a etapa para a prevenção de colisões de envio entre máquinas que estejam esperando
+
+00:01:02.720 --> 00:01:05.890
+a rede simultaneamente.
+
+00:01:05.890 --> 00:01:12.050
+Depois disso, ele usa o valor R resultante da etapa anterior, diz lotes, e lote é a fatia
+
+00:01:12.050 --> 00:01:15.430
+de tempo em que o frame é transmitido.
+
+00:01:15.430 --> 00:01:18.400
+Em seguida, o frame é enviado.
+
+00:01:18.400 --> 00:01:23.040
+Feito em envio é esperado um time-out, que é o tempo de aguardo para saber se o frame
+
+00:01:23.040 --> 00:01:26.440
+enviado foi devidamente recebido.
+
+00:01:26.440 --> 00:01:31.760
+Se o acercativo é sido recebido, o frame foi enviado com sucesso e a operação tem
+
+00:01:31.760 --> 00:01:32.980
+seu fim.
+
+00:01:32.980 --> 00:01:39.700
+Se não, é somado uma variável K, e logo em seguida é verificado se as tentativas
+
+00:01:39.700 --> 00:01:45.340
+acedeiram o limite de tentativas permitidas, que geralmente são 15.
+
+00:01:45.340 --> 00:01:48.670
+Caso seja maior, o processo é abortado.
+
+00:01:48.670 --> 00:01:53.590
+Caso não seja, a inicia-se o processo de verificação do meio e a etapa seguinte são
+
+00:01:53.590 --> 00:01:55.110
+novamente realizadas.

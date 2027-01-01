@@ -3598,7 +3598,7 @@
     "category": "Computação",
     "description_pt": "Explicação educativa em português sobre o mecanismo CSMA/CA usado para evitar colisões em redes sem fio Wi-Fi.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-csma-ca-ogv.pt.vtt",
     "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
     "license_basis": "Wikimedia Commons: CC BY-SA 4.0 — Nilsonmori",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:CSMA-CA.ogv",
@@ -3609,7 +3609,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/CSMA-CA.ogv/960px-CSMA-CA.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:CSMA-CA.ogv",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-csma-ca-ogv.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Explorando e consertando ontologias na modelagem de dados",
@@ -3686,7 +3688,7 @@
     "category": "Engenharia",
     "description_pt": "Documentário curto em português sobre a infraestrutura, guindastes e logística de grande porte no Porto de Santos.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-conheca-como-funciona-a-btp-operadora-no-porto-de-santos-webm.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — CartaCapital",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Conhe%C3%A7a_como_funciona_a_BTP%2C_operadora_no_Porto_de_Santos.webm",
@@ -3697,7 +3699,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Conhe%C3%A7a_como_funciona_a_BTP%2C_operadora_no_Porto_de_Santos.webm/960px-Conhe%C3%A7a_como_funciona_a_BTP%2C_operadora_no_Porto_de_Santos.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Conheça como funciona a BTP, operadora no Porto de Santos.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-conheca-como-funciona-a-btp-operadora-no-porto-de-santos-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Arquivo S - O Congresso Nacional na construção de Brasília",
@@ -5005,7 +5009,7 @@
     "category": "Ônibus Espaciais e Exploração Espacial",
     "description_pt": "Para comemorar o 40o aniversário da Apollo 11, a NASA lançou um vídeo parcialmente restaurado de uma série de 15 momentos memoráveis do Moonwalk 20 de julho. O material fonte para o projeto de restauração é o melhor do vídeo disponível em formato de transmissão. Lowry Digital, Burbank, Calif., está aumentando significativamente a vide",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/partiallyrestoredvideoeventsfromtheapollo11mission.pt.vtt",
     "license": "Domínio público (NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pela NASA (governo federal dos EUA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/PartiallyRestoredVideoEventsFromTheApollo11Mission",
@@ -5017,7 +5021,10 @@
     "source": "Internet Archive",
     "source_id": "PartiallyRestoredVideoEventsFromTheApollo11Mission",
     "link_check": "200 OK",
-    "creator": "NASA/Goddard Space Flight Center"
+    "creator": "NASA/Goddard Space Flight Center",
+    "subtitle_pt_url": "subs/partiallyrestoredvideoeventsfromtheapollo11mission.pt.vtt",
+    "subtitle_en_url": "subs/partiallyrestoredvideoeventsfromtheapollo11mission.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "MERCURY/GEMINI/APOLLO OVERVIEW",
@@ -5051,7 +5058,7 @@
     "category": "Ônibus Espaciais e Exploração Espacial",
     "description_pt": " Histórico do Mir de Transporte",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/shuttlemirhistory.pt.vtt",
     "license": "Domínio público (NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pela NASA (governo federal dos EUA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/ShuttleMirHistory",
@@ -5063,7 +5070,10 @@
     "source": "Internet Archive",
     "source_id": "ShuttleMirHistory",
     "link_check": "200 OK",
-    "creator": "NASA"
+    "creator": "NASA",
+    "subtitle_pt_url": "subs/shuttlemirhistory.pt.vtt",
+    "subtitle_en_url": "subs/shuttlemirhistory.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "APOLLO 16MM ONBOARD SELECT VIEWS FROM HDTV TRANSFERS: APOLLO 202 TO 17 (LAUNCH / ONBOARDS)",
@@ -5166,7 +5176,7 @@
     "category": "Oceanos",
     "description_pt": "Este segmento de vídeo da NASA descreve a topografia do fundo do oceano e discute as infiltrações de petróleo e gás no oceano.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/nasa-aeronautics-green-clip27-hd.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/NASA_Aeronautics_Green_Clip27_HD",
@@ -5178,7 +5188,10 @@
     "source": "Internet Archive",
     "source_id": "NASA_Aeronautics_Green_Clip27_HD",
     "link_check": "200 OK",
-    "creator": ""
+    "creator": "",
+    "subtitle_pt_url": "subs/nasa-aeronautics-green-clip27-hd.pt.vtt",
+    "subtitle_en_url": "subs/nasa-aeronautics-green-clip27-hd.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Ocean Planet: Final Version",
