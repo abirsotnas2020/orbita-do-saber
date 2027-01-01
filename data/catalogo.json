@@ -328,7 +328,7 @@
     "category": "Física",
     "description_pt": "Um garoto usa seu equipamento de rádio para demonstrar como o som é produzido e transmitido.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Natureof1948/Natureof1948.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/natureof1948.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Natureof1948",
@@ -339,7 +339,10 @@
     "thumbnail_url": "https://archive.org/services/img/Natureof1948",
     "source": "Internet Archive",
     "source_id": "Natureof1948",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/natureof1948.pt.vtt",
+    "subtitle_en_url": "subs/natureof1948.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Facts on Friction",
@@ -914,7 +917,7 @@
     "category": "Biologia",
     "description_pt": "Exploração bem-humorada da vida das abelhas.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/BeeCity1951/BeeCity1951.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/beecity1951.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/BeeCity1951",
@@ -925,7 +928,10 @@
     "thumbnail_url": "https://archive.org/services/img/BeeCity1951",
     "source": "Internet Archive",
     "source_id": "BeeCity1951",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/beecity1951.pt.vtt",
+    "subtitle_en_url": "subs/beecity1951.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Insects",
@@ -2343,7 +2349,7 @@
     "category": "Natureza e Animais",
     "description_pt": "Filme infantil sobre um filhote de bisão.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Billieth1956/Billieth1956.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/billieth1956.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Billieth1956",
@@ -2354,7 +2360,10 @@
     "thumbnail_url": "https://archive.org/services/img/Billieth1956",
     "source": "Internet Archive",
     "source_id": "Billieth1956",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/billieth1956.pt.vtt",
+    "subtitle_en_url": "subs/billieth1956.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Journey through a Day",
@@ -4603,7 +4612,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Filme educativo de 1956 explicando fontes de energia mecânica, elétrica, hidráulica e térmica no cotidiano.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/we_use_power/we_use_power.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/we-use-power.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1956",
     "license_evidence_url": "https://archive.org/details/we_use_power",
@@ -4614,7 +4623,10 @@
     "thumbnail_url": "https://archive.org/services/img/we_use_power",
     "source": "Internet Archive",
     "source_id": "we_use_power",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/we-use-power.pt.vtt",
+    "subtitle_en_url": "subs/we-use-power.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Radio and Television",
@@ -4768,7 +4780,7 @@
     "category": "Física",
     "description_pt": "Experimentos educativos de acústica mostrando ondas sonoras, frequência, ressonância e vibração.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/0097_Nature_of_Sound_The_E00906_09_45_33_00/0097_Nature_of_Sound_The_E00906_09_45_33_00.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/0097-nature-of-sound-the-e00906-09-45-33-00.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1948",
     "license_evidence_url": "https://archive.org/details/0097_Nature_of_Sound_The_E00906_09_45_33_00",
@@ -4779,7 +4791,10 @@
     "thumbnail_url": "https://archive.org/services/img/0097_Nature_of_Sound_The_E00906_09_45_33_00",
     "source": "Internet Archive",
     "source_id": "0097_Nature_of_Sound_The_E00906_09_45_33_00",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/0097-nature-of-sound-the-e00906-09-45-33-00.pt.vtt",
+    "subtitle_en_url": "subs/0097-nature-of-sound-the-e00906-09-45-33-00.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Story of Light, The",
