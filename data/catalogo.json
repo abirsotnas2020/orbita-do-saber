@@ -243,7 +243,7 @@
     "category": "Física",
     "description_pt": "Clássico de animação que explica o que é o átomo, como certos átomos liberam energia e os usos pacíficos da energia nuclear.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/isforAto1953/isforAto1953.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/isforato1953.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/isforAto1953",
@@ -254,7 +254,10 @@
     "thumbnail_url": "https://archive.org/services/img/isforAto1953",
     "source": "Internet Archive",
     "source_id": "isforAto1953",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/isforato1953.pt.vtt",
+    "subtitle_en_url": "subs/isforato1953.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Principles of Electricity",
@@ -2684,7 +2687,7 @@
     "category": "Tecnologia e Indústria",
     "description_pt": "História institucional da RCA sobre o desenvolvimento da televisão até 1956.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/StoryofT1956/StoryofT1956.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/storyoft1956.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/StoryofT1956",
@@ -2695,7 +2698,10 @@
     "thumbnail_url": "https://archive.org/services/img/StoryofT1956",
     "source": "Internet Archive",
     "source_id": "StoryofT1956",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/storyoft1956.pt.vtt",
+    "subtitle_en_url": "subs/storyoft1956.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Magic in the Air",
@@ -3374,7 +3380,7 @@
     "category": "Sociedade e Cultura",
     "description_pt": "Imagina como os costumes da humanidade pareceriam a visitantes de outro planeta.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/ManandHi1954/ManandHi1954.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/manandhi1954.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/ManandHi1954",
@@ -3385,7 +3391,10 @@
     "thumbnail_url": "https://archive.org/services/img/ManandHi1954",
     "source": "Internet Archive",
     "source_id": "ManandHi1954",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/manandhi1954.pt.vtt",
+    "subtitle_en_url": "subs/manandhi1954.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Trance and Dance in Bali",
@@ -4924,7 +4933,7 @@
     "category": "Física",
     "description_pt": "Animação científica premiada explicando estrutura atômica, isótopos, fissão nuclear e física moderna.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/0159_A_is_for_Atom_01_00_48_00/0159_A_is_for_Atom_01_00_48_00.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/0159-a-is-for-atom-01-00-48-00.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1953",
     "license_evidence_url": "https://archive.org/details/0159_A_is_for_Atom_01_00_48_00",
@@ -4935,7 +4944,10 @@
     "thumbnail_url": "https://archive.org/services/img/0159_A_is_for_Atom_01_00_48_00",
     "source": "Internet Archive",
     "source_id": "0159_A_is_for_Atom_01_00_48_00",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/0159-a-is-for-atom-01-00-48-00.pt.vtt",
+    "subtitle_en_url": "subs/0159-a-is-for-atom-01-00-48-00.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Kingdom of Plastics, The",
@@ -4971,7 +4983,7 @@
     "category": "Química",
     "description_pt": "Explica a síntese química de resinas e polímeros industriais e suas aplicações técnicas.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Plastics_2/Plastics_2.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/plastics-2.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1944",
     "license_evidence_url": "https://archive.org/details/Plastics_2",
@@ -4982,7 +4994,10 @@
     "thumbnail_url": "https://archive.org/services/img/Plastics_2",
     "source": "Internet Archive",
     "source_id": "Plastics_2",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/plastics-2.pt.vtt",
+    "subtitle_en_url": "subs/plastics-2.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Preface to Chemistry",
