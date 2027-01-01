@@ -3,6 +3,7 @@
 "use strict";
 
 var CATS = [
+  ["A Saga do Prêmio Nobel", "#EAB308", "🏅"],
   ["Ônibus Espaciais e Exploração Espacial", "#38BDF8", "🚀"],
   ["Oceanos", "#0EA5E9", "🌊"],
   ["Clima e Tempo", "#2DD4BF", "🌦️"],
@@ -71,7 +72,7 @@ function emPortugues(x) { return temAudioDuplo(x) || /portugu/i.test(String(x.la
 function selosHtml(x) {
   var lg = idioma(x);
   var out = '<span class="selo ' + lg[1] + '">' + lg[0] + '</span>';
-  if (x.is_official_embed) out += '<span class="selo oficial">Canal oficial</span>';
+  if (x.is_official_embed && !x.third_party) out += '<span class="selo oficial">Canal oficial</span>';
   if (temLegendaPT(x) && temLegendaEN(x)) out += '<span class="selo legenda">Legenda PT/EN</span>';
   else if (temLegendaPT(x)) out += '<span class="selo legenda">Legenda PT</span>';
   else if (temLegendaEN(x)) out += '<span class="selo en">Legenda EN</span>';
@@ -79,6 +80,7 @@ function selosHtml(x) {
 }
 
 function legendas(x) {
+  if (x.third_party) return "Áudio dublado em português";
   if (x.is_official_embed) return "No player oficial, quando fornecidas pelo canal";
   var parts = [];
   if (temLegendaPT(x)) parts.push("Português");
@@ -99,6 +101,7 @@ function ano(x) { var y = String(x.year || ""); return /^n[aã]o informado/i.tes
 function semUrl(t) { return String(t || "").replace(/\s*\(?https?:\/\/[^\s)]*\)?/g, "").replace(/\s{2,}/g, " ").trim(); }
 function ehCCBY(x) { return /CC BY/i.test(x.license || ""); }
 function credito(x) {
+  if (x.third_party) return x.creator;
   if (x.is_official_embed) return (x.creator || x.source) + " · Incorporação oficial";
   if (x.creator) return x.creator;
   return "";
@@ -535,10 +538,13 @@ Array.prototype.forEach.call(document.querySelectorAll('.menu a[href="#/"]'), fu
 });
 
 /* carga */
-fetch("data/catalogo.json", { cache: "no-cache" })
-  .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-  .then(function (dados) {
-    var arr = Array.isArray(dados) ? dados : (dados.itens || dados.items || []);
+Promise.all([
+  fetch("data/catalogo.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
+  fetch("data/extras.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+])
+  .then(function (res) {
+    var dados = res[0];
+    var arr = (Array.isArray(dados) ? dados : (dados.itens || dados.items || [])).concat(res[1] || []);
     itens = arr.filter(function (x) { return visivelNoBrasil(x) && !proibido(x) && (x.video_file_url || x.embed_url); }).map(function (x) {
       x.id = x.source_id; return x;
     });
