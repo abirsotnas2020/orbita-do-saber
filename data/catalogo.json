@@ -3780,7 +3780,7 @@
     "category": "Geografia",
     "description_pt": "Especial documental em português sobre o Rio São Francisco, suas mudanças ambientais e as comunidades ribeirinhas.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-a-nova-cara-do-velho-chico-especial-multimidia-vencedor-do-premio-v.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — Repórter Brasil",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:A_nova_cara_do_Velho_Chico%2C_especial_multim%C3%ADdia_vencedor_do_Pr%C3%AAmio_Vladimir_Herzog.webm",
@@ -3791,7 +3791,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/A_nova_cara_do_Velho_Chico%2C_especial_multim%C3%ADdia_vencedor_do_Pr%C3%AAmio_Vladimir_Herzog.webm/960px-A_nova_cara_do_Velho_Chico%2C_especial_multim%C3%ADdia_vencedor_do_Pr%C3%AAmio_Vladimir_Herzog.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:A nova cara do Velho Chico, especial multimídia vencedor do Prêmio Vladimir Herzog.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-a-nova-cara-do-velho-chico-especial-multimidia-vencedor-do-premio-v.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Enfoque sistêmico na gestão ambiental - Milton Lafourcade Asmus, 25.09.2024",
@@ -4925,7 +4927,7 @@
     "category": "Ônibus Espaciais e Exploração Espacial",
     "description_pt": " Saiba mais sobre a reação química que ocorre quando hidrogênio líquido e oxigênio líquido são combinados para operar os três motores principais do ônibus espacial. Veja como esta explosão controlada move o ônibus espacial para a órbita.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/nasa-launchpad-ssmes-hd.pt.vtt",
     "license": "Domínio público (NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pela NASA (governo federal dos EUA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/NASA_Launchpad_SSMEs_HD",
@@ -4937,7 +4939,10 @@
     "source": "Internet Archive",
     "source_id": "NASA_Launchpad_SSMEs_HD",
     "link_check": "200 OK",
-    "creator": "NASA eClips"
+    "creator": "NASA eClips",
+    "subtitle_pt_url": "subs/nasa-launchpad-ssmes-hd.pt.vtt",
+    "subtitle_en_url": "subs/nasa-launchpad-ssmes-hd.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubble Hardware Loaded into Atlantis' Payload Bay",
@@ -4971,7 +4976,7 @@
     "category": "Ônibus Espaciais e Exploração Espacial",
     "description_pt": " Saiba como os engenheiros da NASA usam equações matemáticas para determinar quando lançar o ônibus espacial para que ele atraque com sucesso com a Estação Espacial Internacional. Saiba sobre a gravidade, o plano de órbita e outros fatores que influenciam as janelas de lançamento.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/RealWorldCalculatingShuttleLaunchWindows/RW40_SubRip.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/realworldcalculatingshuttlelaunchwindows.pt.vtt",
     "license": "Domínio público (NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pela NASA (governo federal dos EUA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/RealWorldCalculatingShuttleLaunchWindows",
@@ -4983,7 +4988,10 @@
     "source": "Internet Archive",
     "source_id": "RealWorldCalculatingShuttleLaunchWindows",
     "link_check": "200 OK",
-    "creator": "NASA eClips"
+    "creator": "NASA eClips",
+    "subtitle_pt_url": "subs/realworldcalculatingshuttlelaunchwindows.pt.vtt",
+    "subtitle_en_url": "subs/realworldcalculatingshuttlelaunchwindows.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "APOLLO 16 MM LAUNCH VIEWS",
@@ -5354,7 +5362,7 @@
     "category": "Oceanos",
     "description_pt": " Título: Benefícios da ISS para a Humanidade: Encontrados no Mar Descrição: A investigação do Sistema ID de Naves na Estação Espacial Internacional demonstrou a capacidade de um receptor de rádio baseado no espaço rastrear o sinal do Sistema de Identificação Automática de uma Nave (AIS), o equivalente marinho do sistema de controle de tráfego aéreo.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/iss-benefits-for-humanity-found-at-sea.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/ISS-Benefits-For-Humanity_Found-at-Sea",
@@ -5366,7 +5374,10 @@
     "source": "Internet Archive",
     "source_id": "ISS-Benefits-For-Humanity_Found-at-Sea",
     "link_check": "200 OK",
-    "creator": "NASA"
+    "creator": "NASA",
+    "subtitle_pt_url": "subs/iss-benefits-for-humanity-found-at-sea.pt.vtt",
+    "subtitle_en_url": "subs/iss-benefits-for-humanity-found-at-sea.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Ocean Planet: Final Version with Credits",
@@ -5501,7 +5512,7 @@
     "category": "Clima e Tempo",
     "description_pt": "Este segmento de vídeo da NASA olha para o tempo espacial e examina as principais ramificações que o tempo espacial pode ter na Terra.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em processamento",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/rw-spaceweather-oc.pt.vtt",
     "license": "Domínio público (NOAA/NASA / Governo Federal dos EUA)",
     "license_basis": "Obra produzida por agência do governo federal dos EUA (NOAA/NASA), sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/RW_SpaceWeather_oc",
@@ -5513,7 +5524,10 @@
     "source": "Internet Archive",
     "source_id": "RW_SpaceWeather_oc",
     "link_check": "200 OK",
-    "creator": ""
+    "creator": "",
+    "subtitle_pt_url": "subs/rw-spaceweather-oc.pt.vtt",
+    "subtitle_en_url": "subs/rw-spaceweather-oc.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Space Station captures views of dangerous Hurricane Lane",
