@@ -80,7 +80,7 @@
     "category": "Química",
     "description_pt": "Apresenta a indústria do petróleo e a dependência da sociedade em relação ao óleo e aos produtos petroquímicos.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/OilforAl1949/OilforAl1949.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/oilforal1949.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/OilforAl1949",
@@ -91,7 +91,10 @@
     "thumbnail_url": "https://archive.org/services/img/OilforAl1949",
     "source": "Internet Archive",
     "source_id": "OilforAl1949",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/oilforal1949.pt.vtt",
+    "subtitle_en_url": "subs/oilforal1949.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Fire",
@@ -268,7 +271,7 @@
     "category": "Física",
     "description_pt": "Explica a estrutura da matéria e o movimento dos elétrons, o fluxo de corrente e define volt, ampère e ohm.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/principles_of_electricity/principles_of_electricity.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/principles-of-electricity.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/principles_of_electricity",
@@ -279,7 +282,10 @@
     "thumbnail_url": "https://archive.org/services/img/principles_of_electricity",
     "source": "Internet Archive",
     "source_id": "principles_of_electricity",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/principles-of-electricity.pt.vtt",
+    "subtitle_en_url": "subs/principles-of-electricity.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Electromagnetism",
@@ -3036,7 +3042,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Filme de educação sexual que apresenta a anatomia e a fisiologia da reprodução humana em termos médicos.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/HumanRep1947/HumanRep1947.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/humanrep1947.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/HumanRep1947",
@@ -3047,7 +3053,10 @@
     "thumbnail_url": "https://archive.org/services/img/HumanRep1947",
     "source": "Internet Archive",
     "source_id": "HumanRep1947",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/humanrep1947.pt.vtt",
+    "subtitle_en_url": "subs/humanrep1947.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "We Heard the Bells: The Influenza of 1918",
@@ -4658,7 +4667,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Filme didático clássico explicando as seis funções fundamentais dos tubos eletrônicos e circuitos elétricos.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/electronics_at_work/electronics_at_work.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/electronics-at-work.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1943",
     "license_evidence_url": "https://archive.org/details/electronics_at_work",
@@ -4669,7 +4678,10 @@
     "thumbnail_url": "https://archive.org/services/img/electronics_at_work",
     "source": "Internet Archive",
     "source_id": "electronics_at_work",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/electronics-at-work.pt.vtt",
+    "subtitle_en_url": "subs/electronics-at-work.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Freedom and Power (Part I)",
@@ -6163,7 +6175,7 @@
     "category": "Florestas",
     "description_pt": " Como são produzidos jornais, começando na floresta.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/TreestoT1937/TreestoT1937.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/treestot1937.pt.vtt",
     "license": "Domínio público (USDA Forest Service / NPS / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pelo USDA Forest Service / NPS / NASA, sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/TreestoT1937",
@@ -6175,7 +6187,10 @@
     "source": "Internet Archive",
     "source_id": "TreestoT1937",
     "link_check": "200 OK",
-    "creator": "Wilding Picture Productions, Inc. Chicago"
+    "creator": "Wilding Picture Productions, Inc. Chicago",
+    "subtitle_pt_url": "subs/treestot1937.pt.vtt",
+    "subtitle_en_url": "subs/treestot1937.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Forestry and Forest Industries",
