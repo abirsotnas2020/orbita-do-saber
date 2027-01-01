@@ -411,7 +411,7 @@ function montarEmbed(x, url) {
 }
 function mostrarErro(x) {
   modoAtual = "erro"; videoEl = null;
-  $("#pl-palco").innerHTML = '<div class="erro"><p>Não foi possível carregar o vídeo agora.</p><a class="btn secundario" href="' + esc(x.page_url) + '" target="_blank" rel="noopener noreferrer">Assistir na página de origem</a></div>';
+  $("#pl-palco").innerHTML = '<div class="erro"><p>Não foi possível carregar o vídeo agora. Tente novamente em instantes.</p></div>';
 }
 
 function abrirPlayer(id) {
@@ -437,7 +437,7 @@ function atualizarInfo(x) {
     + (x.title_original && x.title_original !== x.title_pt ? '<p class="orig">Título original: ' + esc(x.title_original) + '</p>' : "")
     + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + selosHtml(x) + '</p>'
     + '<div class="pl-acoes"><button type="button" class="btn secundario" data-lista="' + esc(x.id) + '" aria-pressed="' + na + '">' + (na ? "✓ Na minha lista" : "+ Minha lista") + '</button>'
-    + '<a class="btn secundario" href="' + esc(x.page_url) + '" target="_blank" rel="noopener noreferrer">Página de origem ↗</a></div>'
+    + '</div>'
     + '<p class="desc">' + esc(x.description_pt) + '</p>'
     + '<dl class="dados"><div><dt>Ano</dt><dd>' + esc(ano(x) || "Não informado") + '</dd></div>'
     + '<div><dt>Duração</dt><dd>' + esc(duracaoLonga(x)) + '</dd></div>'
