@@ -2064,7 +2064,7 @@
     "category": "Geopolítica",
     "description_pt": "Filme educacional da época da Guerra Fria sobre o comunismo e o conflito ideológico do período.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Communis1952/Communis1952.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/communis1952.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Communis1952",
@@ -2075,7 +2075,10 @@
     "thumbnail_url": "https://archive.org/services/img/Communis1952",
     "source": "Internet Archive",
     "source_id": "Communis1952",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/communis1952.pt.vtt",
+    "subtitle_en_url": "subs/communis1952.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Immigration",
@@ -2739,7 +2742,7 @@
     "category": "Tecnologia e Indústria",
     "description_pt": "Explica a teoria, o funcionamento e a utilidade dos helicópteros.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Helicopt1953/Helicopt1953.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/helicopt1953.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Helicopt1953",
@@ -2750,7 +2753,10 @@
     "thumbnail_url": "https://archive.org/services/img/Helicopt1953",
     "source": "Internet Archive",
     "source_id": "Helicopt1953",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/helicopt1953.pt.vtt",
+    "subtitle_en_url": "subs/helicopt1953.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "From Stump to Ship",
@@ -3523,7 +3529,7 @@
     "category": "Sociedade e Cultura",
     "description_pt": "Apresenta o sistema de plantações e seus efeitos na cultura do sul dos Estados Unidos, com uma visão eurocêntrica típica da época.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Plantati1950/Plantati1950.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/plantati1950.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Plantati1950",
@@ -3534,7 +3540,10 @@
     "thumbnail_url": "https://archive.org/services/img/Plantati1950",
     "source": "Internet Archive",
     "source_id": "Plantati1950",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/plantati1950.pt.vtt",
+    "subtitle_en_url": "subs/plantati1950.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Como a eletricidade chega às nossas casas",
@@ -4525,7 +4534,7 @@
     "category": "Engenharia",
     "description_pt": "Filme técnico educativo explicando atrito, metais, engrenagens e a ciência da lubrificação mecânica.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/ToughFri1938/ToughFri1938.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/toughfri1938.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1938",
     "license_evidence_url": "https://archive.org/details/ToughFri1938",
@@ -4536,7 +4545,10 @@
     "thumbnail_url": "https://archive.org/services/img/ToughFri1938",
     "source": "Internet Archive",
     "source_id": "ToughFri1938",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/toughfri1938.pt.vtt",
+    "subtitle_en_url": "subs/toughfri1938.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Electronics At Work",
@@ -4824,7 +4836,7 @@
     "category": "Física",
     "description_pt": "Explica a física das ondas sonoras convertidas em sinais elétricos e ópticos no cinema.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/SoundRec1943/SoundRec1943.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/soundrec1943.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1943",
     "license_evidence_url": "https://archive.org/details/SoundRec1943",
@@ -4835,7 +4847,10 @@
     "thumbnail_url": "https://archive.org/services/img/SoundRec1943",
     "source": "Internet Archive",
     "source_id": "SoundRec1943",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/soundrec1943.pt.vtt",
+    "subtitle_en_url": "subs/soundrec1943.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "A is for Atom",
