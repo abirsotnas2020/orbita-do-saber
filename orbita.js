@@ -376,7 +376,7 @@ function montarVideo(x, inicio) {
   palco.appendChild(v);
   videoEl = v;
   pintarControles(x);
-  aplicarLegenda(padraoSub);
+  aplicarLegenda(padraoSub); setTimeout(function () { aplicarLegenda(legendaAtiva); }, 150);
 
   var falhou = false;
   function falha() {
