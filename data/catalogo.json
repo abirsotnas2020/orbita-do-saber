@@ -140,7 +140,7 @@
     "category": "Química",
     "description_pt": "Acompanha o petróleo da perfuração ao transporte, refino e consumo, com narração de Lowell Thomas.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/MorePowe1930/MorePowe1930.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/morepowe1930.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/MorePowe1930",
@@ -151,7 +151,9 @@
     "thumbnail_url": "https://archive.org/services/img/MorePowe1930",
     "source": "Internet Archive",
     "source_id": "MorePowe1930",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/morepowe1930.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Story of Gasoline",
@@ -360,7 +362,7 @@
     "category": "Física",
     "description_pt": "Explica de forma didática os raios X e a radiação.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/Takingth1940/Takingth1940.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/takingth1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Takingth1940",
@@ -371,7 +373,9 @@
     "thumbnail_url": "https://archive.org/services/img/Takingth1940",
     "source": "Internet Archive",
     "source_id": "Takingth1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/takingth1940.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Science in Action: The Flow of Heat (Part I)",
@@ -474,7 +478,7 @@
     "category": "Física",
     "description_pt": "Filme de estilo surreal sobre a medição de quantidades muito pequenas na engenharia.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/Precisel1937/Precisel1937.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/precisel1937.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Precisel1937",
@@ -485,7 +489,9 @@
     "thumbnail_url": "https://archive.org/services/img/Precisel1937",
     "source": "Internet Archive",
     "source_id": "Precisel1937",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/precisel1937.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Heavenly Bodies",
@@ -1182,7 +1188,7 @@
     "category": "Cosmologia",
     "description_pt": "Explica o que são os buracos negros e como as observações modernas confirmaram sua existência.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-43-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_43.webm",
@@ -1193,7 +1199,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hubblecast_43.webm/960px-Hubblecast_43.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 43.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-43-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 47: Pandora's Cluster (Abell 2744)",
@@ -4164,7 +4172,7 @@
     "category": "Engenharia",
     "description_pt": "Documentário técnico de 1956 sobre grandes projetos de engenharia civil, mecânica, aeronáutica e industrial.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/American1956/American1956.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/american1956.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1956",
     "license_evidence_url": "https://archive.org/details/American1956",
@@ -4175,7 +4183,9 @@
     "thumbnail_url": "https://archive.org/services/img/American1956",
     "source": "Internet Archive",
     "source_id": "American1956",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/american1956.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Tacoma Narrows Bridge Collapse (Sound Version) (Standard 4:3)",
