@@ -3,6 +3,7 @@
 "use strict";
 
 var CATS = [
+  ["Cosmos, de Carl Sagan", "#818CF8", "🪐"],
   ["A Saga do Prêmio Nobel", "#EAB308", "🏅"],
   ["Ônibus Espaciais e Exploração Espacial", "#38BDF8", "🚀"],
   ["Oceanos", "#0EA5E9", "🌊"],
