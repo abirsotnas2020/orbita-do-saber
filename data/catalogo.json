@@ -3968,7 +3968,7 @@
     "category": "Astronomia",
     "description_pt": "Documentário curto da ESA/Hubble sobre interações gravitacionais e fusões de galáxias observadas no espaço profundo.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em geração",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-02-webm.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — ESA/Hubble (M. Kornmesser &amp; L. L. Christensen)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_02.webm",
@@ -3979,7 +3979,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Hubblecast_02.webm/500px-Hubblecast_02.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 02.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-hubblecast-02-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 03",
@@ -4100,7 +4102,7 @@
     "category": "Astronomia",
     "description_pt": "Episódio científico da série ESA/Hubble (CC BY 4.0) explorando descobertas de astronomia e observação espacial.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em geração",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-103-webm.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — NASA, ESA/Hubble, ESO,LIGO-Virgo, N.R. Tanvir, A.J. Levan and the VIN-ROUGE collaboration, E. Pian et al./S. Smartt &amp",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_103.webm",
@@ -4111,7 +4113,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hubblecast_103.webm/960px-Hubblecast_103.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 103.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-hubblecast-103-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "American Engineer (Part I)",
@@ -4144,7 +4148,7 @@
     "category": "Engenharia",
     "description_pt": "Registro histórico essencial de engenharia estrutural mostrando a ressonância aeroelástica que derrubou a ponte de Tacoma.",
     "language": "Inglês",
-    "subtitles": "Sem legendas na fonte",
+    "subtitles": "Legendas em português (WebVTT): subs/sf121.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1940",
     "license_evidence_url": "https://archive.org/details/SF121",
@@ -4155,7 +4159,9 @@
     "thumbnail_url": "https://archive.org/services/img/SF121",
     "source": "Internet Archive",
     "source_id": "SF121",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/sf121.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Around the Corner",
