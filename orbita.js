@@ -3,11 +3,14 @@
 "use strict";
 
 var CATS = [
-  ["Química", "#34D399", "⚗️"],
+  ["Engenharia", "#F59E0B", "🏗️"],
+  ["Eletricidade e Energia", "#FACC15", "⚡"],
   ["Física", "#60A5FA", "🧲"],
+  ["Química", "#34D399", "⚗️"],
   ["Astronomia", "#A78BFA", "🔭"],
-  ["Biologia", "#A3E635", "🧬"],
   ["Cosmologia", "#E879F9", "🌌"],
+  ["Computação", "#38BDF8", "💻"],
+  ["Biologia", "#A3E635", "🧬"],
   ["História", "#FB923C", "🏛️"],
   ["Geografia", "#2DD4BF", "🗺️"],
   ["Geopolítica", "#FB7185", "🌐"],
@@ -112,7 +115,7 @@ function cartao(x, opts) {
   return '<button type="button" class="card" data-id="' + esc(x.id) + '" aria-label="' + esc(x.title_pt + (ano(x) ? ", " + ano(x) : "")) + '">'
     + '<span class="thumb"><span class="ph" aria-hidden="true">' + (opts.icone || "🎬") + '</span>'
     + '<img loading="lazy" decoding="async" alt="" src="' + esc(x.thumbnail_url) + '">'
-    + '<span class="selo ' + lg[1] + '">' + lg[0] + '</span>'
+    + '<span class="selos">' + selosHtml(x) + '</span>'
     + (x.duration ? '<span class="dur">' + esc(x.duration) + '</span>' : "")
     + (p ? '<span class="prog"><i style="width:' + Math.max(p, 3) + '%"></i></span>' : "")
     + '</span>'
@@ -155,7 +158,7 @@ function pintarHero() {
   $("#hero").innerHTML = '<img class="hero-bg" alt="" src="' + esc(x.thumbnail_url) + '">'
     + '<div class="hero-in"><p class="kicker">Em destaque · ' + esc(x.category) + '</p>'
     + '<h1>' + esc(x.title_pt) + '</h1>'
-    + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + '<span class="selo ' + lg[1] + '">' + lg[0] + '</span></p>'
+    + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + selosHtml(x) + '</p>'
     + '<p class="desc">' + esc(x.description_pt) + '</p>'
     + '<div class="acoes"><button type="button" class="btn primario" data-id="' + esc(x.id) + '"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></svg>' + (t > 5 ? "Continuar" : "Assistir") + '</button>'
     + '<button type="button" class="btn secundario" data-lista="' + esc(x.id) + '" aria-pressed="' + na + '">' + (na ? "✓ Na minha lista" : "+ Minha lista") + '</button></div>'
@@ -170,6 +173,8 @@ function pintarInicio() {
   if (cont.length) h += fileira("Continuar assistindo", cont.map(function (e) { return porId[e.id]; }), { cor: "#FB923C", progresso: true, remover: true, chave: "continuar" });
   var ml = lista();
   if (ml.length) h += fileira("Minha lista", ml.map(function (id) { return porId[id]; }), { cor: "#E879F9", chave: "lista" });
+  var pt = itens.filter(emPortugues);
+  if (pt.length) h += fileira("Em português (áudio ou Legenda PT)", pt, { cor: "#10B981", icone: "🇧🇷", verTudo: "__PT__", chave: "portugues" });
   CATS.forEach(function (c) {
     var l = itens.filter(function (x) { return x.category === c[0]; });
     h += fileira(c[0], l, { cor: c[1], icone: c[2], verTudo: c[0], chave: c[0] });
@@ -178,7 +183,9 @@ function pintarInicio() {
   ligarImagens($("#fileiras"));
 }
 function pintarChips() {
-  var h = '<button type="button" class="chip" data-cat="" aria-pressed="' + (!estado.cat) + '">Todas<small>' + itens.length + '</small></button>';
+  var nPt = itens.filter(emPortugues).length;
+  var h = '<button type="button" class="chip" data-cat="" aria-pressed="' + (!estado.cat) + '">Todas<small>' + itens.length + '</small></button>'
+    + '<button type="button" class="chip" data-cat="__PT__" aria-pressed="' + (estado.cat === "__PT__") + '">🇧🇷 Em português<small>' + nPt + '</small></button>';
   CATS.forEach(function (c) {
     var n = itens.filter(function (x) { return x.category === c[0]; }).length;
     if (!n) return;
@@ -189,15 +196,16 @@ function pintarChips() {
 function resultados() {
   var q = norm(estado.busca).trim().split(/\s+/).filter(Boolean);
   return itens.filter(function (x) {
-    if (estado.cat && x.category !== estado.cat) return false;
+    if (estado.cat === "__PT__") { if (!emPortugues(x)) return false; } else if (estado.cat && x.category !== estado.cat) return false;
     if (!q.length) return true;
-    var alvo = norm([x.title_pt, x.title_original, x.category, x.description_pt, x.year, idioma(x)[0]].join(" "));
+    var alvo = norm([x.title_pt, x.title_original, x.category, x.description_pt, x.year, idioma(x)[0], temLegendaPT(x) ? "legenda pt portugues" : ""].join(" "));
     return q.every(function (t) { return alvo.indexOf(t) >= 0; });
   });
 }
 function pintarResultados() {
   var r = resultados(), el = $("#vista-resultados");
-  var titulo = estado.busca ? 'Resultados para “' + estado.busca + '”' : estado.cat;
+  var catLabel = estado.cat === "__PT__" ? "Em português (áudio ou Legenda PT)" : estado.cat;
+  var titulo = estado.busca ? 'Resultados para “' + estado.busca + '”' : catLabel;
   el.innerHTML = '<h1>' + esc(titulo) + '</h1><p class="sub">' + r.length + (r.length === 1 ? " documentário" : " documentários") + (estado.busca && estado.cat ? " em " + esc(estado.cat) : "") + '</p>'
     + (r.length ? '<div class="grade">' + r.map(function (x) { return cartao(x); }).join("") + '</div>'
       : '<div class="vazio"><b>Nenhum documentário encontrado</b>Tente outra palavra ou escolha outra categoria.</div>');
@@ -216,10 +224,12 @@ function rota() {
   var m = h.match(/^#\/assistir\/(.+)$/);
   if (m) { try { return { nome: "assistir", id: decodeURIComponent(m[1]) }; } catch (e) { return { nome: "assistir", id: m[1] }; } }
   if (/^#\/lista/.test(h)) return { nome: "lista" };
+  if (/^#\/portugues/.test(h)) return { nome: "portugues" };
   return { nome: "inicio" };
 }
 function pintar() {
   var r = rota();
+  if (r.nome === "portugues" && estado.cat !== "__PT__") { estado.cat = "__PT__"; pintarChips(); }
   var filtrando = !!(estado.busca || estado.cat);
   $("#vista-lista").hidden = r.nome === "lista" ? false : true;
   $("#vista-resultados").hidden = r.nome === "lista" || !filtrando;
@@ -228,7 +238,8 @@ function pintar() {
   else if (filtrando) pintarResultados();
   else pintarInicio();
   Array.prototype.forEach.call(document.querySelectorAll(".menu [data-nav]"), function (a) {
-    a.classList.toggle("on", (a.getAttribute("data-nav") === "lista") === (r.nome === "lista"));
+    var nav = a.getAttribute("data-nav");
+    a.classList.toggle("on", (nav === "lista" && r.nome === "lista") || (nav === "portugues" && (r.nome === "portugues" || estado.cat === "__PT__")) || (nav === "inicio" && r.nome === "inicio" && !estado.cat));
   });
   if (r.nome === "assistir" && porId[r.id]) abrirPlayer(r.id);
   else if (!$("#player").hidden) fecharPlayer(true);
@@ -247,7 +258,17 @@ function montarVideo(x, inicio) {
   v.poster = x.thumbnail_url;
   v.src = x.video_file_url;
   v.setAttribute("aria-label", x.title_pt);
+  if (temLegendaPT(x)) {
+    var tr = document.createElement("track");
+    tr.kind = "subtitles";
+    tr.srclang = "pt";
+    tr.label = "Português";
+    tr.src = x.subtitle_pt_url;
+    tr.default = true;
+    v.appendChild(tr);
+  }
   palco.appendChild(v);
+  if (temLegendaPT(x) && v.textTracks && v.textTracks[0]) { try { v.textTracks[0].mode = "showing"; } catch (e) {} }
   videoEl = v;
   var falhou = false;
   function falha() {
@@ -304,7 +325,7 @@ function atualizarInfo(x) {
   $("#pl-info").innerHTML = '<p class="kicker">' + esc(x.category) + '</p>'
     + '<h1 id="pl-titulo">' + esc(x.title_pt) + '</h1>'
     + (x.title_original && x.title_original !== x.title_pt ? '<p class="orig">Título original: ' + esc(x.title_original) + '</p>' : "")
-    + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + '<span class="selo ' + lg[1] + '">' + lg[0] + '</span></p>'
+    + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + selosHtml(x) + '</p>'
     + '<div class="pl-acoes"><button type="button" class="btn secundario" data-lista="' + esc(x.id) + '" aria-pressed="' + na + '">' + (na ? "✓ Na minha lista" : "+ Minha lista") + '</button>'
     + '<a class="btn secundario" href="' + esc(x.page_url) + '" target="_blank" rel="noopener noreferrer">Página de origem ↗</a></div>'
     + '<p class="desc">' + esc(x.description_pt) + '</p>'
@@ -332,7 +353,7 @@ function fecharPlayer(semRota) {
   videoEl = null; atual = null;
   pl.hidden = true;
   document.body.classList.remove("travado");
-  document.title = "Órbita do Saber — Documentários de domínio público | ROCKET.DEV";
+  document.title = "Órbita do Saber — Streaming de Documentários e Educação";
   if (!semRota && rota().nome === "assistir") {
     if (history.length > 1) history.back(); else location.hash = "#/";
   }

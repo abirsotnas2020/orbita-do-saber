@@ -170,3 +170,8 @@ button{font:inherit;color:inherit}
 .aviso{padding:24px var(--pad)}
 
 .search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+
+.selo.legenda{background:rgba(16,185,129,.92);color:#041f15;border:1px solid rgba(52,211,153,.6)}
+.selos{position:absolute;top:7px;left:7px;display:flex;flex-wrap:wrap;gap:4px;z-index:2;max-width:calc(100% - 14px)}
+.selos .selo{position:static}
+video::cue{background:rgba(7,9,15,.82);color:#f8fafc;font:600 16px/1.35 system-ui,-apple-system,sans-serif;text-shadow:0 1px 2px #000}
