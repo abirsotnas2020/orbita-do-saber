@@ -182,22 +182,162 @@ function fileira(titulo, lista_, opts) {
     + '</div></section>';
 }
 
+/* destaques rotativos */
+var DESTAQUES = [
+  {"id":"File:Hubblecast 128 – 30 Years of Science with the Hubble Space Telescope.webm","img":"hubble","credito":"NASA, ESA, J. Hester e A. Loll","licenca":"Domínio público","fonte":"https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg","licUrl":"","pos":"60% 45%"},
+  {"id":"File:Acompanhe ação do Ibama contra o desmatamento ilegal na Amazônia.webm","img":"floresta","credito":"Neil Palmer/CIAT","licenca":"CC BY-SA 2.0","fonte":"https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(4).jpg","licUrl":"https://creativecommons.org/licenses/by-sa/2.0","pos":"65% 50%"},
+  {"id":"atom_and_biological_science","img":"dna","credito":"geralt","licenca":"CC0","fonte":"https://commons.wikimedia.org/wiki/File:DNA_strands.jpg","licUrl":"http://creativecommons.org/publicdomain/zero/1.0/deed.en","pos":"65% 50%"},
+  {"id":"OW-Jason2","img":"oceano","credito":"Toby Hudson","licenca":"CC BY-SA 3.0","fonte":"https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg","licUrl":"https://creativecommons.org/licenses/by-sa/3.0","pos":"65% 50%"},
+  {"id":"NASA_OurWorld_SageIII__HD","img":"terra","credito":"NASA","licenca":"Domínio público","fonte":"https://commons.wikimedia.org/wiki/File:Cloudscape_Over_the_Philippine_Sea.jpg","licUrl":"","pos":"60% 45%"},
+  {"id":"American1956","img":"engenharia","credito":"Frank Schulenburg","licenca":"CC BY-SA 4.0","fonte":"https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg","licUrl":"https://creativecommons.org/licenses/by-sa/4.0","pos":"35% 50%"},
+  {"id":"yt:5BNPeFHU7QQ","img":"cosmos","credito":"NASA e ESA","licenca":"Domínio público","fonte":"https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg","licUrl":"","pos":"55% 50%"},
+  {"id":"NavajoCa1954","img":"deserto","credito":"Domenico Convertini","licenca":"CC BY-SA 2.0","fonte":"https://commons.wikimedia.org/wiki/File:Monument_Valley,_Utah,_USA_(23611451292).jpg","licUrl":"https://creativecommons.org/licenses/by-sa/2.0","pos":"65% 50%"}
+];
+var heroAtual = 0, heroHover = false, heroFoco = false, heroPausado = false, heroToque = null;
+var movimentoReduzido = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+function reduzMovimento() { return !!(movimentoReduzido && movimentoReduzido.matches); }
+
+function fotoCredito(d) {
+  return '<a href="' + esc(d.fonte) + '" target="_blank" rel="noopener noreferrer">' + esc(d.credito) + '</a> · '
+    + (d.licUrl && /CC BY/.test(d.licenca) ? '<a href="' + esc(d.licUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(d.licenca) + '</a>' : esc(d.licenca));
+}
+function carregarHero(i) {
+  var slides = $("#hero").querySelectorAll(".hero-slide");
+  if (!slides.length) return;
+  var img = slides[(i + slides.length) % slides.length].querySelector("img");
+  if (img && img.hasAttribute("data-src")) {
+    img.setAttribute("sizes", "100vw");
+    img.setAttribute("srcset", img.getAttribute("data-srcset"));
+    img.setAttribute("src", img.getAttribute("data-src"));
+    img.removeAttribute("data-src");
+    img.removeAttribute("data-srcset");
+  }
+}
+function mostrarHero(i) {
+  var hero = $("#hero"), slides = hero.querySelectorAll(".hero-slide");
+  if (!slides.length) return;
+  heroAtual = (i + slides.length) % slides.length;
+  carregarHero(heroAtual);
+  Array.prototype.forEach.call(slides, function (s, n) {
+    var on = n === heroAtual;
+    s.classList.toggle("ativo", on);
+    s.setAttribute("aria-hidden", String(!on));
+    s.inert = !on;
+  });
+  Array.prototype.forEach.call(hero.querySelectorAll("[data-hero-ir]"), function (b, n) {
+    b.classList.toggle("ativo", n === heroAtual);
+    b.setAttribute("aria-current", n === heroAtual ? "true" : "false");
+  });
+  hero.setAttribute("data-hero", slides[heroAtual].getAttribute("data-slide-id"));
+  heroTimer = 0;
+}
+var heroTimer = 0;
 /* início */
 function pintarHero() {
-  var x = porId[DESTAQUE] || itens.filter(function (i) { return i.category === "Cosmologia"; })[0] || itens[0];
-  if (!x) return;
-  var na = naLista(x.id), t = tempoDe(x.id);
-  $("#hero").innerHTML = '<img class="hero-bg" alt="" src="' + esc(x.thumbnail_url) + '">'
-    + '<div class="hero-in"><p class="kicker">Em destaque · ' + esc(x.category) + '</p>'
-    + '<h1>' + esc(x.title_pt) + '</h1>'
-    + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + selosHtml(x) + '</p>'
-    + '<p class="desc">' + esc(x.description_pt) + '</p>'
-    + '<div class="acoes"><button type="button" class="btn primario" data-id="' + esc(x.id) + '"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></svg>' + (t > 5 ? "Continuar" : "Assistir") + '</button>'
-    + '<button type="button" class="btn secundario" data-lista="' + esc(x.id) + '" aria-pressed="' + na + '">' + (na ? "✓ Na minha lista" : "+ Minha lista") + '</button></div>'
-    + (credito(x) ? '<p class="fonte">Crédito: ' + esc(credito(x)) + '</p>' : "")
-    + '</div>';
-  $("#hero").setAttribute("data-hero", x.id);
+  var hero = $("#hero");
+  var ds = DESTAQUES.filter(function (d) { return porId[d.id]; });
+  if (!ds.length) {
+    var x0 = porId[DESTAQUE] || itens.filter(function (i) { return i.category === "Cosmologia"; })[0] || itens[0];
+    if (!x0) return;
+    ds = [{ id: x0.id, img: "", credito: "", licenca: "", fonte: "", pos: "center 30%" }];
+  }
+  if (heroAtual >= ds.length) heroAtual = 0;
+  hero.innerHTML = '<div class="hero-slides">' + ds.map(function (d, i) {
+    var x = porId[d.id], na = naLista(x.id), t = tempoDe(x.id);
+    var src = d.img ? "img/hero/" + d.img + ".webp" : (x.thumbnail_url || "");
+    var set = d.img ? "img/hero/" + d.img + "-900.webp 900w, img/hero/" + d.img + ".webp 1920w" : "";
+    var imagem;
+    if (i === heroAtual) {
+      imagem = '<img class="hero-bg" alt="" width="1920" height="1080" decoding="async" fetchpriority="high" style="--pos:' + d.pos + '" '
+        + (set ? 'sizes="100vw" srcset="' + esc(set) + '" ' : '') + 'src="' + esc(src) + '">';
+    } else {
+      imagem = '<img class="hero-bg" alt="" width="1920" height="1080" decoding="async" style="--pos:' + d.pos + '" data-srcset="' + esc(set) + '" data-src="' + esc(src) + '">';
+    }
+    var categoria = x.category === "Parceiros oficiais" ? "Cosmologia" : x.category;
+    return '<div class="hero-slide" role="group" aria-roledescription="destaque" aria-label="' + (i + 1) + ' de ' + ds.length + '" data-slide-id="' + esc(x.id) + '">'
+      + imagem + '<div class="hero-shade" aria-hidden="true"></div>'
+      + '<div class="hero-in"><p class="kicker">Em destaque · ' + esc(categoria) + '</p>'
+      + '<h1>' + esc(String(x.title_pt || "").trim()) + '</h1>'
+      + '<p class="meta">' + [ano(x), categoria, duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot" aria-hidden="true">•</span>') + selosHtml(x) + '</p>'
+      + '<p class="desc">' + esc(String(x.description_pt || "").trim()) + '</p>'
+      + '<div class="acoes"><button type="button" class="btn primario" data-id="' + esc(x.id) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>' + (t > 5 ? "Continuar" : "Assistir") + '</button>'
+      + '<button type="button" class="btn secundario" data-lista="' + esc(x.id) + '" aria-pressed="' + na + '">' + (na ? "✓ Na minha lista" : "+ Minha lista") + '</button></div></div>'
+      + (d.credito ? '<p class="hero-foto">Imagem: ' + fotoCredito(d) + '</p>' : '')
+      + '</div>';
+  }).join("") + '</div>'
+    + (ds.length > 1 ? '<div class="hero-controles">'
+      + '<button type="button" class="hero-nav" data-hero-passo="-1" aria-label="Destaque anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>'
+      + '<div class="hero-pontos">' + ds.map(function (d, i) {
+        return '<button type="button" class="hero-ponto" data-hero-ir="' + i + '" aria-label="Mostrar destaque ' + (i + 1) + ': ' + esc(String(porId[d.id].title_pt).trim()) + '"><span></span></button>';
+      }).join("") + '</div>'
+      + '<button type="button" class="hero-nav" data-hero-passo="1" aria-label="Próximo destaque"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>'
+      + '<button type="button" class="hero-nav hero-pausa" data-hero-pausa aria-label="' + (heroPausado ? "Retomar rotação automática" : "Pausar rotação automática") + '" aria-pressed="' + heroPausado + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (heroPausado ? "M8 5l11 7-11 7z" : "M9 5v14M15 5v14") + '"/></svg></button>'
+      + '</div>' : '');
+  hero.classList.add("hero-carrossel");
+  hero.setAttribute("aria-roledescription", "carrossel");
+  Array.prototype.forEach.call(hero.querySelectorAll(".hero-bg"), function (img) {
+    img.addEventListener("error", function () {
+      var slide = img.closest(".hero-slide"), x = slide && porId[slide.getAttribute("data-slide-id")];
+      if (x && x.thumbnail_url && !img.hasAttribute("data-fallback")) {
+        img.setAttribute("data-fallback", "1");
+        img.removeAttribute("srcset");
+        img.src = x.thumbnail_url;
+      } else img.style.visibility = "hidden";
+    });
+  });
+  mostrarHero(heroAtual);
 }
+(function () {
+  var hero = $("#hero");
+  hero.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    if (b.hasAttribute("data-hero-passo")) mostrarHero(heroAtual + Number(b.getAttribute("data-hero-passo")));
+    else if (b.hasAttribute("data-hero-ir")) mostrarHero(Number(b.getAttribute("data-hero-ir")));
+    else if (b.hasAttribute("data-hero-pausa")) {
+      heroPausado = !heroPausado;
+      b.setAttribute("aria-pressed", String(heroPausado));
+      b.setAttribute("aria-label", heroPausado ? "Retomar rotação automática" : "Pausar rotação automática");
+      b.querySelector("path").setAttribute("d", heroPausado ? "M8 5l11 7-11 7z" : "M9 5v14M15 5v14");
+      heroTimer = 0;
+    }
+  });
+  hero.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") heroHover = true; });
+  hero.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") heroHover = false; });
+  hero.addEventListener("focusin", function (e) {
+    heroFoco = !!(e.target && e.target.matches && e.target.matches(":focus-visible"));
+  });
+  hero.addEventListener("focusout", function (e) {
+    if (!e.relatedTarget || !hero.contains(e.relatedTarget)) heroFoco = false;
+  });
+  hero.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      e.preventDefault();
+      mostrarHero(heroAtual + (e.key === "ArrowLeft" ? -1 : 1));
+    }
+  });
+  hero.addEventListener("touchstart", function (e) {
+    if (e.touches.length !== 1) { heroToque = null; return; }
+    heroToque = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+  }, { passive: true });
+  hero.addEventListener("touchend", function (e) {
+    if (!heroToque || !e.changedTouches.length) return;
+    var dx = e.changedTouches[0].clientX - heroToque.x, dy = e.changedTouches[0].clientY - heroToque.y;
+    heroToque = null; heroTimer = 0;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) mostrarHero(heroAtual + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+  hero.addEventListener("touchcancel", function () { heroToque = null; }, { passive: true });
+  setInterval(function () {
+    var foco = hero.contains(document.activeElement) && document.activeElement.matches(":focus-visible");
+    if (heroHover || foco || heroPausado || heroToque || reduzMovimento() || document.hidden ||
+        $("#vista-inicio").hidden || !$("#player").hidden) return;
+    if (!hero.querySelector(".hero-slide")) return;
+    heroTimer += 1000;
+    if (heroTimer >= 3000) carregarHero(heroAtual + 1);
+    if (heroTimer >= 7000) mostrarHero(heroAtual + 1);
+  }, 1000);
+})();
+
 function pintarInicio() {
   pintarHero();
   var h = "";
@@ -429,6 +569,10 @@ function abrirPlayer(id) {
   $("#pl-scroll").scrollTop = 0;
   $("#pl-fechar").focus({ preventScroll: true });
 }
+function fotoDestaque(x) {
+  var d = DESTAQUES.filter(function (d) { return d.id === x.id; })[0];
+  return d ? '<p class="fonte">Imagem de destaque: ' + fotoCredito(d) + ' · Imagem recortada e redimensionada.</p>' : "";
+}
 function atualizarInfo(x) {
   var na = naLista(x.id);
   var fonteTxt = x.is_official_embed ? "Incorporação oficial — canal detentor" : (ehCCBY(x) ? "Licença livre (CC BY) — fonte" : "Domínio público — fonte");
@@ -446,7 +590,8 @@ function atualizarInfo(x) {
     + '<div><dt>Acervo / Canal</dt><dd>' + esc(x.source) + '</dd></div>'
     + '<div><dt>Direitos / Licença</dt><dd>' + esc(semUrl(x.license)) + (x.license_basis ? " — " + esc(semUrl(x.license_basis)) : "") + '</dd></div></dl>'
     + '<p class="fonte">' + fonteTxt + ': <a href="' + esc(x.license_evidence_url || x.page_url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.source) + '</a>'
-    + (credito(x) ? ' · Crédito: ' + esc(credito(x)) : "") + '</p>';
+    + (credito(x) ? ' · Crédito: ' + esc(credito(x)) : "") + '</p>'
+    + fotoDestaque(x);
   var rel = itens.filter(function (i) { return i.category === x.category && i.id !== x.id; });
   $("#pl-rel").innerHTML = fileira("Mais em " + x.category, rel, { cor: (CATS.filter(function (c) { return c[0] === x.category; })[0] || [])[1] });
   ligarImagens($("#pl-rel"));
