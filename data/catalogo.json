@@ -1788,7 +1788,7 @@
     "category": "Geografia",
     "description_pt": "Apresenta os sistemas fluviais do Columbia, Sacramento, San Joaquin e Colorado.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Riversof1947/Riversof1947.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/riversof1947.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Riversof1947",
@@ -1799,7 +1799,10 @@
     "thumbnail_url": "https://archive.org/services/img/Riversof1947",
     "source": "Internet Archive",
     "source_id": "Riversof1947",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/riversof1947.pt.vtt",
+    "subtitle_en_url": "subs/riversof1947.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Nature's Cameo: Bryce Canyon National Park",
@@ -2108,7 +2111,7 @@
     "category": "Geopolítica",
     "description_pt": "Um homem sonha com um mundo em que o Congresso foi suspenso e reflete sobre o papel do legislativo.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Powersof1947/Powersof1947.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/powersof1947.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Powersof1947",
@@ -2119,7 +2122,10 @@
     "thumbnail_url": "https://archive.org/services/img/Powersof1947",
     "source": "Internet Archive",
     "source_id": "Powersof1947",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/powersof1947.pt.vtt",
+    "subtitle_en_url": "subs/powersof1947.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Why We Fight: Prelude to War",
@@ -4607,7 +4613,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Introdução técnica aos princípios elétricos e eletrônicos da transmissão por rádio e televisão.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Radioand1940/14783.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/radioand1940.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1940",
     "license_evidence_url": "https://archive.org/details/Radioand1940",
@@ -4618,7 +4624,10 @@
     "thumbnail_url": "https://archive.org/services/img/Radioand1940",
     "source": "Internet Archive",
     "source_id": "Radioand1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/radioand1940.pt.vtt",
+    "subtitle_en_url": "subs/radioand1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Telephone and Telegraph",
@@ -4629,7 +4638,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Explica circuitos elétricos, sinais e a infraestrutura de telecomunicações de longa distância.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Telephon1946/Telephon1946.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/telephon1946.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1946",
     "license_evidence_url": "https://archive.org/details/Telephon1946",
@@ -4640,7 +4649,10 @@
     "thumbnail_url": "https://archive.org/services/img/Telephon1946",
     "source": "Internet Archive",
     "source_id": "Telephon1946",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/telephon1946.pt.vtt",
+    "subtitle_en_url": "subs/telephon1946.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Oil Today - Power Tomorrow",
@@ -4856,7 +4868,7 @@
     "category": "Química",
     "description_pt": "Filme educativo da General Electric sobre polímeros sintéticos, reações químicas e novos materiais.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Kingdomo1945/Kingdomo1945.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/kingdomo1945.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1945",
     "license_evidence_url": "https://archive.org/details/Kingdomo1945",
@@ -4867,7 +4879,10 @@
     "thumbnail_url": "https://archive.org/services/img/Kingdomo1945",
     "source": "Internet Archive",
     "source_id": "Kingdomo1945",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/kingdomo1945.pt.vtt",
+    "subtitle_en_url": "subs/kingdomo1945.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Plastics",
