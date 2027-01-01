@@ -2265,7 +2265,7 @@
     "category": "Natureza e Animais",
     "description_pt": "Estudo de corujas, urubus, falcões e águias.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/BirdsofP1938/BirdsofP1938.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/birdsofp1938.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/BirdsofP1938",
@@ -2276,7 +2276,10 @@
     "thumbnail_url": "https://archive.org/services/img/BirdsofP1938",
     "source": "Internet Archive",
     "source_id": "BirdsofP1938",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/birdsofp1938.pt.vtt",
+    "subtitle_en_url": "subs/birdsofp1938.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Private Life of a Cat",
@@ -2774,7 +2777,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Filme científico sobre o coração e suas doenças.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/HeartThe1950/HeartThe1950.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/heartthe1950.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/HeartThe1950",
@@ -2785,7 +2788,10 @@
     "thumbnail_url": "https://archive.org/services/img/HeartThe1950",
     "source": "Internet Archive",
     "source_id": "HeartThe1950",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/heartthe1950.pt.vtt",
+    "subtitle_en_url": "subs/heartthe1950.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Cancer",
@@ -2887,7 +2893,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Filme da Encyclopaedia Britannica Films em que um menino aprende os grupos alimentares e a importância de uma dieta equilibrada.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/EatforHe1954/EatforHe1954.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/eatforhe1954.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/EatforHe1954",
@@ -2898,7 +2904,10 @@
     "thumbnail_url": "https://archive.org/services/img/EatforHe1954",
     "source": "Internet Archive",
     "source_id": "EatforHe1954",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/eatforhe1954.pt.vtt",
+    "subtitle_en_url": "subs/eatforhe1954.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Unconditional Surrender",
@@ -3374,7 +3383,7 @@
     "category": "Sociedade e Cultura",
     "description_pt": "Documentário da Agência Nacional sobre a cidade de Belém, no Pará, preservado pelo Arquivo Nacional.",
     "language": "Português (narração da Agência Nacional)",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-brasil-hoje-n-118-1975-documentario-da-agencia-nacional-sobre-a-cid.pt.vtt",
     "license": "Domínio público (Arquivo Nacional / PD-BrazilGov)",
     "license_basis": "Wikimedia Commons: {{Arquivo Nacional PD-license|Gov}} — parceria GLAM do Arquivo Nacional com a Wikimedia Brasil, que declara a obra em domínio público",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._118_(1975)_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Bel%C3%A9m,_Par%C3%A1.webm",
@@ -3385,7 +3394,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brasil_Hoje_n._118_%281975%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Bel%C3%A9m%2C_Par%C3%A1.webm/250px-Brasil_Hoje_n._118_%281975%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Bel%C3%A9m%2C_Par%C3%A1.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Brasil Hoje n. 118 (1975) - Documentário da Agência Nacional sobre a cidade de Belém, Pará.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-brasil-hoje-n-118-1975-documentario-da-agencia-nacional-sobre-a-cid.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Negro Farmer",
@@ -5880,7 +5891,7 @@
     "category": "Florestas",
     "description_pt": "Corte, carregamento, transporte, serraria e operações de acabamento da indústria de madeira de sequóia do norte da Califórnia.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/RedwoodS1940/RedwoodS1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/redwoods1940.pt.vtt",
     "license": "Domínio público (USDA Forest Service / NPS / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pelo USDA Forest Service / NPS / NASA, sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/RedwoodS1940",
@@ -5892,7 +5903,10 @@
     "source": "Internet Archive",
     "source_id": "RedwoodS1940",
     "link_check": "200 OK",
-    "creator": "Haselton (Guy D.)"
+    "creator": "Haselton (Guy D.)",
+    "subtitle_pt_url": "subs/redwoods1940.pt.vtt",
+    "subtitle_en_url": "subs/redwoods1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Forest Fire...Naturally!",
