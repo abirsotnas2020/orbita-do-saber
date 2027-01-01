@@ -1011,7 +1011,7 @@
     "category": "Biologia",
     "description_pt": "Close-ups da vida ao redor de um lago da Nova Inglaterra durante a primavera, com sons naturais.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/SpringCo1952/SpringCo1952.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/springco1952.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/SpringCo1952",
@@ -1022,7 +1022,10 @@
     "thumbnail_url": "https://archive.org/services/img/SpringCo1952",
     "source": "Internet Archive",
     "source_id": "SpringCo1952",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/springco1952.pt.vtt",
+    "subtitle_en_url": "subs/springco1952.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Evolution",
@@ -2465,7 +2468,7 @@
     "category": "Natureza e Animais",
     "description_pt": "Mostra o manejo da pesca de trutas na Pensilvânia.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Pennsylv1953/Pennsylv1953.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/pennsylv1953.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Pennsylv1953",
@@ -2476,7 +2479,10 @@
     "thumbnail_url": "https://archive.org/services/img/Pennsylv1953",
     "source": "Internet Archive",
     "source_id": "Pennsylv1953",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/pennsylv1953.pt.vtt",
+    "subtitle_en_url": "subs/pennsylv1953.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Africa Speaks!",
@@ -2901,7 +2907,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Acompanha o percurso do álcool pelo corpo, seus efeitos no cérebro e o tratamento de um caso de alcoolismo.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Alcohola1949/Alcohola1949.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/alcohola1949.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Alcohola1949",
@@ -2912,7 +2918,10 @@
     "thumbnail_url": "https://archive.org/services/img/Alcohola1949",
     "source": "Internet Archive",
     "source_id": "Alcohola1949",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/alcohola1949.pt.vtt",
+    "subtitle_en_url": "subs/alcohola1949.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Eat for Health",
@@ -4417,7 +4426,7 @@
     "category": "Engenharia",
     "description_pt": "Mostra todas as etapas de projeto, prototipagem, testes de túnel de vento e produção industrial de um automóvel.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/HumanBri1949/HumanBri1949.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/humanbri1949.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1949",
     "license_evidence_url": "https://archive.org/details/HumanBri1949",
@@ -4428,7 +4437,10 @@
     "thumbnail_url": "https://archive.org/services/img/HumanBri1949",
     "source": "Internet Archive",
     "source_id": "HumanBri1949",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/humanbri1949.pt.vtt",
+    "subtitle_en_url": "subs/humanbri1949.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Precisely So (Part II)",
@@ -6095,7 +6107,7 @@
     "category": "Florestas",
     "description_pt": "Um filhote de urso encontrado depois de um incêndio florestal é levado para o zoológico e torna-se Smokey Bear. Stress a importância da prevenção do fogo. 01:47:38:07 Veado na floresta. 01:47:41:08 VS pequenos ursos negros, possivelmente filhotes, subir em árvore. 01:47:58:24 VS bonito pequeno urso preto filhote. 01:48:19:02 Fogo selvagem descontrolado floresta raving; sol v",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/0787_Little_Smokey_The_True_Story_of_Americas_Forest_Fire_Preventin_01_46_27_00/0787_Little_Smokey_The_True_Story_of_Americas_Forest_Fire_Preventin_01_46_27_00.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/0787-little-smokey-the-true-story-of-americas-forest-fire-preventin-01-4.pt.vtt",
     "license": "Domínio público (USDA Forest Service / NPS / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pelo USDA Forest Service / NPS / NASA, sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/0787_Little_Smokey_The_True_Story_of_Americas_Forest_Fire_Preventin_01_46_27_00",
@@ -6107,7 +6119,10 @@
     "source": "Internet Archive",
     "source_id": "0787_Little_Smokey_The_True_Story_of_Americas_Forest_Fire_Preventin_01_46_27_00",
     "link_check": "200 OK",
-    "creator": "U.S. Department of Agriculture and U.S. Forest Service"
+    "creator": "U.S. Department of Agriculture and U.S. Forest Service",
+    "subtitle_pt_url": "subs/0787-little-smokey-the-true-story-of-americas-forest-fire-preventin-01-4.pt.vtt",
+    "subtitle_en_url": "subs/0787-little-smokey-the-true-story-of-americas-forest-fire-preventin-01-4.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Story of a Forest Ranger, The",
