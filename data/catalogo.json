@@ -30,7 +30,7 @@
     "category": "Química",
     "description_pt": "Mostra a química industrial e seus efeitos sobre o ambiente, incluindo novos produtos como o náilon e esforços para controlar a poluição das fábricas.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/TestTube1941/TestTube1941.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/testtube1941.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/TestTube1941",
@@ -41,7 +41,9 @@
     "thumbnail_url": "https://archive.org/services/img/TestTube1941",
     "source": "Internet Archive",
     "source_id": "TestTube1941",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/testtube1941.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Speaking of Rubber (Part I)",
@@ -340,7 +342,7 @@
     "category": "Física",
     "description_pt": "Filme educacional sobre o atrito, sua relação com máquinas e a lubrificação.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/facts_on_friction/facts_on_friction.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/facts-on-friction.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/facts_on_friction",
@@ -351,7 +353,9 @@
     "thumbnail_url": "https://archive.org/services/img/facts_on_friction",
     "source": "Internet Archive",
     "source_id": "facts_on_friction",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/facts-on-friction.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Taking the \"X\" out of X-Rays",
@@ -942,7 +946,7 @@
     "category": "Biologia",
     "description_pt": "Apresenta as características gerais dos insetos e, em close, os traços distintivos de cada espécie.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/insect_zoo/insect_zoo.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/insect-zoo.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/insect_zoo",
@@ -953,7 +957,9 @@
     "thumbnail_url": "https://archive.org/services/img/insect_zoo",
     "source": "Internet Archive",
     "source_id": "insect_zoo",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/insect-zoo.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Spider Engineers",
@@ -2154,7 +2160,7 @@
     "category": "Geopolítica",
     "description_pt": "Filme do governo americano que defendia o internamento de nipo-americanos durante a Segunda Guerra Mundial; documento histórico de propaganda.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/Japanese1943/Japanese1943.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/japanese1943.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Japanese1943",
@@ -2165,7 +2171,9 @@
     "thumbnail_url": "https://archive.org/services/img/Japanese1943",
     "source": "Internet Archive",
     "source_id": "Japanese1943",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/japanese1943.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Soviet Man in Space",
@@ -4220,7 +4228,7 @@
     "category": "Engenharia",
     "description_pt": "Clássico filme educativo da Jam Handy explicando com modelos didáticos a engenharia do diferencial automotivo.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/Aroundth1937/Aroundth1937.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/aroundth1937.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1937",
     "license_evidence_url": "https://archive.org/details/Aroundth1937",
@@ -4231,7 +4239,9 @@
     "thumbnail_url": "https://archive.org/services/img/Aroundth1937",
     "source": "Internet Archive",
     "source_id": "Aroundth1937",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/aroundth1937.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Down the Gasoline Trail",
