@@ -55,7 +55,7 @@
     "category": "Química",
     "description_pt": "Narrado por um veterano do setor, apresenta os usos e a fabricação de produtos de borracha, como botas e pneus.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Speaking1951/Speaking1951.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/speaking1951.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Speaking1951",
@@ -66,7 +66,10 @@
     "thumbnail_url": "https://archive.org/services/img/Speaking1951",
     "source": "Internet Archive",
     "source_id": "Speaking1951",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/speaking1951.pt.vtt",
+    "subtitle_en_url": "subs/speaking1951.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Oil for Aladdin's Lamp",
@@ -807,7 +810,7 @@
     "category": "Astronomia",
     "description_pt": "Primeiro capítulo de \"Eyes on the Skies\", filme da União Astronômica Internacional pelos 400 anos do telescópio.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-hubblecast-17-special-new-views-of-the-skies-the-invention-of-the-t.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_17_Special-_New_views_of_the_skies_%E2%80%93_The_invention_of_the_telescope.webm",
@@ -818,7 +821,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hubblecast_17_Special-_New_views_of_the_skies_%E2%80%93_The_invention_of_the_telescope.webm/960px-Hubblecast_17_Special-_New_views_of_the_skies_%E2%80%93_The_invention_of_the_telescope.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 17 Special- New views of the skies – The invention of the telescope.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-17-special-new-views-of-the-skies-the-invention-of-the-t.pt.vtt",
+    "subtitle_en_url": "subs/file-hubblecast-17-special-new-views-of-the-skies-the-invention-of-the-t.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Development of a Salamander",
@@ -2647,7 +2653,7 @@
     "category": "Tecnologia e Indústria",
     "description_pt": "Dramatização da invenção do telefone por Alexander Graham Bell.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/MrBellPa1947/MrBellPa1947.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/mrbellpa1947.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/MrBellPa1947",
@@ -2658,7 +2664,10 @@
     "thumbnail_url": "https://archive.org/services/img/MrBellPa1947",
     "source": "Internet Archive",
     "source_id": "MrBellPa1947",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/mrbellpa1947.pt.vtt",
+    "subtitle_en_url": "subs/mrbellpa1947.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Story of Television",
@@ -4611,7 +4620,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Documentário da General Electric sobre a história da eletricidade, usinas geradoras e distribuição de energia.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Freedoma1952/Freedoma1952.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/freedoma1952.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1952",
     "license_evidence_url": "https://archive.org/details/Freedoma1952",
@@ -4622,7 +4631,10 @@
     "thumbnail_url": "https://archive.org/services/img/Freedoma1952",
     "source": "Internet Archive",
     "source_id": "Freedoma1952",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/freedoma1952.pt.vtt",
+    "subtitle_en_url": "subs/freedoma1952.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "We Use Power",
@@ -5810,7 +5822,7 @@
     "category": "Desertos",
     "description_pt": "\"Esta é uma história de um empreendimento da capital americana em uma terra estranha e antiga\", diz o narrador. Mostra a busca e extração de petróleo na Arábia Saudita, necessária para alimentar a \"nação americana sobre rodas\".",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/DesertVe1958/DesertVe1958.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/desertve1958.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/DesertVe1958",
@@ -5822,7 +5834,10 @@
     "source": "Internet Archive",
     "source_id": "DesertVe1958",
     "link_check": "200 OK",
-    "creator": "Richie (Robert Yarnall)"
+    "creator": "Richie (Robert Yarnall)",
+    "subtitle_pt_url": "subs/desertve1958.pt.vtt",
+    "subtitle_en_url": "subs/desertve1958.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Desert Empire (Part I)",
