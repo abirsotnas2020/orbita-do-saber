@@ -888,7 +888,7 @@
     "category": "Biologia",
     "description_pt": "Explica por meio de animação o processo da fotossíntese e sua importância para a vida.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/GiftofGr1946/GiftofGr1946.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/giftofgr1946.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/GiftofGr1946",
@@ -899,7 +899,10 @@
     "thumbnail_url": "https://archive.org/services/img/GiftofGr1946",
     "source": "Internet Archive",
     "source_id": "GiftofGr1946",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/giftofgr1946.pt.vtt",
+    "subtitle_en_url": "subs/giftofgr1946.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "A Day at the River: A Film Lesson in Nature Study",
@@ -1495,7 +1498,7 @@
     "category": "História",
     "description_pt": "Dramatização da expedição de Meriwether Lewis e William Clark do rio Mississippi até a costa do Pacífico.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Lewisand1950/Lewisand1950.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/lewisand1950.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Lewisand1950",
@@ -1506,7 +1509,10 @@
     "thumbnail_url": "https://archive.org/services/img/Lewisand1950",
     "source": "Internet Archive",
     "source_id": "Lewisand1950",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/lewisand1950.pt.vtt",
+    "subtitle_en_url": "subs/lewisand1950.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Civil War",
@@ -2197,7 +2203,7 @@
     "category": "Geopolítica",
     "description_pt": "Retrato idealizado da eleição presidencial americana de 1944, feito para mostrar ao mundo o processo eleitoral dos EUA.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Tuesdayi1945/Tuesdayi1945.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/tuesdayi1945.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Tuesdayi1945",
@@ -2208,7 +2214,10 @@
     "thumbnail_url": "https://archive.org/services/img/Tuesdayi1945",
     "source": "Internet Archive",
     "source_id": "Tuesdayi1945",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/tuesdayi1945.pt.vtt",
+    "subtitle_en_url": "subs/tuesdayi1945.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Why Vietnam?",
@@ -4750,7 +4759,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Documentário sobre a cadeia energética do petróleo, refino e geração de força motriz.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/OilTodayPowe/OilTodayPowe.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/oiltodaypowe.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1950",
     "license_evidence_url": "https://archive.org/details/OilTodayPowe",
@@ -4761,7 +4770,10 @@
     "thumbnail_url": "https://archive.org/services/img/OilTodayPowe",
     "source": "Internet Archive",
     "source_id": "OilTodayPowe",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/oiltodaypowe.pt.vtt",
+    "subtitle_en_url": "subs/oiltodaypowe.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "This Nations Power",
@@ -5020,7 +5032,7 @@
     "category": "Química",
     "description_pt": "Introdução didática aos fundamentos da química, elementos, reações e métodos de laboratório.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/6039_Preface_to_Chemistry_01_39_39_28/6039_Preface_to_Chemistry_01_39_39_28_3mb.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/6039-preface-to-chemistry-01-39-39-28.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1952",
     "license_evidence_url": "https://archive.org/details/6039_Preface_to_Chemistry_01_39_39_28",
@@ -5031,7 +5043,10 @@
     "thumbnail_url": "https://archive.org/services/img/6039_Preface_to_Chemistry_01_39_39_28",
     "source": "Internet Archive",
     "source_id": "6039_Preface_to_Chemistry_01_39_39_28",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/6039-preface-to-chemistry-01-39-39-28.pt.vtt",
+    "subtitle_en_url": "subs/6039-preface-to-chemistry-01-39-39-28.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Wonder World of Chemistry: A Film Story of Better Things for Better Living, The",
