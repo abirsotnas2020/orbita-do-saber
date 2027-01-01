@@ -4656,7 +4656,7 @@
     "category": "Física",
     "description_pt": "Documentário educativo sobre a evolução da iluminação e os princípios físicos da óptica e da eletricidade.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/0761_Story_of_Light_The_04_51_03_00/0761_Story_of_Light_The_04_51_03_00_3mb.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/0761-story-of-light-the-04-51-03-00.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1954",
     "license_evidence_url": "https://archive.org/details/0761_Story_of_Light_The_04_51_03_00",
@@ -4667,7 +4667,9 @@
     "thumbnail_url": "https://archive.org/services/img/0761_Story_of_Light_The_04_51_03_00",
     "source": "Internet Archive",
     "source_id": "0761_Story_of_Light_The_04_51_03_00",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/0761-story-of-light-the-04-51-03-00.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Solar and Terrestrial Radiation",
