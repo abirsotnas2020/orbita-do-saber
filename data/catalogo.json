@@ -1246,7 +1246,7 @@
     "category": "Cosmologia",
     "description_pt": "Conta a história de Edwin Hubble, cujas descobertas revolucionaram a visão do Universo e das galáxias.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-89-webm.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_89.webm",
@@ -1257,7 +1257,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hubblecast_89.webm/960px-Hubblecast_89.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 89.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-89-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 96: How many galaxies are there?",
@@ -3958,7 +3960,7 @@
     "category": "Astronomia",
     "description_pt": "Episódio da série ESA/Hubble explorando descobertas astronômicas e a tecnologia do Telescópio Espacial Hubble.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em geração",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-01-webm.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — see above",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_01.webm",
@@ -3969,7 +3971,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Hubblecast_01.webm/500px-Hubblecast_01.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 01.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-hubblecast-01-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 02",
@@ -4050,7 +4054,7 @@
     "category": "Astronomia",
     "description_pt": "Episódio astronômico da ESA/Hubble sobre explosões estelares e a formação de elementos químicos no cosmos.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em geração",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-06-webm.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — see above",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_06.webm",
@@ -4061,7 +4065,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hubblecast_06.webm/960px-Hubblecast_06.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 06.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-hubblecast-06-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 07",
@@ -4072,7 +4078,7 @@
     "category": "Astronomia",
     "description_pt": "Documentário da ESA/Hubble sobre a detecção e o estudo de exoplanetas em órbita de outras estrelas.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em geração",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-07-webm.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — see above",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_07.webm",
@@ -4083,7 +4089,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hubblecast_07.webm/960px-Hubblecast_07.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 07.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-hubblecast-07-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 09",
@@ -4094,7 +4102,7 @@
     "category": "Astronomia",
     "description_pt": "Episódio da ESA/Hubble examinando antigos aglomerados com centenas de milhares de estrelas.",
     "language": "Inglês",
-    "subtitles": "Legenda PT em geração",
+    "subtitles": "Legendas em português (WebVTT): subs/file-hubblecast-09-webm.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — see above",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_09.webm",
@@ -4105,7 +4113,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hubblecast_09.webm/960px-Hubblecast_09.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 09.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-hubblecast-09-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 103",
