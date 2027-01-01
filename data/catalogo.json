@@ -1770,7 +1770,7 @@
     "category": "Geografia",
     "description_pt": "Filme de viagem sobre as formações rochosas do Parque Nacional de Bryce Canyon.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/NaturesC1930/NaturesC1930.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/naturesc1930.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/NaturesC1930",
@@ -1781,7 +1781,9 @@
     "thumbnail_url": "https://archive.org/services/img/NaturesC1930",
     "source": "Internet Archive",
     "source_id": "NaturesC1930",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/naturesc1930.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Earthquake",
@@ -2606,7 +2608,7 @@
     "category": "Tecnologia e Indústria",
     "description_pt": "Explica como funciona a televisão e as promessas da nova tecnologia.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/Magicint1941/Magicint1941.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/magicint1941.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/Magicint1941",
@@ -2617,7 +2619,9 @@
     "thumbnail_url": "https://archive.org/services/img/Magicint1941",
     "source": "Internet Archive",
     "source_id": "Magicint1941",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/magicint1941.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Story of Hoover Dam",
@@ -4228,7 +4232,7 @@
     "category": "Engenharia",
     "description_pt": "Documentário didático de 1935 ilustrando o percurso do combustível e o funcionamento de um motor de combustão interna.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/DowntheG1935/DowntheG1935.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/downtheg1935.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1935",
     "license_evidence_url": "https://archive.org/details/DowntheG1935",
@@ -4239,7 +4243,9 @@
     "thumbnail_url": "https://archive.org/services/img/DowntheG1935",
     "source": "Internet Archive",
     "source_id": "DowntheG1935",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/downtheg1935.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Diesel Story",
@@ -4558,7 +4564,7 @@
     "category": "Eletricidade e Energia",
     "description_pt": "Documentário sobre usinas hidrelétricas, turbinas e grandes redes de transmissão de energia.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/ThisNationsP/ThisNationsP.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/thisnationsp.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1940",
     "license_evidence_url": "https://archive.org/details/ThisNationsP",
@@ -4569,7 +4575,9 @@
     "thumbnail_url": "https://archive.org/services/img/ThisNationsP",
     "source": "Internet Archive",
     "source_id": "ThisNationsP",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/thisnationsp.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Science in Action: Radar Defense Screen (Part I)",
@@ -4602,7 +4610,7 @@
     "category": "Física",
     "description_pt": "Filme didático clássico de física óptica sobre reflexão, refração e propagação da luz.",
     "language": "Inglês",
-    "subtitles": "Legendas automáticas em inglês (.srt) geradas pelo Internet Archive: https://archive.org/download/1005_Nature_of_Light_The_09_58_53_15/1005_Nature_of_Light_The_09_58_53_15_3mb.asr.srt",
+    "subtitles": "Legendas em português (WebVTT): subs/1005-nature-of-light-the-09-58-53-15.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1948",
     "license_evidence_url": "https://archive.org/details/1005_Nature_of_Light_The_09_58_53_15",
@@ -4613,7 +4621,9 @@
     "thumbnail_url": "https://archive.org/services/img/1005_Nature_of_Light_The_09_58_53_15",
     "source": "Internet Archive",
     "source_id": "1005_Nature_of_Light_The_09_58_53_15",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/1005-nature-of-light-the-09-58-53-15.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Nature of Sound, The",
