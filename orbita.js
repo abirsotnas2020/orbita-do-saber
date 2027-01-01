@@ -71,10 +71,10 @@ function temLegendaPT(x) { return !!(x && x.subtitle_pt_url); }
 function temLegendaEN(x) { return !!(x && x.subtitle_en_url); }
 function emPortugues(x) { return temAudioDuplo(x) || /portugu/i.test(String(x.language || "")) || temLegendaPT(x); }
 
-function selosHtml(x) {
+function selosHtml(x, comOficial) {
   var lg = idioma(x);
   var out = '<span class="selo ' + lg[1] + '">' + lg[0] + '</span>';
-  if (x.is_official_embed && !x.third_party) out += '<span class="selo oficial">Canal oficial</span>';
+  if (comOficial && x.is_official_embed && !x.third_party) out += '<span class="selo oficial">Canal oficial</span>';
   if (temLegendaPT(x) && temLegendaEN(x)) out += '<span class="selo legenda">Legenda PT/EN</span>';
   else if (temLegendaPT(x)) out += '<span class="selo legenda">Legenda PT</span>';
   else if (temLegendaEN(x)) out += '<span class="selo en">Legenda EN</span>';
@@ -148,7 +148,7 @@ function cartao(x, opts) {
     + '<span class="thumb"><span class="ph" aria-hidden="true">' + (opts.icone || "🎬") + '</span>'
     + '<img loading="lazy" decoding="async" alt="" src="' + esc(x.thumbnail_url) + '">'
     + '<span class="selos">' + selosHtml(x) + '</span>'
-    + (x.duration ? '<span class="dur">' + esc(x.duration) + '</span>' : "")
+    + (x.duration && !/oficial/i.test(x.duration) ? '<span class="dur">' + esc(x.duration) + '</span>' : "")
     + (p ? '<span class="prog"><i style="width:' + Math.max(p, 3) + '%"></i></span>' : "")
     + '</span>'
     + '<span class="t" style="display:-webkit-box">' + esc(x.title_pt) + '</span>'
@@ -435,7 +435,7 @@ function atualizarInfo(x) {
   $("#pl-info").innerHTML = '<p class="kicker">' + esc(x.category === "Parceiros oficiais" ? "Parceiros oficiais (incorporado do canal oficial)" : x.category) + '</p>'
     + '<h1 id="pl-titulo">' + esc(x.title_pt) + '</h1>'
     + (x.title_original && x.title_original !== x.title_pt ? '<p class="orig">Título original: ' + esc(x.title_original) + '</p>' : "")
-    + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + selosHtml(x) + '</p>'
+    + '<p class="meta">' + [ano(x), duracaoLonga(x)].filter(Boolean).map(esc).join('<span class="dot">•</span>') + selosHtml(x, true) + '</p>'
     + '<div class="pl-acoes"><button type="button" class="btn secundario" data-lista="' + esc(x.id) + '" aria-pressed="' + na + '">' + (na ? "✓ Na minha lista" : "+ Minha lista") + '</button>'
     + '</div>'
     + '<p class="desc">' + esc(x.description_pt) + '</p>'
