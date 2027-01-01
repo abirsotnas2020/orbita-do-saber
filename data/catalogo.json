@@ -797,7 +797,7 @@
     "category": "Astronomia",
     "description_pt": "Episódio especial da ESA/Hubble que revisita três décadas de ciência do Telescópio Espacial Hubble.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-hubblecast-128-30-years-of-science-with-the-hubble-space-telescope-.pt.vtt",
     "license": "CC BY 4.0 (ESA/Hubble) — exige crédito ESA/Hubble (e NASA quando indicado)",
     "license_basis": "Wikimedia Commons: arquivo na categoria CC-BY-4.0; ESA/Hubble libera vídeos sob CC BY 4.0 (https://esahubble.org/copyright/)",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Hubblecast_128_%E2%80%93_30_Years_of_Science_with_the_Hubble_Space_Telescope.webm",
@@ -808,7 +808,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hubblecast_128_%E2%80%93_30_Years_of_Science_with_the_Hubble_Space_Telescope.webm/960px-Hubblecast_128_%E2%80%93_30_Years_of_Science_with_the_Hubble_Space_Telescope.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Hubblecast 128 – 30 Years of Science with the Hubble Space Telescope.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-hubblecast-128-30-years-of-science-with-the-hubble-space-telescope-.pt.vtt",
+    "subtitle_en_url": "subs/file-hubblecast-128-30-years-of-science-with-the-hubble-space-telescope-.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Hubblecast 17: New Views of the Skies – The Invention of the Telescope",
@@ -2435,7 +2438,7 @@
     "category": "Natureza e Animais",
     "description_pt": "Apresenta a geografia do Alasca, o ciclo de vida do salmão e a indústria pesqueira local.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/AlaskasS1936/AlaskasS1936.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/alaskass1936.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/AlaskasS1936",
@@ -2446,7 +2449,10 @@
     "thumbnail_url": "https://archive.org/services/img/AlaskasS1936",
     "source": "Internet Archive",
     "source_id": "AlaskasS1936",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/alaskass1936.pt.vtt",
+    "subtitle_en_url": "subs/alaskass1936.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "To Conserve Our Heritage (Part I)",
@@ -2457,7 +2463,7 @@
     "category": "Natureza e Animais",
     "description_pt": "Filme sobre conservação da vida selvagem, que também aborda caça e pesca.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/ToConser1940/ToConser1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/toconser1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/ToConser1940",
@@ -2468,7 +2474,10 @@
     "thumbnail_url": "https://archive.org/services/img/ToConser1940",
     "source": "Internet Archive",
     "source_id": "ToConser1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/toconser1940.pt.vtt",
+    "subtitle_en_url": "subs/toconser1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Heritage of Splendor",
@@ -4449,7 +4458,7 @@
     "category": "Engenharia",
     "description_pt": "Documentário de engenharia mecânica sobre a invenção de Rudolf Diesel e a evolução dos motores de alta eficiência.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/diesel_story/diesel_story.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/diesel-story.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1952",
     "license_evidence_url": "https://archive.org/details/diesel_story",
@@ -4460,7 +4469,10 @@
     "thumbnail_url": "https://archive.org/services/img/diesel_story",
     "source": "Internet Archive",
     "source_id": "diesel_story",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/diesel-story.pt.vtt",
+    "subtitle_en_url": "subs/diesel-story.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Human Bridge, The",
@@ -5079,7 +5091,7 @@
     "category": "Geografia",
     "description_pt": "Documentário histórico de 1949 retratando o planejamento urbano, arquitetura e geografia de Belo Horizonte.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/BeloHori1949/BeloHori1949.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/belohori1949.pt.vtt",
     "license": "Domínio público (Prelinger Archives / Internet Archive)",
     "license_basis": "Prelinger Archives (Internet Archive): obra divulgada em 1949",
     "license_evidence_url": "https://archive.org/details/BeloHori1949",
@@ -5090,7 +5102,10 @@
     "thumbnail_url": "https://archive.org/services/img/BeloHori1949",
     "source": "Internet Archive",
     "source_id": "BeloHori1949",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/belohori1949.pt.vtt",
+    "subtitle_en_url": "subs/belohori1949.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Firing the Space Shuttle Main Engines (SSMEs)",
