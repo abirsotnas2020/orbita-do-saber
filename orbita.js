@@ -26,6 +26,8 @@ var CATS = [
   ["Natureza e Animais", "#A3E635", "🌿"],
   ["Tecnologia e Indústria", "#FBBF24", "⚙️"],
   ["Saúde e Corpo Humano", "#FB7185", "🩺"],
+  ["Saúde e Nutrição", "#34D399", "🥗"],
+  ["Finanças e Empreendedorismo", "#FBBF24", "💼"],
   ["Clássicos do Cinema Documental", "#FBBF24", "🎞️"],
   ["Sociedade e Cultura", "#22D3EE", "🎭"]
 ];
@@ -40,6 +42,7 @@ function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function
 function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
 
 function visivelNoBrasil(x) {
+  if (x && x.is_exclusive) return true;
   if (x && x.is_official_embed) return true;
   var s = String(x.brazil_status || "");
   if (/podem ainda estar protegidas|recomenda-se avalia/i.test(s)) return false;
@@ -52,7 +55,9 @@ function proibido(x) {
 }
 
 function temAudioDuplo(x) { return !!(x && x.audio_tracks && x.audio_tracks.pt && x.audio_tracks.en); }
+function temDublagem(x) { return !!(x && x.audio_pt_url && !x.is_official_embed && x.video_file_url); }
 function idioma(x) {
+  if (temDublagem(x)) return ["Dublado PT", "portugues"];
   if (temAudioDuplo(x)) return ["PT / EN", "portugues"];
   var l = String(x.language || "");
   if (/portugu/i.test(l)) return ["Português", "portugues"];
@@ -60,6 +65,7 @@ function idioma(x) {
   return ["Inglês", "ingles"];
 }
 function idiomaLongo(x) {
+  if (temDublagem(x)) return "Português (dublado) e Inglês (original), com seletor de áudio no player";
   if (temAudioDuplo(x)) return "Português e Inglês (seletor de áudio no player)";
   var l = String(x.language || "");
   if (/portugu/i.test(l)) return "Português (narração)";
@@ -69,7 +75,7 @@ function idiomaLongo(x) {
 }
 function temLegendaPT(x) { return !!(x && x.subtitle_pt_url); }
 function temLegendaEN(x) { return !!(x && x.subtitle_en_url); }
-function emPortugues(x) { return temAudioDuplo(x) || /portugu/i.test(String(x.language || "")) || temLegendaPT(x); }
+function emPortugues(x) { return temDublagem(x) || temAudioDuplo(x) || /portugu/i.test(String(x.language || "")) || temLegendaPT(x); }
 
 function selosHtml(x, comOficial) {
   var lg = idioma(x);
@@ -420,6 +426,112 @@ function pintar() {
 
 /* player */
 var atual = null, modoAtual = "", ultimoSalvo = 0, videoEl = null, legendaAtiva = "off", audioAtivo = "pt";
+var dubEl = null, dubTimer = 0, dubFalhou = false, dubSilenciando = false, dubSomDesligado = false;
+
+function pararDublagem() {
+  if (dubTimer) { clearInterval(dubTimer); dubTimer = 0; }
+  if (dubEl) { try { dubEl.pause(); } catch (e) {} dubEl.removeAttribute("src"); try { dubEl.load(); } catch (e) {} dubEl = null; }
+  dubFalhou = false;
+  dubSomDesligado = false;
+}
+function sincronizarDublagem(forcar) {
+  if (!dubEl || !videoEl) return;
+  try {
+    if (forcar || Math.abs(dubEl.currentTime - videoEl.currentTime) > 0.3) dubEl.currentTime = videoEl.currentTime;
+  } catch (e) {}
+}
+function tocarDublagem() {
+  if (!dubEl || !videoEl || videoEl.paused || audioAtivo !== "pt" || dubFalhou) return;
+  sincronizarDublagem(false);
+  var p = dubEl.play();
+  if (p && p.catch) p.catch(function () {});
+}
+function silenciarVideo(v, sim) {
+  dubSilenciando = true;
+  v.muted = sim;
+  dubSilenciando = false;
+}
+function ligarDublagem(x, v) {
+  pararDublagem();
+  if (!temDublagem(x)) return;
+  var a = document.createElement("audio");
+  a.preload = "auto";
+  a.src = x.audio_pt_url;
+  a.setAttribute("aria-hidden", "true");
+  a.style.display = "none";
+  $("#pl-palco").appendChild(a);
+  dubEl = a;
+  audioAtivo = "pt";
+  dubSomDesligado = v.muted;
+  silenciarVideo(v, true);
+  a.muted = dubSomDesligado;
+  a.addEventListener("error", function () {
+    if (dubEl !== a) return;
+    dubFalhou = true;
+    audioAtivo = "en";
+    silenciarVideo(v, dubSomDesligado);
+    pintarControles(x);
+  });
+  a.addEventListener("canplay", function () { if (dubEl === a) tocarDublagem(); });
+  v.addEventListener("play", tocarDublagem);
+  v.addEventListener("playing", tocarDublagem);
+  v.addEventListener("pause", function () { if (dubEl === a) a.pause(); });
+  v.addEventListener("ended", function () { if (dubEl === a) a.pause(); });
+  v.addEventListener("seeking", function () { if (dubEl === a) sincronizarDublagem(true); });
+  v.addEventListener("seeked", function () { if (dubEl === a) { sincronizarDublagem(true); tocarDublagem(); } });
+  v.addEventListener("ratechange", function () { if (dubEl === a) { try { a.playbackRate = v.playbackRate; } catch (e) {} } });
+  v.addEventListener("waiting", function () { if (dubEl === a) a.pause(); });
+  v.addEventListener("volumechange", function () {
+    if (dubEl !== a || dubSilenciando) return;
+    if (audioAtivo === "pt") {
+      // No modo dublado o vídeo fica sempre mudo; o botão de som controla a dublagem.
+      dubSomDesligado = !dubSomDesligado;
+      a.muted = dubSomDesligado;
+      silenciarVideo(v, true);
+    } else {
+      dubSomDesligado = v.muted;
+    }
+    a.volume = v.volume;
+  });
+  dubTimer = setInterval(function () {
+    if (dubEl !== a || !videoEl) return;
+    if (audioAtivo !== "pt") return;
+    if (videoEl.paused) { if (!a.paused) a.pause(); return; }
+    if (a.paused && a.readyState >= 2) tocarDublagem();
+    sincronizarDublagem(false);
+  }, 500);
+}
+function trocarDublagem(lang) {
+  if (!atual || !temDublagem(atual) || !videoEl || !dubEl || dubFalhou) return;
+  audioAtivo = lang === "en" ? "en" : "pt";
+  if (audioAtivo === "pt") {
+    silenciarVideo(videoEl, true);
+    dubEl.muted = dubSomDesligado;
+    sincronizarDublagem(true);
+    tocarDublagem();
+  } else {
+    dubEl.pause();
+    silenciarVideo(videoEl, dubSomDesligado);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("#pl-controles [data-dub]"), function (b) {
+    var on = b.getAttribute("data-dub") === audioAtivo;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-pressed", String(on));
+  });
+}
+function parametrosYouTube(x, url) {
+  url = url || (x && x.embed_url) || "";
+  if (!/^https:\/\/(www\.)?youtube(-nocookie)?\.com\//.test(url)) return url;
+  if (!/^ingl/i.test(String((x && x.language) || ""))) return url;
+  var add = { hl: "pt-BR", cc_lang_pref: "pt", cc_load_policy: "1" };
+  var partes = url.split("#"), base = partes[0], hash = partes.length > 1 ? "#" + partes.slice(1).join("#") : "";
+  Object.keys(add).forEach(function (k) {
+    var re = new RegExp("([?&])" + k + "=[^&]*");
+    if (re.test(base)) base = base.replace(re, "$1" + k + "=" + add[k]);
+    else base += (base.indexOf("?") >= 0 ? "&" : "?") + k + "=" + add[k];
+  });
+  return base + hash;
+}
 function ehArchive(x) { return /^https:\/\/archive\.org\/embed\//.test(x.embed_url || ""); }
 
 function aplicarLegenda(lang) {
@@ -473,7 +585,11 @@ function pintarControles(x) {
     if (temEn) html += '<button type="button" class="pl-pill" data-sub="en" aria-pressed="false">Inglês</button>';
     html += '<button type="button" class="pl-pill" data-sub="off" aria-pressed="false">Desligado</button></div>';
   }
-  if (temAudioDuplo(x)) {
+  if (temDublagem(x) && !dubFalhou) {
+    html += '<div class="pl-grupo" role="group" aria-label="Selecionar idioma do áudio"><span class="pl-rotulo">Áudio:</span>'
+      + '<button type="button" class="pl-pill' + (audioAtivo === "pt" ? " on" : "") + '" data-dub="pt" aria-pressed="' + (audioAtivo === "pt") + '">Português (dublado)</button>'
+      + '<button type="button" class="pl-pill' + (audioAtivo === "en" ? " on" : "") + '" data-dub="en" aria-pressed="' + (audioAtivo === "en") + '">Inglês (original)</button></div>';
+  } else if (temAudioDuplo(x)) {
     html += '<div class="pl-grupo" role="group" aria-label="Selecionar idioma do áudio"><span class="pl-rotulo">Áudio:</span>'
       + '<button type="button" class="pl-pill' + (audioAtivo === "pt" ? " on" : "") + '" data-audio="pt" aria-pressed="' + (audioAtivo === "pt") + '">Português</button>'
       + '<button type="button" class="pl-pill' + (audioAtivo === "en" ? " on" : "") + '" data-audio="en" aria-pressed="' + (audioAtivo === "en") + '">Inglês</button></div>';
@@ -493,6 +609,7 @@ function montarVideo(x, inicio) {
   var palco = $("#pl-palco");
   modoAtual = "video";
   audioAtivo = temAudioDuplo(x) ? "pt" : (/portugu/i.test(x.language || "") ? "pt" : "en");
+  pararDublagem();
   palco.innerHTML = '<div class="carregando">Carregando vídeo…</div>';
   var v = document.createElement("video");
   v.controls = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "metadata";
@@ -515,6 +632,7 @@ function montarVideo(x, inicio) {
   }
   palco.appendChild(v);
   videoEl = v;
+  ligarDublagem(x, v);
   pintarControles(x);
   aplicarLegenda(padraoSub); setTimeout(function () { aplicarLegenda(legendaAtiva); }, 150);
 
@@ -546,7 +664,8 @@ function montarVideo(x, inicio) {
 
 function montarEmbed(x, url) {
   modoAtual = "embed"; videoEl = null;
-  $("#pl-palco").innerHTML = '<iframe src="' + esc(url || x.embed_url) + '" title="' + esc(x.title_pt) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="eager"></iframe>';
+  pararDublagem();
+  $("#pl-palco").innerHTML = '<iframe src="' + esc(parametrosYouTube(x, url || x.embed_url)) + '" title="' + esc(x.title_pt) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="eager"></iframe>';
   registrar(x.id, tempoDe(x.id), 0, false);
 }
 function mostrarErro(x) {
@@ -575,7 +694,7 @@ function fotoDestaque(x) {
 }
 function atualizarInfo(x) {
   var na = naLista(x.id);
-  var fonteTxt = x.is_official_embed ? "Incorporação oficial — canal detentor" : (ehCCBY(x) ? "Licença livre (CC BY) — fonte" : "Domínio público — fonte");
+  var fonteTxt = x.is_exclusive ? "Conteúdo exclusivo — Órbita do Saber" : x.is_official_embed ? "Incorporação oficial — canal detentor" : (ehCCBY(x) ? "Licença livre (CC BY) — fonte" : "Domínio público — fonte");
   $("#pl-info").innerHTML = '<p class="kicker">' + esc(x.category === "Parceiros oficiais" ? "Parceiros oficiais (incorporado do canal oficial)" : x.category) + '</p>'
     + '<h1 id="pl-titulo">' + esc(x.title_pt) + '</h1>'
     + (x.title_original && x.title_original !== x.title_pt ? '<p class="orig">Título original: ' + esc(x.title_original) + '</p>' : "")
@@ -603,6 +722,7 @@ function fecharPlayer(semRota) {
   salvarPosicao();
   var pl = $("#player");
   if (videoEl) { try { videoEl.pause(); } catch (e) {} }
+  pararDublagem();
   $("#pl-palco").innerHTML = "";
   $("#pl-controles").innerHTML = "";
   $("#pl-controles").hidden = true;
@@ -630,6 +750,10 @@ document.addEventListener("click", function (e) {
   }
   if (t.hasAttribute("data-audio")) {
     trocarAudio(t.getAttribute("data-audio"));
+    return;
+  }
+  if (t.hasAttribute("data-dub")) {
+    trocarDublagem(t.getAttribute("data-dub"));
     return;
   }
   if (t.hasAttribute("data-rm")) {
@@ -687,11 +811,14 @@ Array.prototype.forEach.call(document.querySelectorAll('.menu a[href="#/"]'), fu
 /* carga */
 Promise.all([
   fetch("data/catalogo.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
-  fetch("data/extras.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+  fetch("data/extras.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+  fetch("data/dublagens.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
 ])
   .then(function (res) {
     var dados = res[0];
     var arr = (Array.isArray(dados) ? dados : (dados.itens || dados.items || [])).concat(res[1] || []);
+    var dublagens = res[2] && typeof res[2] === "object" ? res[2] : {};
+    arr.forEach(function (x) { if (x && dublagens[x.source_id]) x.audio_pt_url = dublagens[x.source_id]; });
     itens = arr.filter(function (x) { return visivelNoBrasil(x) && !proibido(x) && (x.video_file_url || x.embed_url); }).map(function (x) {
       x.id = x.source_id; return x;
     });
