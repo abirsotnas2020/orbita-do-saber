@@ -130,7 +130,7 @@
     "category": "Química",
     "description_pt": "Combina animação e imagens reais para explicar como a gasolina é refinada e utilizada.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/InsideSt1946/InsideSt1946.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/insidest1946.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/InsideSt1946",
@@ -141,7 +141,10 @@
     "thumbnail_url": "https://archive.org/services/img/InsideSt1946",
     "source": "Internet Archive",
     "source_id": "InsideSt1946",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/insidest1946.pt.vtt",
+    "subtitle_en_url": "subs/insidest1946.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "More Power to You",
@@ -199,7 +202,7 @@
     "category": "Química",
     "description_pt": "Apresenta novos herbicidas à base de 2,4-D e seu uso na agricultura.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/DeathtoW1947/DeathtoW1947.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/deathtow1947.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/DeathtoW1947",
@@ -210,7 +213,10 @@
     "thumbnail_url": "https://archive.org/services/img/DeathtoW1947",
     "source": "Internet Archive",
     "source_id": "DeathtoW1947",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/deathtow1947.pt.vtt",
+    "subtitle_en_url": "subs/deathtow1947.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Alchemist in Hollywood (Part I)",
@@ -3400,7 +3406,7 @@
     "category": "Clássicos do Cinema Documental",
     "description_pt": "Documentário social de Willard Van Dyke sobre o desemprego causado pela mecanização numa cidade siderúrgica da Pensilvânia.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/ValleyTo1940/ValleyTo1940.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/valleyto1940.pt.vtt",
     "license": "Domínio público (Creative Commons Public Domain Dedication and Certification)",
     "license_basis": "Prelinger Archives (Internet Archive): item marcado como domínio público",
     "license_evidence_url": "https://archive.org/details/ValleyTo1940",
@@ -3411,7 +3417,10 @@
     "thumbnail_url": "https://archive.org/services/img/ValleyTo1940",
     "source": "Internet Archive",
     "source_id": "ValleyTo1940",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/valleyto1940.pt.vtt",
+    "subtitle_en_url": "subs/valleyto1940.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Man and His Culture",
@@ -3447,7 +3456,7 @@
     "category": "Sociedade e Cultura",
     "description_pt": "Documentário etnográfico de Margaret Mead e Gregory Bateson sobre rituais de transe e dança em Bali.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-trance-and-dance-in-bali-webm.pt.vtt",
     "license": "Domínio público (PD-US-no notice)",
     "license_basis": "Wikimedia Commons: {{PD-US-no notice}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Trance_and_Dance_in_Bali.webm",
@@ -3458,7 +3467,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Trance_and_Dance_in_Bali.webm/960px-Trance_and_Dance_in_Bali.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Trance and Dance in Bali.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-trance-and-dance-in-bali-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-trance-and-dance-in-bali-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Germany: A Family of the Industrial Ruhr",
@@ -3515,7 +3527,7 @@
     "category": "Sociedade e Cultura",
     "description_pt": "Documentário do Departamento de Agricultura dos EUA sobre agricultores negros no sul do país.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-the-negro-farmer-1938-webm.pt.vtt",
     "license": "Domínio público (PD-USGov-USDA)",
     "license_basis": "Wikimedia Commons: {{PD-USGov-USDA}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:The_Negro_Farmer_(1938).webm",
@@ -3526,7 +3538,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/The_Negro_Farmer_%281938%29.webm/330px-The_Negro_Farmer_%281938%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:The Negro Farmer (1938).webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-the-negro-farmer-1938-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-the-negro-farmer-1938-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Why Braceros?",
