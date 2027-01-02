@@ -620,7 +620,7 @@ function montarVideo(x, inicio) {
   var padraoSub = "off";
   if (temLegendaPT(x)) {
     var trPt = document.createElement("track");
-    trPt.kind = "subtitles"; trPt.srclang = "pt"; trPt.label = "Português"; trPt.src = x.subtitle_pt_url; trPt.default = true;
+    trPt.kind = "subtitles"; trPt.srclang = "pt"; trPt.label = "Português"; trPt.src = x.subtitle_pt_url + (x.subtitle_pt_url.includes("?") ? "&" : "?") + "v=20270101ptbr"; trPt.default = true;
     v.appendChild(trPt);
     padraoSub = "pt";
   }
