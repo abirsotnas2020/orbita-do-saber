@@ -1729,7 +1729,7 @@
     "category": "História",
     "description_pt": "Documentário neozelandês que revisita um século de história da Nova Zelândia.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-one-hundred-crowded-years-1941-webm.pt.vtt",
     "license": "Domínio público (PD-New Zealand, PD-1996)",
     "license_basis": "Wikimedia Commons: {{PD-New Zealand, PD-1996}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:One_Hundred_Crowded_Years_(1941).webm",
@@ -1740,7 +1740,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/One_Hundred_Crowded_Years_%281941%29.webm/500px-One_Hundred_Crowded_Years_%281941%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:One Hundred Crowded Years (1941).webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-one-hundred-crowded-years-1941-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-one-hundred-crowded-years-1941-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "No País das Amazonas",
@@ -2550,7 +2553,7 @@
     "category": "Natureza e Animais",
     "description_pt": "Documentário de expedição pela África com registros de animais selvagens e povos locais.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-africa-speaks-1930-webm.pt.vtt",
     "license": "Domínio público (PD-US-expired)",
     "license_basis": "Wikimedia Commons: {{PD-US-expired}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Africa_Speaks!_(1930).webm",
@@ -2561,7 +2564,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Africa_Speaks%21_%281930%29.webm/500px-Africa_Speaks%21_%281930%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Africa Speaks! (1930).webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-africa-speaks-1930-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-africa-speaks-1930-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Steel: A Symphony of Industry",
@@ -3123,7 +3129,7 @@
     "category": "Saúde e Corpo Humano",
     "description_pt": "Documentário do Serviço de Saúde Pública dos EUA sobre suas atividades de saúde pública.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-1936-the-work-of-the-public-health-service-webm.pt.vtt",
     "license": "Domínio público (PD-USGov-PHS)",
     "license_basis": "Wikimedia Commons: {{PD-USGov-PHS}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:1936_The_work_of_the_Public_Health_Service.webm",
@@ -3134,7 +3140,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/1936_The_work_of_the_Public_Health_Service.webm/500px-1936_The_work_of_the_Public_Health_Service.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:1936 The work of the Public Health Service.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-1936-the-work-of-the-public-health-service-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-1936-the-work-of-the-public-health-service-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Let There Be Light",
@@ -3810,7 +3819,7 @@
     "category": "Computação",
     "description_pt": "Palestra em português sobre o uso de dados abertos, geoprocessamento e software livre na prevenção de desastres.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-dados-abertos-e-programas-livres-para-a-reducao-dos-riscos-de-desas.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — Parzeus",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Dados_abertos_e_programas_livres_para_a_redu%C3%A7%C3%A3o_dos_riscos_de_desastres_-_Raquel_Souto%2C_27.09.2024.webm",
@@ -3821,7 +3830,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Dados_abertos_e_programas_livres_para_a_redu%C3%A7%C3%A3o_dos_riscos_de_desastres_-_Raquel_Souto%2C_27.09.2024.webm/960px-Dados_abertos_e_programas_livres_para_a_redu%C3%A7%C3%A3o_dos_riscos_de_desastres_-_Raquel_Souto%2C_27.09.2024.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Dados abertos e programas livres para a redução dos riscos de desastres - Raquel Souto, 27.09.2024.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-dados-abertos-e-programas-livres-para-a-reducao-dos-riscos-de-desas.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Abre-te Código - Legislações - Creative Commons Brasil",
@@ -3974,7 +3985,7 @@
     "category": "Biologia",
     "description_pt": "Palestra em português sobre ecologia de sistemas e gestão integrada de ecossistemas costeiros e ambientais.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-enfoque-sistemico-na-gestao-ambiental-milton-lafourcade-asmus-25-09.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — Parzeus",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Enfoque_sist%C3%AAmico_na_gest%C3%A3o_ambiental_-_Milton_Lafourcade_Asmus%2C_25.09.2024.webm",
@@ -3985,7 +3996,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Enfoque_sist%C3%AAmico_na_gest%C3%A3o_ambiental_-_Milton_Lafourcade_Asmus%2C_25.09.2024.webm/960px-Enfoque_sist%C3%AAmico_na_gest%C3%A3o_ambiental_-_Milton_Lafourcade_Asmus%2C_25.09.2024.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Enfoque sistêmico na gestão ambiental - Milton Lafourcade Asmus, 25.09.2024.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-enfoque-sistemico-na-gestao-ambiental-milton-lafourcade-asmus-25-09.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Lugares do Campus - Meliponário",
