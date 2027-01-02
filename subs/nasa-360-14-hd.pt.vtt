@@ -1,0 +1,1030 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:07.033
+[música eletrônica otimista]
+
+00:00:26.501 --> 00:00:29.934
+Se quisesses testar algo que se passava na lua, como o farias?
+
+00:00:29.934 --> 00:00:33.534
+Bem, com certeza, você teria que aperfeiçoar tudo antes de chegar lá em cima, certo?
+
+00:00:33.534 --> 00:00:34.901
+- Sim, exactamente.
+
+00:00:34.901 --> 00:00:42.934
+Como é que se certifica que as coisas que está a testar aqui em baixo na Terra vão funcionar melhor num ambiente muito mais hostil, como a lua ou o mar?
+
+00:00:42.934 --> 00:00:45.534
+Acho que uma maneira seria através de modelos de computador, certo?
+
+00:00:45.534 --> 00:00:53.334
+Sim, isso definitivamente ajuda, mas, sabes, quando se trata disso, ainda tens de construir e testar fisicamente o verdadeiro equipamento para ter a certeza de que está pronto para o grande espectáculo.
+
+00:00:53.334 --> 00:00:54.934
+Olá, também sou o Johnny.
+
+00:00:54.934 --> 00:00:56.334
+- E eu sou Jennifer Pulley.
+
+00:00:56.334 --> 00:01:06.133
+E hoje em "Nasa 360", vamos descobrir como os investigadores da NASA conducem os testes de ADNlog para garantir que o equipamento que estamos a construir para as próximas missões do espaço de geração funcione corretamente,
+
+00:01:06.133 --> 00:01:10.601
+Centenas de milhares de quilómetros longe dos confortos da Terra.
+
+00:01:10.601 --> 00:01:16.534
+[música rock upbeat]
+
+00:01:23.067 --> 00:01:26.834
+O nosso mundo mudou uma tonelada desde que pousamos na Lua em 1969.
+
+00:01:26.834 --> 00:01:32.334
+Quero dizer, pense nisso: telefones celulares, computadores pessoais, câmeras digitais e até IPODS.
+
+00:01:32.334 --> 00:01:34.033
+A lista continua e continua.
+
+00:01:34.033 --> 00:01:40.234
+Então, com todas as mudanças desde 1969, é óbvio que não vamos usar o mesmo equipamento e ferramentas para nos levar de volta para a lua.
+
+00:01:40.234 --> 00:01:45.033
+Temos de os actualizar e usar a tecnologia mais moderna disponível hoje.
+
+00:01:45.033 --> 00:01:46.067
+- Isso mesmo.
+
+00:01:46.067 --> 00:01:55.701
+E pensa nisto: o Apollo Lander que carregou o Neil Armstrong e o Buzz Alvin para a Lua tinha menos poder de compressão do que um catador de história de ouro tem hoje.
+
+00:01:55.701 --> 00:02:02.000
+Bem, com isso como exemplo, sabemos que tudo o que fizemos na Lua nos anos 60 tem de ser completamente actualizado.
+
+00:02:02.000 --> 00:02:08.133
+Hoje, a NASA está no processo de testar novos desenhos que nos levarão de volta à Lua e ao Marte.
+
+00:02:08.133 --> 00:02:10.934
+E claro, muitos testes podem ser feitos em laboratório.
+
+00:02:10.934 --> 00:02:15.901
+Mas, eventualmente, temos de testar o equipamento em ambientes e situações reais.
+
+00:02:15.901 --> 00:02:18.534
+Este tipo de teste é chamado de teste de análise.
+
+00:02:18.534 --> 00:02:22.968
+E pode ser feito em qualquer lugar, debaixo d'água, em ambientes vulcânicos...
+
+00:02:22.968 --> 00:02:25.667
+- Para ambientes muito remotos como este.
+
+00:02:25.667 --> 00:02:30.100
+Hoje, estou fora da Flagstaff, na Arizona, no Lago Negro.
+
+00:02:30.100 --> 00:02:34.400
+Aqui é onde os investigadores da NASA estão a testar o equipamento que um dia pode chegar à Lua.
+
+00:02:34.400 --> 00:02:37.734
+Agora, este teste é chamado de pesquisa de deserto e estudos de tecnologia.
+
+00:02:37.734 --> 00:02:41.334
+Mas a maioria de nós, bem, chamamos-lhe ratos de deserto, ou ratos por pouco tempo.
+
+00:02:41.334 --> 00:02:48.133
+Agora, como dissemos antes, quando se está a fazer um teste de anatomia, tem de reduzir o ambiente extra-trapanetário o melhor que puder.
+
+00:02:48.133 --> 00:02:52.601
+Acontece que, aqui em Arizona, alguns dos Terrestres são muito próximos da Lua.
+
+00:02:52.601 --> 00:02:57.567
+Então a NASA encaixotou muitos equipamentos e enviou-os para o deserto para ver como tudo funciona.
+
+00:02:57.567 --> 00:03:02.067
+Falei com alguns dos meus amigos para saber mais sobre o que está a ser testado aqui.
+
+00:03:02.067 --> 00:03:03.334
+Muito bem, sigam-me.
+
+00:03:03.334 --> 00:03:06.701
+Vamos falar com alguém que saiba alguma coisa sobre testes de anatomia, meu amigo Zane Neal.
+
+00:03:06.701 --> 00:03:08.300
+- Olá, como vai isso?
+
+00:03:08.300 --> 00:03:09.834
+- É bom ver-te, meu.
+
+00:03:09.834 --> 00:03:11.968
+- Fale-me um pouco sobre o exame de anatomia, D-rats...
+
+00:03:11.968 --> 00:03:17.067
+- Bem, estamos aqui no deserto porque isto dá-nos uma sensação de como é uma surpresa de almoço.
+
+00:03:17.067 --> 00:03:27.033
+E o que a NASA está a tentar fazer é determinar quais são os efeitos que precisamos nos nossos sistemas para operarmos de forma adequada na Lua.
+
+00:03:27.033 --> 00:03:31.234
+E o que acontece é que, quando se começa a construir difícil, fica um pouco complicado.
+
+00:03:31.234 --> 00:03:37.400
+E não podemos mesmo pegar neles e pô-los num laboratório e testá-los porque os colchões não são suficientemente grandes para algumas das coisas que estamos a fazer.
+
+00:03:37.400 --> 00:03:45.400
+Por exemplo, fizemos um teste de 100 quilómetros, onde corremos a estrada, o L.E.R., que deve ter visto mais cedo, neste sítio inteiro.
+
+00:03:45.400 --> 00:03:48.801
+E fomos e encontramos sítios geológicos onde testamos a geologia.
+
+00:03:48.801 --> 00:03:51.334
+Tivemos avaliações da tripulação a bordo.
+
+00:03:51.334 --> 00:03:55.200
+Tivemos avaliações do veículo e dos seus sistemas e como funciona.
+
+00:03:55.200 --> 00:03:57.801
+E isto é um tipo de laboratório muito grande.
+
+00:03:57.801 --> 00:04:07.400
+E assim, os analogs, o que eles nos permitem fazer é basicamente tentar trazer algumas das coisas que são realmente difíceis de avaliar para uma avaliação mais científica
+
+00:04:07.400 --> 00:04:13.534
+Determine se o resultado final que queremos é eficaz.
+
+00:04:13.534 --> 00:04:22.701
+Algumas das coisas que estamos a fazer, por exemplo, é correr para o L.E.R. por uma longa distância sobre o território rugoso para ver como se aguenta, para o aguentar um pouco,
+
+00:04:22.701 --> 00:04:27.100
+Para determinar que tipo de dificuldade precisamos construir para a superfície do almoço.
+
+00:04:27.100 --> 00:04:31.467
+Algumas das outras coisas que podem estar a ver atrás de nós agora são a bandeira de lança.
+
+00:04:31.467 --> 00:04:41.567
+E este é outro objectivo de, "Okay, quando formos para a surface do almoço, vamos construir bermas, e temos de construir lugares de desembarque, porque a superfície não é realmente hospitalizada para aterrar ou operar."
+
+00:04:41.567 --> 00:04:52.300
+Basicamente, o que estamos a fazer é, estamos a juntar todos os objectivos dos outros grupos a um para podermos executar uma missão real e deixar que o difícil nos diga se as opções concordam com o que é certo.
+
+00:04:52.300 --> 00:04:55.767
+E, em resumo, diga-nos se as operações concordam com o difícil.
+
+00:04:55.767 --> 00:05:01.701
+Então, Zane, este é o único lugar no mundo, quero dizer, para fazer, tipo, um teste de surface de luar, que coincide com o teste de superfície de luar?
+
+00:05:01.701 --> 00:05:02.968
+- Bem, na verdade, não.
+
+00:05:02.968 --> 00:05:08.200
+O que isto prova é um ambiente geólogo-rico que conhecemos.
+
+00:05:08.200 --> 00:05:09.701
+Este lugar foi descoberto.
+
+00:05:09.701 --> 00:05:12.734
+O que nos permite fazer é ter um ambiente controlado.
+
+00:05:12.734 --> 00:05:20.100
+Podemos ir explorar um sítio que nunca explodimos antes, mas agora estamos a explorar, por isso é difícil de avaliar, "Estamos mesmo a explorá-lo?
+
+00:05:20.100 --> 00:05:29.601
+"Qual é a eficácia da exploração de um ponto de vista geológico?"
+
+00:05:29.601 --> 00:05:36.334
+E determine o que a tripulação está a ver, e eles realmente viram em cada sítio individual o que esperavam ver?
+
+00:05:36.334 --> 00:05:39.467
+E daí, este é um bom terreno.
+
+00:05:39.467 --> 00:05:45.033
+Agora, se você pegar um painel, você pode ver que há um monte de grama, há um monte de árvores, e há um monte de selvagem.
+
+00:05:45.033 --> 00:05:47.667
+Obviamente, na sala de almoço, não temos nada disso.
+
+00:05:47.667 --> 00:05:49.868
+Mas o que temos é um grande vento de LAVA.
+
+00:05:49.868 --> 00:05:56.601
+O que lhes permite fazer é explorar o conteúdo operacional da forma como estaríamos a explorar a superfície do almoço.
+
+00:05:56.601 --> 00:05:57.968
+Por isso, é muito bom.
+
+00:05:57.968 --> 00:05:59.901
+Mas há outros sítios onde estamos a olhar.
+
+00:05:59.901 --> 00:06:01.434
+E há outros lugares que podemos usar.
+
+00:06:01.434 --> 00:06:03.367
+Mas agora, esta é uma base de dados muito boa para nós.
+
+00:06:03.367 --> 00:06:04.834
+- Bem, Zane, muito obrigado, meu.
+
+00:06:04.834 --> 00:06:06.868
+- Não há problema.
+
+00:06:06.868 --> 00:06:10.667
+- Outro veículo a ser testado em ratos de deserto é algo chamado triatleta.
+
+00:06:10.667 --> 00:06:15.801
+Aqui está o Johnny com o investigador principiante, Brian Wilcox, para nos dizer mais.
+
+00:06:15.801 --> 00:06:21.200
+Brian, vimos isto em Moses Lake, num episódio que matámos há algum tempo.
+
+00:06:21.200 --> 00:06:22.801
+Mas parece um pouco diferente.
+
+00:06:22.801 --> 00:06:24.667
+Pode dizer-me porque é que parece um pouco diferente?
+
+00:06:24.667 --> 00:06:26.501
+- Claro, é um pouco diferente.
+
+00:06:26.501 --> 00:06:27.767
+É um veículo novo.
+
+00:06:27.767 --> 00:06:29.467
+É maior, duas vezes maior.
+
+00:06:29.467 --> 00:06:35.400
+Então, as do ano passado foram 1/4 para o sistema de mobilidade do almoço.
+
+00:06:35.400 --> 00:06:36.701
+É um cargueiro.
+
+00:06:36.701 --> 00:06:39.033
+E estes são agora meia-casa.
+
+00:06:39.033 --> 00:06:44.167
+Então, fizemos o sistema, as pernas são duas vezes mais longas do que duas vezes, na verdade.
+
+00:06:44.167 --> 00:06:52.033
+E, na verdade, são feitos em dois veículos de três pernas para poderem separar-se do tapete de carga que transporta o habitato.
+
+00:06:52.033 --> 00:06:55.334
+Então, o habitat está mesmo numa embalagem de carga separável.
+
+00:06:55.334 --> 00:06:59.734
+E assim os Landers descerão na lua com pacotes de carga intercansáveis.
+
+00:06:59.734 --> 00:07:03.901
+E os dois três veículos com pernas legadas com os palettes de carga em cada lado.
+
+00:07:03.901 --> 00:07:10.968
+E depois levam-no para fora da pista e podem levá-lo à volta da lua e deitá-lo para baixo, separando-o.
+
+00:07:10.968 --> 00:07:16.100
+Sabe, eles soltam o dock e podem colocar o cargo palete em qualquer lugar na lua.
+
+00:07:16.100 --> 00:07:18.400
+Brian, porque precisamos de algo assim na lua?
+
+00:07:18.400 --> 00:07:25.367
+- Bem, precisamos de ser capazes de transportar carga para fora dos desembarques e mudá-los para lugares onde, por exemplo, os habitats podem ficar juntos.
+
+00:07:25.367 --> 00:07:33.200
+Para que possas ter um módulo de laboratório e um módulo de habitat, e possas trazê-los juntos para que as pessoas possam andar entre a habitação e o espaço de trabalho.
+
+00:07:33.200 --> 00:07:37.367
+A ideia de Atleta é que, usamos rodas relativamente pequenas.
+
+00:07:37.367 --> 00:07:42.400
+E nós andamos na maior parte do terror, porque a maioria do terror é agradável e firme na lua.
+
+00:07:42.400 --> 00:07:47.634
+Mas, ocasionalmente, há lugares muito calmos ou lugares muito rochosos.
+
+00:07:47.634 --> 00:07:49.334
+E depois usávamos as pernas para andar.
+
+00:07:49.334 --> 00:07:55.634
+Então, a coisa toda é na verdade mais leve do que um veículo normal que tem o mesmo salário.
+
+00:07:55.634 --> 00:07:56.667
+- A sério?
+
+00:07:56.667 --> 00:08:06.467
+- E isso permite-te fazer coisas que não podes fazer, como estamos a demonstrar aqui hoje, que é deslizar do lado de uma cara de cliff,
+
+00:08:06.467 --> 00:08:12.434
+Onde algumas das amostras geológicas mais interessantes viriam, você sabe, de uma maneira alta em uma cara cliff.
+
+00:08:12.434 --> 00:08:16.067
+E é muito difícil para os astronautas subirem.
+
+00:08:16.067 --> 00:08:23.234
+E, claro, a segurança... um geólogo normal pode estar disposto a repor-se ou descer... sabes, descer do topo.
+
+00:08:23.234 --> 00:08:33.033
+Mas você nunca deixaria um astronauta fazer isso, por razões de segurança, considerando que, se você tivesse um veículo como este que poderia chegar ao lado, especialmente sem tripulação dentro,
+
+00:08:33.033 --> 00:08:40.834
+Você também pode levantar uma astronaute e fazer manutenção do lado do seu veículo de retorno.
+
+00:08:40.834 --> 00:08:48.267
+Se tivesse uma manutenção essencial que precisasse de ser feita, podia usar isto como uma piquera de cereja e basicamente uma lift.
+
+00:08:48.267 --> 00:08:51.934
+E tu... isso permite-te arranjar uma astronauta para fazer a reparação.
+
+00:08:51.934 --> 00:08:53.868
+Brian, isto foi fantástico.
+
+00:08:53.868 --> 00:08:56.033
+E, definitivamente, boa sorte com o programa.
+
+00:08:56.033 --> 00:08:57.868
+Viu um exame de anatomia no deserto.
+
+00:08:57.868 --> 00:09:00.067
+Quando voltarmos, a Jennifer vai levar-te para baixo da água.
+
+00:09:00.067 --> 00:09:02.033
+Esta é a NASA 360.
+
+00:09:18.701 --> 00:09:23.901
+O Johnny vai voltar daqui a pouco para te mostrar mais do teste de ratos de deserto em Arizona.
+
+00:09:23.901 --> 00:09:29.067
+Mas agora, vamos falar de mais um teste de análise na NASA, desta vez, debaixo da água.
+
+00:09:29.067 --> 00:09:35.434
+O primeiro é chamado de Neemo, ou o programa de missões de ambiente extremo da NASA.
+
+00:09:35.434 --> 00:09:44.300
+Este programa envia grupos de astronautas da NASA para a Flórida para viver e trabalhar numa fábrica submersa chamada AQUARIUS.
+
+00:09:44.300 --> 00:09:50.767
+Esta câmara de aço de 80 toneladas está submersa a cerca de 60 pés de água a 3 milhas da costa de Key Largo.
+
+00:09:50.767 --> 00:09:59.067
+As sondas da NASA são expostas a situações semelhantes com as quais podem ser confrontadas em longas durações, como na estação espacial internacional.
+
+00:09:59.067 --> 00:10:10.234
+NASA Astronauts ao vivo e trabalhar no conselho de trabalho undersea, que fornece ISOLAÇÃO FÍSICA, COMPLEXIDADE OPERACIONAL E COMUNICAÇÃO, e um local onde a ciência OBJECTIVOS
+
+00:10:10.234 --> 00:10:13.000
+TÍPICA DE UMA MISSÃO ESPACIAL PODE SER PERFORMADA.
+
+00:10:13.000 --> 00:10:23.968
+Todas as partes desta formação são concebidas para expor astronautas a ambientes extremos para fins de formação e para investigar o comportamento da tripulação, a acessibilidade e as ciências da vida do espaço.
+
+00:10:23.968 --> 00:10:26.534
+Enquanto lá em baixo, os aquanauts treinam muito.
+
+00:10:26.534 --> 00:10:31.701
+Por exemplo, podem usar fatos especializados que simulam como será trabalhar na lua.
+
+00:10:31.701 --> 00:10:39.901
+Enquanto estes fatos, eles podem simular as luas ao longo do piso oceânico e estruturas de assemble para obter o sentimento para o que pode ser como trabalhar na lua.
+
+00:10:39.901 --> 00:10:49.968
+Preparam-se também para as missões espaciais através de ferramentas de ensaio e veículos, como veículos operados remotamente, que são equipados com equipamento de navegação e de comunicação avançado.
+
+00:10:49.968 --> 00:10:54.501
+Todos estes testes estão a ajudar a resolver todos os problemas para futuras missões espaciais.
+
+00:10:54.501 --> 00:11:01.801
+E acreditem ou não, os aquanauts da NASA são mesmo procedimentos médicos de treino em AQUARIUS, usando bonecos de grade médica especializados.
+
+00:11:01.801 --> 00:11:05.734
+Imagina se fosses um astronauta e ficasses doente numa missão de longa duração.
+
+00:11:05.734 --> 00:11:08.534
+As suas opções seriam muito limitadas para tratamento médico.
+
+00:11:08.534 --> 00:11:14.834
+Para treinar para as emergências médicas no espaço, os astronautas praticaram algo chamado telementor.
+
+00:11:14.834 --> 00:11:22.200
+Este é um método em que os físicos na interface da Terra não-fisicianos astronautas para executar os procedimentos médicos necessários.
+
+00:11:22.200 --> 00:11:32.133
+Num exercício de formação, uma surgeon no Canadá ajudou a remoção da emergência de uma granada, usando algo chamado o sistema retrógrado robótico zeus.
+
+00:11:32.133 --> 00:11:41.267
+Usando este sistema robótico, os aquanauts foram capazes de testar eficazmente estas técnicas médicas e adicionar uma ferramenta valiosa para ajudar a manter os nossos astronauts seguros.
+
+00:11:41.267 --> 00:11:43.968
+Claro, esta ideia não é apenas boa para o espaço.
+
+00:11:43.968 --> 00:11:50.767
+Pode ser usado aqui mesmo na Terra em locas remotas, onde o tratamento médico imediato pode não ser disponível.
+
+00:11:50.767 --> 00:11:57.567
+Além da costa da Flórida, a NASA também está a dedicar-se a testes de análise subaquática num local remoto fora dos EUA.
+
+00:11:57.567 --> 00:11:59.334
+Chamava-se Pavilion Lake.
+
+00:11:59.334 --> 00:12:04.267
+O lago de Pavilion é um lago muito único, a poucas horas de Vancouver, Canadá.
+
+00:12:04.267 --> 00:12:10.200
+No interior da sua superfície, existem estruturas de rocha de carbono muito raras chamadas microbialites.
+
+00:12:10.200 --> 00:12:14.267
+Estes tipos de microbialites eram muito comuns nos primeiros anos da Terra.
+
+00:12:14.267 --> 00:12:19.467
+Na verdade, foram as únicas formas de vida na Terra nos primeiros anos.
+
+00:12:19.467 --> 00:12:26.601
+Hoje em dia, só podem sobreviver em ambientes muito extremos, como os frios e profundos segmentos do lago de Pavilion.
+
+00:12:26.601 --> 00:12:29.267
+Então, porque é que a NASA está interessada nesta investigação?
+
+00:12:29.267 --> 00:12:39.167
+Bem, há duas razões principais: primeiro, as estruturas micróbias fornecem um exemplo moderno aos antigos micróbiais fossilizados preservados na Terra.
+
+00:12:39.167 --> 00:12:50.367
+Estudar como estas estruturas modernas se formam e são preservadas no registo de pedras nos fornecerá ferramentas para identificar sinais de vida antiga na Terra, bem como noutros planetas.
+
+00:12:50.367 --> 00:13:01.467
+Em segundo lugar, a nossa investigação e exploração, utilizando veículos operados remotamente, veículos submarinos autónomos, diversores de SCUBA, e submersíveis fornecer um análogo para as missões de exploração humana
+
+00:13:01.467 --> 00:13:03.968
+Na lua e no mar.
+
+00:13:03.968 --> 00:13:14.234
+Por isso, os métodos de investigação e de exploração desenvolvidos no lago Pavilion contribuirão sem dúvida para futuras missões humanas e para a exploração de outros organismos planetários.
+
+00:13:14.234 --> 00:13:15.234
+Anda por aí.
+
+00:13:15.234 --> 00:13:17.133
+Estás a ver "NASA 360".
+
+00:13:35.300 --> 00:13:38.701
+Como disse, há muitas coisas fixes a ser testadas aqui.
+
+00:13:38.701 --> 00:13:42.267
+Mas uma das coisas mais fixes é uma coisa chamada "Lunar Electric Rover", ou "L.E.R".
+
+00:13:42.267 --> 00:13:48.868
+Basicamente, é um veículo pressurizado que vai permitir que os nossos actuais e futuros astronautas viajem muito mais do que os astronautas de Apollo alguma vez fizeram.
+
+00:13:48.868 --> 00:13:51.501
+As ruínas do passado eram incríveis.
+
+00:13:51.501 --> 00:13:56.901
+Mas antes de virem para a cena, Apollo Astronauts estavam muito seguros de uma distância curta ao redor da pista de desembarque.
+
+00:13:56.901 --> 00:14:00.067
+Mas depois das corridas terem vindo, meu, as coisas mudaram.
+
+00:14:00.067 --> 00:14:06.767
+Pela primeira vez, os astronautas podem realmente viajar uma boa distância da sua rata de aterragem e fazer alguma exploração real.
+
+00:14:06.767 --> 00:14:10.400
+Mas mesmo que as pistas fossem fixes, ainda tinham grandes limitações.
+
+00:14:10.400 --> 00:14:14.701
+Ainda tinham de carregar todo o oxigénio nas costas, e não havia muito espaço para a armazenagem.
+
+00:14:14.701 --> 00:14:19.234
+E os Astronautas não tinham proteção dos acontecimentos de Proton Solar, e assim por diantengles.ide.
+
+00:14:19.234 --> 00:14:24.033
+Com o novo L.E.R., a NASA tentou abordar todos estes grandes problemas.
+
+00:14:24.033 --> 00:14:26.300
+Esta nova rupestre.
+
+00:14:26.300 --> 00:14:32.434
+Os Astronautas poderão agora viajar milhares de quilómetros, arrastando a Lua num ambiente protegido, fechado e pressurizado.
+
+00:14:32.434 --> 00:14:34.501
+Então, neste episódio, falamos muito sobre o L.E.R.
+
+00:14:34.501 --> 00:14:37.567
+Mas o que não falámos são dos factores humanos que vão em frente com isso.
+
+00:14:37.567 --> 00:14:41.901
+Então, durante duas semanas... sim, 14 dias, tivemos um astronaut vivendo nesta estrada.
+
+00:14:41.901 --> 00:14:44.300
+E tenho a hipótese de falar com ele antes que ele ralhe o machado.
+
+00:14:44.300 --> 00:14:46.133
+Vamos falar com o Astronaut Mike Gernardt.
+
+00:14:46.133 --> 00:14:47.334
+Como está, senhor?
+
+00:14:47.334 --> 00:14:51.334
+Este é o Johnny, da NASA 360.
+
+00:14:51.334 --> 00:14:53.200
+Tenho a certeza que estás a contar os minutos.
+
+00:14:53.200 --> 00:14:59.834
+- Bem, temos cerca de 60 dessas para levar, por isso...
+
+00:14:59.834 --> 00:15:01.667
+Divertimo-nos muito.
+
+00:15:01.667 --> 00:15:04.901
+E gostava de fazer isto na lua com o Brent.
+
+00:15:04.901 --> 00:15:06.234
+- Claro, como estás, Brennan?
+
+00:15:06.234 --> 00:15:07.400
+- Está a sair-se bem, Johnny.
+
+00:15:07.400 --> 00:15:08.734
+Muito bem.
+
+00:15:08.734 --> 00:15:14.334
+Então, as perguntas que estão a correr pela nossa cabeça... quero dizer, como é estar aqui durante 14 dias?
+
+00:15:14.334 --> 00:15:17.067
+- O meu primeiro adjetivo seria, é muito divertido.
+
+00:15:17.067 --> 00:15:22.200
+É um veículo incrível em termos de capacidades operacionais.
+
+00:15:22.200 --> 00:15:26.000
+Fizemos coisas que não podias fazer com qualquer outra classe de Rouver.
+
+00:15:26.000 --> 00:15:35.000
+Na verdade, é confortável, até mesmo luxuriante em alguns aspectos com respeito às estações de sono e a preparação de alimentos e tudo isso.
+
+00:15:35.000 --> 00:15:37.968
+Foi uma experiência muito agradável.
+
+00:15:37.968 --> 00:15:39.367
+E como eu disse, é bittersweet.
+
+00:15:39.367 --> 00:15:40.934
+Posso fazer mais umas semanas.
+
+00:15:40.934 --> 00:15:42.767
+- Melhor tu do que eu, mano.
+
+00:15:42.767 --> 00:15:44.367
+Não sei se consigo lidar com isso.
+
+00:15:44.367 --> 00:15:47.033
+Mas Mas a sério, quero dizer, há algum banheiro lá dentro?
+
+00:15:47.033 --> 00:15:48.834
+O que fazes para passar o tempo?
+
+00:15:48.834 --> 00:15:50.167
+Tens jogos de vídeo?
+
+00:15:50.167 --> 00:15:54.934
+- Bem, uma das coisas que faz isto funcionar tão bem é que estamos ocupados o dia todo.
+
+00:15:54.934 --> 00:15:56.767
+Estamos a fazer geologia.
+
+00:15:56.767 --> 00:15:58.767
+Estamos a fazer coisas operacionais.
+
+00:15:58.767 --> 00:16:01.767
+No No fim do dia, temos uma casa para fazer.
+
+00:16:01.767 --> 00:16:05.033
+Todos os dias, temos exercício durante pelo menos uma hora.
+
+00:16:05.033 --> 00:16:06.534
+Quando acabarmos com isso...
+
+00:16:06.534 --> 00:16:10.667
+Muitas noites onde assistimos filmes juntos.
+
+00:16:10.667 --> 00:16:14.868
+Também temos um monte de testes de desempenho humano para fazer.
+
+00:16:14.868 --> 00:16:24.000
+Por isso, vamos basicamente a um bom ritmo, de cerca de 5:30 da manhã até talvez às 10:30 ou 11:00 da noite.
+
+00:16:24.000 --> 00:16:27.334
+Então, as coisas correram como esperavas que funcionassem?
+
+00:16:27.334 --> 00:16:29.000
+- A sério.
+
+00:16:29.000 --> 00:16:39.367
+Sabe, eu tinha uma imagem em minha mente de como isso seria, e basicamente era tudo o que eu pensei que seria, possivelmente mais fácil e mais divertido do que eu poderia esperar.
+
+00:16:39.367 --> 00:16:43.234
+- Então, alguma da formação está aqui fora, quero dizer, você esperaria um pouco disto na lua?
+
+00:16:43.234 --> 00:16:45.434
+Seria um pouco similar ou o mesmo?
+
+00:16:45.434 --> 00:16:46.634
+- Um pouco.
+
+00:16:46.634 --> 00:16:58.200
+Estudar o ponto negro que o Lava floresceu, o basaltismo do lago, a lua, todas as áreas escuras, todo o mar de almoço, que é composto de lava básica.
+
+00:16:58.200 --> 00:17:00.467
+A parte superior é o que estamos a ver.
+
+00:17:00.467 --> 00:17:04.868
+Varia tanto das coisas que encontrarias na lua.
+
+00:17:04.868 --> 00:17:06.567
+E diverti-me imenso.
+
+00:17:06.567 --> 00:17:08.634
+A equipa de ciências tem sido maravilhosa.
+
+00:17:08.634 --> 00:17:10.534
+Fiz grandes viagens.
+
+00:17:10.534 --> 00:17:16.934
+Para mim, isto é um sonho que vem a ser verdade, fazer geologia na lua foi o que me levou à geologia.
+
+00:17:16.934 --> 00:17:19.501
+Então isto foi apenas um sonho real vir aqui.
+
+00:17:19.501 --> 00:17:25.033
+Quão perto é essa brincadeira do L.E.R., quão perto é de ser a coisa real para ti?
+
+00:17:25.033 --> 00:17:26.367
+- Grande pergunta.
+
+00:17:26.367 --> 00:17:30.000
+Projetamos este veículo como uma prova de 1G de conceito de veículo.
+
+00:17:30.000 --> 00:17:34.334
+Operá-lo dentro de todos os requisitos funcionais que você tem com o veículo de vôo.
+
+00:17:34.334 --> 00:17:39.033
+Não queria gastar o dinheiro para torná-lo um recipiente de pressão e coisas assim.
+
+00:17:39.033 --> 00:17:46.601
+Por isso, com respeito às nossas operações diálidas, é quase idêntico ao que seria a unidade de voo.
+
+00:17:46.601 --> 00:17:48.901
+Mas estamos a levar todas as lições que aprendemos.
+
+00:17:48.901 --> 00:17:51.601
+E tenho dez páginas de notas.
+
+00:17:51.601 --> 00:17:55.901
+Mas vamos fazer a geração dois a começar em Outubro.
+
+00:17:55.901 --> 00:18:06.133
+Isso será um novo desenho integrado com uma nova chassis, que - a geração dois provavelmente parecerá um pouco mais com o veículo de voo do que este.
+
+00:18:06.133 --> 00:18:07.734
+- Pessoal, muito obrigado por tudo.
+
+00:18:07.734 --> 00:18:11.267
+E estamos ansiosos para vos ver quando saírem daqui a uns minutos, está bem?
+
+00:18:11.267 --> 00:18:12.601
+Obrigado, Johnny.
+
+00:18:12.601 --> 00:18:14.067
+- Muito obrigado, rapazes.
+
+00:18:18.734 --> 00:18:29.067
+Uma hora depois de Johnny falar com Mike Gernardt e Brent Garry, a equipa de L.E.R. entrou na tenda pela última vez, completando a sua missão de 14 dias.
+
+00:18:29.067 --> 00:18:35.968
+Depois de alguns minutos a limpar o veículo, o Johnny hopped entrou no L.E.R. com o Astronaute Mike Gernardt para um tour.
+
+00:18:35.968 --> 00:18:38.367
+- Pode falar-nos do programa de L.E.R.?
+
+00:18:38.367 --> 00:18:44.300
+- Sim, então o programa de L.E.R. foi um conceito que fizemos há não mais de 2 anos e meio.
+
+00:18:44.300 --> 00:18:45.901
+E saímos do conceito.
+
+00:18:45.901 --> 00:18:53.834
+E queríamos avaliar esse conceito, por isso construímos um veículo de 1G que funcionamos exactamente como funcionamos na lua.
+
+00:18:53.834 --> 00:18:55.400
+Então, o tamanho é o mesmo.
+
+00:18:55.400 --> 00:18:57.200
+Os sistemas são os mesmos.
+
+00:18:57.200 --> 00:19:03.234
+As portas de fato na parte de trás, onde saltamos em fatos e entramos na superfície em dez minutos, tudo isso é o mesmo que seria na lua.
+
+00:19:03.234 --> 00:19:11.200
+E a ideia era construí-lo e depois levá-lo e fazer uma verdadeira missão simulada para ver se conhecia a nossa visão do que era.
+
+00:19:11.200 --> 00:19:13.467
+E aconteceu.
+
+00:19:13.467 --> 00:19:15.300
+Quero dizer, ele realmente o conheceu e superou.
+
+00:19:15.300 --> 00:19:18.200
+E então aprendemos algumas pequenas coisas que queremos dobrar.
+
+00:19:18.200 --> 00:19:22.267
+Mas quando chegarmos à Lua, vamos atacar o terreno a correr.
+
+00:19:22.267 --> 00:19:24.701
+- Pode dizer-me o que temos aqui?
+
+00:19:24.701 --> 00:19:26.567
+- Sim, então este é o cockpit da frente.
+
+00:19:26.567 --> 00:19:28.434
+E temos óptimas janelas.
+
+00:19:28.434 --> 00:19:29.868
+Essa é a primeira coisa.
+
+00:19:29.868 --> 00:19:31.167
+Podemos ver estas janelas.
+
+00:19:31.167 --> 00:19:34.400
+E se puderes ver aqui em baixo, há uma bolha de capacete onde podes meter a cabeça.
+
+00:19:34.400 --> 00:19:35.868
+- Sim, ia perguntar-te isso.
+
+00:19:35.868 --> 00:19:38.801
+- E eu posso levar-te numa pedra qualquer, qualquer pedra que queiras.
+
+00:19:38.801 --> 00:19:44.434
+Então a ideia é que podemos fazer observações de dentro do veículo tão bom ou melhor do que podemos num fato espacial.
+
+00:19:44.434 --> 00:19:46.634
+Para não termos de passar o tempo todo nos fatos.
+
+00:19:46.634 --> 00:19:49.434
+E quando estamos sentados lá dentro, temos vendedores de sopa.
+
+00:19:49.434 --> 00:19:51.067
+Aqui está o meu café.
+
+00:19:51.067 --> 00:19:54.367
+E eu posso falar com a equipa de geologia que eu tinha, o Brent Gerry.
+
+00:19:54.367 --> 00:19:58.434
+E podemos discutir o que estamos a ver e qual é o nosso plano quando sairmos de fato.
+
+00:19:58.434 --> 00:20:02.334
+Tudo isso torna-te muito mais produtivo para o tempo que estás nos fatos na superfície.
+
+00:20:02.334 --> 00:20:03.534
+- Estou a ver.
+
+00:20:03.534 --> 00:20:04.968
+- Então, entrar nos fatos...
+
+00:20:04.968 --> 00:20:06.334
+- Tem sido uma grande pergunta minha.
+
+00:20:06.334 --> 00:20:08.000
+Eu sei que tem estes portos, correcto?
+
+00:20:08.000 --> 00:20:09.167
+- Sim, podes falar...
+
+00:20:09.167 --> 00:20:10.834
+- Sim, deixa-me dar-te uma ideia.
+
+00:20:10.834 --> 00:20:15.334
+Levamos pelo menos seis horas para sair da estação espacial, porque temos fatos e peças.
+
+00:20:15.334 --> 00:20:17.033
+Temos de pôr os fatos juntos, vesti-los.
+
+00:20:17.033 --> 00:20:20.934
+Temos de fazer algumas coisas de despressurização dessa natureza.
+
+00:20:20.934 --> 00:20:22.434
+São seis horas para sair da porta.
+
+00:20:22.434 --> 00:20:26.968
+Com estes porta-malas, vê-los nas traseiras, abrimos um tacho no interior.
+
+00:20:26.968 --> 00:20:29.734
+O fato tem um capacete traseiro, que também abrimos.
+
+00:20:29.734 --> 00:20:33.834
+E depois, literalmente, entramos nos fatos, apenas entramos neles.
+
+00:20:33.834 --> 00:20:36.300
+E temos um disco de computador fora do veículo.
+
+00:20:36.300 --> 00:20:40.133
+E nós batemos nos botões que depois fechamos o gancho.
+
+00:20:40.133 --> 00:20:44.434
+E há um pequeno vestíbulo entre o casaco e o interior.
+
+00:20:44.434 --> 00:20:53.067
+E ao invés de termos de despressurizar uma grande fechadura de ar com duas pessoas nela, tudo o que fazemos é despressurizar aquele pequeno vestíbulo entre os dois.
+
+00:20:53.067 --> 00:20:56.734
+Assim podemos despressurizar em dois minutos e não perder muito gás.
+
+00:20:56.734 --> 00:20:58.133
+- Uh-huh, certo.
+
+00:20:58.133 --> 00:21:01.367
+- Aqui, podemos sair da porta, boots na lua, em dez minutos.
+
+00:21:01.367 --> 00:21:02.467
+A sério?
+
+00:21:02.467 --> 00:21:03.934
+- Sim, e isso é um desafio.
+
+00:21:03.934 --> 00:21:06.434
+- Ajuda-me a comparar isto com as velhas ruínas de Yesteryear.
+
+00:21:06.434 --> 00:21:07.667
+- Sim, é uma grande diferença.
+
+00:21:07.667 --> 00:21:09.667
+As rugas de Apollo foram despressurizadas.
+
+00:21:09.667 --> 00:21:11.767
+Então, é como um pequeno buggy ou algo assim.
+
+00:21:11.767 --> 00:21:13.167
+Então, estás mesmo no fato do espaço.
+
+00:21:13.167 --> 00:21:15.467
+Só tens oito horas de apoio à vida no teu fato espacial.
+
+00:21:15.467 --> 00:21:22.634
+Por isso, tens de conduzir aquela estrada, fazer a tua ciência, voltar para casa antes que as oito horas desapareçam.
+
+00:21:22.634 --> 00:21:23.834
+Está bem?
+
+00:21:23.834 --> 00:21:26.067
+Nesta estrada, temos uma cabine pressurizada.
+
+00:21:26.067 --> 00:21:27.601
+E podemos fazer duas semanas aqui.
+
+00:21:27.601 --> 00:21:30.834
+Por isso, em vez de teres de voltar para casa todas as noites, continuas.
+
+00:21:30.834 --> 00:21:38.367
+Assim podemos fazer... distâncias de até 200 cilindros em duas semanas... um pollo nunca poderia ir mais de 10 quilometros longe da estação.
+
+00:21:38.367 --> 00:21:39.467
+- Claro.
+
+00:21:39.467 --> 00:21:41.100
+- E estamos mesmo a viver nisto.
+
+00:21:41.100 --> 00:21:42.534
+E isso é outra grande diferença.
+
+00:21:42.534 --> 00:21:46.467
+E a outra coisa grande é que trabalhamos com este sistema de duas corridas.
+
+00:21:46.467 --> 00:21:49.133
+Há dois astronautas em cada uma das duas corridas.
+
+00:21:49.133 --> 00:21:54.734
+Assim, quando sairmos, se um ficar preso ou se quebrar, podemos entrar no outro e voltar para casa.
+
+00:21:54.734 --> 00:21:55.734
+- Aí estás tu.
+
+00:21:55.734 --> 00:21:56.801
+- E fizemos isso ontem.
+
+00:21:56.801 --> 00:21:58.501
+- Simulamos uma recuperação.
+
+00:21:58.501 --> 00:22:00.901
+- E resgatamos a tripulação.
+
+00:22:00.901 --> 00:22:02.334
+E voltamos em 24 horas.
+
+00:22:02.334 --> 00:22:04.100
+E foi uma experiência divertida de aprendizagem.
+
+00:22:04.100 --> 00:22:05.300
+- Foi uma boa missão.
+
+00:22:05.300 --> 00:22:07.734
+Então, o L.E.R., quero dizer, como é que isto foi possível?
+
+00:22:07.734 --> 00:22:09.567
+- Então, esta é a ruga elétrica do almoço.
+
+00:22:09.567 --> 00:22:13.000
+E está cheio de baterias de lítio.
+
+00:22:13.000 --> 00:22:19.701
+E estamos realmente empurrando o estado da arte com respeito à densidade energética ou a energia específica, a reserva das baterias.
+
+00:22:19.701 --> 00:22:23.334
+Então, o ponto é, para sermos bem sucedidos, vamos avançar com o estado da arte.
+
+00:22:23.334 --> 00:22:28.400
+E o nosso sucesso liga-se com o sucesso de carros eléctricos aqui na Terra.
+
+00:22:28.400 --> 00:22:38.267
+A outra coisa que eu diria... e isto é difícil de acreditar... mas todo este veículo, que pesa cerca de 4 toneladas, só tem 20 cavalos.
+
+00:22:38.267 --> 00:22:39.534
+- Como?
+
+00:22:39.534 --> 00:22:42.334
+- Mas os Humvees não aguentam isto.
+
+00:22:42.334 --> 00:22:45.400
+Podemos subir 30 degraus por pedras grandes.
+
+00:22:45.400 --> 00:22:51.901
+E é porque somos muito espertos com a suspensão, que é ativa e passageira no sistema de controlo de tráfego.
+
+00:22:51.901 --> 00:22:54.868
+Assim, ele constantemente ajusta as forças nas rodas.
+
+00:22:54.868 --> 00:22:58.801
+Isso põe toda aquela energia e energia no chão.
+
+00:22:58.801 --> 00:23:06.601
+E tudo isto ajuda a energia verde, a evoluição de onde vamos, com energia verde e carros cheios aqui na Terra.
+
+00:23:06.601 --> 00:23:08.501
+Mike, ouve, foi óptimo falar contigo.
+
+00:23:08.501 --> 00:23:10.968
+E parabéns por uma missão bem sucedida.
+
+00:23:10.968 --> 00:23:12.167
+- Sim, bem, óptimo, Johnny.
+
+00:23:12.167 --> 00:23:14.400
+Foi uma grande missão, aprendemos uma tonelada.
+
+00:23:14.400 --> 00:23:18.133
+E é bom tê-los no veículo e ver o que experimentamos durante 14 dias.
+
+00:23:18.133 --> 00:23:19.701
+Muito obrigado, mano.
+
+00:23:19.701 --> 00:23:21.300
+- Obrigado ao "360".
+
+00:23:21.300 --> 00:23:23.267
+- Para o Johnny também, sou Jennifer Pulley.
+
+00:23:23.267 --> 00:23:25.234
+Vejo-te na próxima vez em "Nasa 360".
+
+00:23:36.901 --> 00:23:38.767
+Muitos testes podem ser feitos em laboratório.
+
+00:23:38.767 --> 00:23:43.734
+Mas primeiro, eventualmente...
+
+00:23:43.734 --> 00:23:45.667
+Basicamente...
+
+00:23:45.667 --> 00:23:47.501
+Vou matar-me.
+
+00:23:47.501 --> 00:23:49.033
+Faz outra vez, pronto?
+
+00:23:49.033 --> 00:23:54.767
+Basicamente, é um veículo pressurizado que vai permitir-nos... outra vez, outra vez.
+
+00:23:54.767 --> 00:23:57.200
+Brian, muito obrigado.
+
+00:23:57.200 --> 00:24:00.367
+Vamos fazer isto outra vez?
+
+00:24:00.367 --> 00:24:01.634
+Estás pronto?
+
+00:24:01.634 --> 00:24:03.200
+Sai daqui, estou a ficar...
+
+00:24:03.200 --> 00:24:05.901
+- Para ter a certeza do equipamento que estamos a usar.
+
+00:24:05.901 --> 00:24:07.367
+- Quero dizer, pensa nisso.
+
+00:24:07.367 --> 00:24:12.834
+Telefones celulares, computadores pessoais, câmaras digitais, até IPONES... ou IPODS.
+
+00:24:12.834 --> 00:24:15.234
+Mais uma...

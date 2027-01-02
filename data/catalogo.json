@@ -2597,7 +2597,7 @@
     "category": "Tecnologia e Indústria",
     "description_pt": "Documentário corporativo da Chevrolet sobre o trabalho e a produção em uma de suas fábricas.",
     "language": "Inglês",
-    "subtitles": "Sem legendas em português verificadas",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/file-master-hands-webm.pt.vtt",
     "license": "Domínio público (PD-US)",
     "license_basis": "Wikimedia Commons: {{PD-US}}",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Master_Hands.webm",
@@ -2608,7 +2608,10 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Master_Hands.webm/960px-Master_Hands.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Master Hands.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)"
+    "link_check": "HTTP 200 verificado em 01/01/2027 (página, arquivo de vídeo, embed e miniatura)",
+    "subtitle_pt_url": "subs/file-master-hands-webm.pt.vtt",
+    "subtitle_en_url": "subs/file-master-hands-webm.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "The Information Machine",
@@ -3921,7 +3924,7 @@
     "category": "Geografia",
     "description_pt": "Apresentação em português sobre cartografia participativa e comunicação por mapas em situações de emergência.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-iniciativas-de-mapeamento-colaborativo-e-comunicacao-por-mapas-no-s.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — Parzeus",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Iniciativas_de_mapeamento_colaborativo_e_comunica%C3%A7%C3%A3o_por_mapas_no_suporte_%C3%A0_gest%C3%A3o_de_desastre_-_Tatiana_Silva.webm",
@@ -3932,7 +3935,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Iniciativas_de_mapeamento_colaborativo_e_comunica%C3%A7%C3%A3o_por_mapas_no_suporte_%C3%A0_gest%C3%A3o_de_desastre_-_Tatiana_Silva.webm/960px-Iniciativas_de_mapeamento_colaborativo_e_comunica%C3%A7%C3%A3o_por_mapas_no_suporte_%C3%A0_gest%C3%A3o_de_desastre_-_Tatiana_Silva.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Iniciativas de mapeamento colaborativo e comunicação por mapas no suporte à gestão de desastre - Tatiana Silva.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-iniciativas-de-mapeamento-colaborativo-e-comunicacao-por-mapas-no-s.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "A nova cara do Velho Chico, especial multimídia vencedor do Prêmio Vladimir Herzog",
@@ -4083,7 +4088,7 @@
     "category": "História",
     "description_pt": "Entrevista educativa em português com historiadora analisando o processo histórico da abolição no Brasil.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-abolicao-da-escravatura-com-a-historiadora-mariana-bracks-em-tom-de.pt.vtt",
     "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)",
     "license_basis": "Wikimedia Commons: CC BY 3.0 — TCE-SE",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Aboli%C3%A7%C3%A3o_da_Escravatura_com_a_Historiadora_Mariana_Bracks_-_Em_Tom_de_Conversa_-_33.webm",
@@ -4094,7 +4099,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Aboli%C3%A7%C3%A3o_da_Escravatura_com_a_Historiadora_Mariana_Bracks_-_Em_Tom_de_Conversa_-_33.webm/960px-Aboli%C3%A7%C3%A3o_da_Escravatura_com_a_Historiadora_Mariana_Bracks_-_Em_Tom_de_Conversa_-_33.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Abolição da Escravatura com a Historiadora Mariana Bracks - Em Tom de Conversa - 33.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-abolicao-da-escravatura-com-a-historiadora-mariana-bracks-em-tom-de.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Arquivo S - O Brasil na Primeira Guerra Mundial",
@@ -5884,7 +5891,7 @@
     "category": "Desertos",
     "description_pt": "NASA, Desert RATS e outros testes analógicos da NASA.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/NASA_360_14_HD/NASA_360_14.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/nasa-360-14-hd.pt.vtt",
     "license": "Domínio público (NPS/NASA/USDA / Governo Federal dos EUA)",
     "license_basis": "Obra do governo federal dos EUA (NPS/NASA/USDA) sem direitos autorais na origem, ou domínio público verificado no Internet Archive.",
     "license_evidence_url": "https://archive.org/details/NASA_360_14_HD",
@@ -5896,7 +5903,10 @@
     "source": "Internet Archive",
     "source_id": "NASA_360_14_HD",
     "link_check": "200 OK",
-    "creator": "NASA eClips"
+    "creator": "NASA eClips",
+    "subtitle_pt_url": "subs/nasa-360-14-hd.pt.vtt",
+    "subtitle_en_url": "subs/nasa-360-14-hd.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Roads to Romance: The Santa Cruz Trail and Land of the Giant Cactus",
@@ -6268,7 +6278,7 @@
     "category": "Florestas",
     "description_pt": "O trabalho de um guarda florestal: manejo florestal, manutenção, supressão de fogo; uma excelente sequência de combate a incêndios.",
     "language": "Inglês",
-    "subtitles": "Legenda original em inglês do acervo (download): https://archive.org/download/Storyofa1954/Storyofa1954.asr.srt",
+    "subtitles": "Legendas em português e inglês (WebVTT): subs/storyofa1954.pt.vtt",
     "license": "Domínio público (USDA Forest Service / NPS / Governo Federal dos EUA)",
     "license_basis": "Obra produzida pelo USDA Forest Service / NPS / NASA, sem direitos autorais na origem (17 U.S.C. § 105).",
     "license_evidence_url": "https://archive.org/details/Storyofa1954",
@@ -6280,7 +6290,10 @@
     "source": "Internet Archive",
     "source_id": "Storyofa1954",
     "link_check": "200 OK",
-    "creator": "U.S. Department of Agriculture"
+    "creator": "U.S. Department of Agriculture",
+    "subtitle_pt_url": "subs/storyofa1954.pt.vtt",
+    "subtitle_en_url": "subs/storyofa1954.en.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "[Redwood Estates Promotional Film]",
