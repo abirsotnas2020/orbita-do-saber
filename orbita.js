@@ -462,14 +462,14 @@ function ligarDublagem(x, v) {
   $("#pl-palco").appendChild(a);
   dubEl = a;
   audioAtivo = "pt";
-  dubSomDesligado = v.muted;
-  silenciarVideo(v, true);
-  a.muted = dubSomDesligado;
+  dubSomDesligado = false;
+  v.muted = true;
+  a.muted = false;
   a.addEventListener("error", function () {
     if (dubEl !== a) return;
     dubFalhou = true;
     audioAtivo = "en";
-    silenciarVideo(v, dubSomDesligado);
+    v.muted = false;
     pintarControles(x);
   });
   a.addEventListener("canplay", function () { if (dubEl === a) tocarDublagem(); });
@@ -482,16 +482,13 @@ function ligarDublagem(x, v) {
   v.addEventListener("ratechange", function () { if (dubEl === a) { try { a.playbackRate = v.playbackRate; } catch (e) {} } });
   v.addEventListener("waiting", function () { if (dubEl === a) a.pause(); });
   v.addEventListener("volumechange", function () {
-    if (dubEl !== a || dubSilenciando) return;
+    if (dubEl !== a) return;
     if (audioAtivo === "pt") {
-      // No modo dublado o vídeo fica sempre mudo; o botão de som controla a dublagem.
-      dubSomDesligado = !dubSomDesligado;
-      a.muted = dubSomDesligado;
-      silenciarVideo(v, true);
-    } else {
-      dubSomDesligado = v.muted;
+      // Modo dublado: o vídeo original fica sempre mudo e a dublagem sempre com som.
+      // Se o usuário tocar em "ativar som", liga a dublagem e volta a silenciar só o original.
+      if (!v.muted) { a.muted = false; dubSomDesligado = false; v.muted = true; tocarDublagem(); }
     }
-    a.volume = v.volume;
+    a.volume = v.volume || 1;
   });
   dubTimer = setInterval(function () {
     if (dubEl !== a || !videoEl) return;
@@ -504,14 +501,17 @@ function ligarDublagem(x, v) {
 function trocarDublagem(lang) {
   if (!atual || !temDublagem(atual) || !videoEl || !dubEl || dubFalhou) return;
   audioAtivo = lang === "en" ? "en" : "pt";
+  dubSomDesligado = false;
   if (audioAtivo === "pt") {
-    silenciarVideo(videoEl, true);
-    dubEl.muted = dubSomDesligado;
+    videoEl.muted = true;
+    dubEl.muted = false;
+    dubEl.volume = 1;
     sincronizarDublagem(true);
     tocarDublagem();
   } else {
     dubEl.pause();
-    silenciarVideo(videoEl, dubSomDesligado);
+    videoEl.muted = false;
+    if (!videoEl.volume) videoEl.volume = 1;
   }
   Array.prototype.forEach.call(document.querySelectorAll("#pl-controles [data-dub]"), function (b) {
     var on = b.getAttribute("data-dub") === audioAtivo;
