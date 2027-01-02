@@ -3902,7 +3902,7 @@
     "category": "Geografia",
     "description_pt": "Palestra em português sobre geografia urbana, percepção de riscos e adaptação das cidades a eventos extremos.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-anoiteceu-em-porto-alegre-percepcao-de-riscos-e-planejamento-urbano.pt.vtt",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)",
     "license_basis": "Wikimedia Commons: CC BY 4.0 — Parzeus",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Anoiteceu_em_Porto_Alegre_-_percep%C3%A7%C3%A3o_de_riscos_e_planejamento_urbano_e_regional_-_Ricardo_Dagnino%2C_25.09.2024.webm",
@@ -3913,7 +3913,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Anoiteceu_em_Porto_Alegre_-_percep%C3%A7%C3%A3o_de_riscos_e_planejamento_urbano_e_regional_-_Ricardo_Dagnino%2C_25.09.2024.webm/960px-Anoiteceu_em_Porto_Alegre_-_percep%C3%A7%C3%A3o_de_riscos_e_planejamento_urbano_e_regional_-_Ricardo_Dagnino%2C_25.09.2024.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Anoiteceu em Porto Alegre - percepção de riscos e planejamento urbano e regional - Ricardo Dagnino, 25.09.2024.webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-anoiteceu-em-porto-alegre-percepcao-de-riscos-e-planejamento-urbano.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Iniciativas de mapeamento colaborativo e comunicação por mapas no suporte à gestão de desastre - Tatiana Silva",
@@ -4018,7 +4020,7 @@
     "category": "Química",
     "description_pt": "Videoaula aberta da Wikiversidade em português sobre princípios químicos e biológicos da ação de fármacos no organismo.",
     "language": "Português",
-    "subtitles": "Áudio original em português",
+    "subtitles": "Legendas em português (WebVTT): subs/file-farmacologia-modulo-1-aula-1-wikiversidade-webm.pt.vtt",
     "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
     "license_basis": "Wikimedia Commons: CC BY-SA 4.0 — Elivan da Silva",
     "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Farmacologia_-_M%C3%B3dulo_1_-_Aula_1_%28Wikiversidade%29.webm",
@@ -4029,7 +4031,9 @@
     "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Farmacologia_-_M%C3%B3dulo_1_-_Aula_1_%28Wikiversidade%29.webm/960px-Farmacologia_-_M%C3%B3dulo_1_-_Aula_1_%28Wikiversidade%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
     "source": "Wikimedia Commons",
     "source_id": "File:Farmacologia - Módulo 1 - Aula 1 (Wikiversidade).webm",
-    "link_check": "HTTP 200 verificado em 01/01/2027"
+    "link_check": "HTTP 200 verificado em 01/01/2027",
+    "subtitle_pt_url": "subs/file-farmacologia-modulo-1-aula-1-wikiversidade-webm.pt.vtt",
+    "has_pt_subtitles": true
   },
   {
     "title_original": "Guia traz dez novas regras para uma alimentação saudável",
