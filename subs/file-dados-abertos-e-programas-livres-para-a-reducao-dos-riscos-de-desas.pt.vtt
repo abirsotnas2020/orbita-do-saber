@@ -1,0 +1,958 @@
+WEBVTT
+
+00:00:09.780 --> 00:00:15.620
+Eu vou passar aqui a compartilhar minha tela, que agora é minha apresentação, minha própria
+
+00:00:15.620 --> 00:00:16.620
+apresentação.
+
+00:00:16.620 --> 00:00:21.890
+Eu vou falar um pouquinho com vocês sobre dados e programas abertos.
+
+00:00:21.890 --> 00:00:31.710
+Nesse contexto de uma permeação colaborativa, lembrando que vocês podem colocar comentários
+
+00:00:31.710 --> 00:00:36.270
+e perguntas no chat, que depois está a apresentação da professora Ivana, que vem a seguir
+
+00:00:36.270 --> 00:00:37.270
+da minha.
+
+00:00:37.270 --> 00:00:40.510
+Nós abriremos 20 minutos para a interação com o público.
+
+00:00:41.200 --> 00:00:46.080
+Com o formo disse, eu gostaria de dar um recado hoje para vocês nas sobretados
+
+00:00:46.080 --> 00:00:50.000
+abertos e programas livres para redução de riscos de desastres.
+
+00:00:50.000 --> 00:00:57.920
+Eu sou Dr. Raquel Desero Soto, sou proprietária devidis data e eu estou associada com pesquisadora
+
+00:00:57.920 --> 00:01:02.620
+no laboratório de cartografia da pejo a trojoa carte.
+
+00:01:02.620 --> 00:01:08.860
+Alguns conceitos iniciais, algumas referências de freme orques que têm sido utilizados, é
+
+00:01:08.860 --> 00:01:13.940
+nesse contexto da redução de riscos de desastre, falam um pouco sobre dados abertos e licenciais
+
+00:01:13.940 --> 00:01:21.340
+abertas, algumas fontes de dados abertos nesse contexto de R&D e alguns sóftos livres também.
+
+00:01:21.340 --> 00:01:27.460
+E eu vou apresentar 12 estes de caso que nós temos trabalhado neles, né?
+
+00:01:27.460 --> 00:01:32.660
+Um é o próprio mapeamento do Rio Grande Sul, nesse desastre, esse grande desastre de mais
+
+00:01:32.660 --> 00:01:38.420
+de um jonde de 2024, eu vou mostrar vocês um pouco o que foi realizado junto ao grupo
+
+00:01:38.420 --> 00:01:44.420
+do SEM, viu Grande do Sul e o Assino Brasil, com a participação também do Manitério
+
+00:01:44.420 --> 00:01:51.420
+Opestitumetitim, a ROT, e o segundo estudo de caso é o nosso próprio, nossa própria pesquisa
+
+00:01:51.420 --> 00:01:57.340
+aqui no Rio de Janeiro, que é uma permetopiloto da infraestrutura para a redução de riscos
+
+00:01:57.340 --> 00:02:02.860
+de desastre tendo o município de maricar no Rio de Janeiro como área de interesse.
+
+00:02:02.860 --> 00:02:08.340
+E no final algumas indicações de cursos sobre o opensitimento para aqueles que quiserem
+
+00:02:08.340 --> 00:02:10.140
+enveredar por esse caminho.
+
+00:02:10.140 --> 00:02:15.500
+Como com os sete iniciais é bastante importante diferenciar uma permetoparço partil do
+
+00:02:15.500 --> 00:02:21.420
+colaborativo, no participativo ao envolvimento total do participante, então só aquelas técnicas
+
+00:02:21.420 --> 00:02:28.420
+em que se uma peia desenhando sobre uma pelico transparente sobre mais de insatélite, por
+
+00:02:28.420 --> 00:02:37.300
+exemplo, ou uma apacadastral, ou desenhando diretamente no chão, ou marcando pontos em uma
+
+00:02:37.300 --> 00:02:43.380
+maquete 3D, ou seja, há uma interação direta do participante com uma permito.
+
+00:02:43.380 --> 00:02:50.700
+Já no maquete colaborativo é um apamento mais distante do participante do colaborador
+
+00:02:50.700 --> 00:02:56.340
+do desenvolvimento dele, então é parcial, no seguinte sentido os dados, eles são enviados
+
+00:02:56.340 --> 00:03:04.180
+ou como plataforma computacional ou por meio de formular eletrônico, ou até por meio
+
+00:03:04.180 --> 00:03:10.140
+desses aplicativos de mensagens instantâneas, já foi dado um exemplo aqui pela professora
+
+00:03:10.140 --> 00:03:15.700
+Fabianica, que ela utiliza o WhatsApp, eu também dei o mesmo exemplo que nós utilizamos
+
+00:03:15.700 --> 00:03:20.820
+na época do desastre do petróleo 2019-2020.
+
+00:03:20.820 --> 00:03:26.260
+Algumas siglas importantes nesse contexto, já que boa parte da nossa audiência hoje também
+
+00:03:26.260 --> 00:03:33.220
+a cadênica, participatory mapping, que é o PGs e colaborativo mapping, que é o PGs
+
+00:03:33.220 --> 00:03:40.420
+e VGI, no participatory GGs, a interação é direta com o laptop, computador, um grupo,
+
+00:03:40.420 --> 00:03:48.020
+do meu lume do no laboratório, por exemplo, mapeando com o que existe, depois gerando o mapa
+
+00:03:48.020 --> 00:03:54.700
+final estático e o colaborativo map já utiliza mais plataformas eletrônicas, internet,
+
+00:03:54.700 --> 00:04:01.820
+e é denominado como público participante de isto, então são sistemas de formação geográfica
+
+00:04:01.820 --> 00:04:06.700
+de participação pública que utiliza um tipo especial de informação, que é a informação
+
+00:04:06.700 --> 00:04:10.340
+geográfica voluntária que eu vou definir para vocês adiante.
+
+00:04:10.340 --> 00:04:16.500
+Aqui é apenas um exemplo de um mapeamento colaborativo também for realizado na época
+
+00:04:16.500 --> 00:04:23.820
+da COVID-19, um trabalho bastante bonito, um que foi disponibilizado em fomular eletrônico
+
+00:04:23.820 --> 00:04:30.260
+e as comunidades, então de pescadores, mares queiras, eles enviavam os dados sobre suas
+
+00:04:30.260 --> 00:04:36.980
+família, sobre suas comunidades, qual era a situação dessas pessoas na época da incidência
+
+00:04:36.980 --> 00:04:42.500
+da pandemia, da incidência da doença da COVID-19?
+
+00:04:42.500 --> 00:04:48.540
+Esse mapa ainda está disponível até hoje nesse endereço aqui, depois vocês podem acessar
+
+00:04:48.540 --> 00:04:52.080
+o PDF que vai ser disponibilizado.
+
+00:04:52.080 --> 00:04:56.720
+Outro conceito bastante importante nesse contexto, depois se meto em um especial local, então
+
+00:04:56.720 --> 00:05:03.040
+o conhecimento que é gerado localmente, não confundi com a escala apenas com a escala,
+
+00:05:03.040 --> 00:05:10.240
+porque eu posso ter dados de desagregá-los e transformá-los em outra escala, mas nesse caso
+
+00:05:10.240 --> 00:05:15.400
+aqui a gente está falando sobre a quização de dados em escala local, ou seja, no local as pessoas
+
+00:05:15.400 --> 00:05:18.280
+vão formar os dados e como é que elas fazem isso?
+
+00:05:18.280 --> 00:05:24.480
+Vocês podem fazer isso com o aplicativo para celular, que são aplicativos cada vez mais
+
+00:05:24.480 --> 00:05:31.870
+populares, nós já temos vários exemplos de aplicativos de exercícios inclusive em código
+
+00:05:31.870 --> 00:05:39.870
+aberto e eu gratuitos, então só pode lançar mão desses aplicativos para uma piamenta.
+
+00:05:39.870 --> 00:05:45.190
+Aqui no centro é a imagem da captura de tela do próprio constituimento, eu vou apresentar
+
+00:05:45.190 --> 00:05:51.550
+na parte de hoje durante a mapatona, na parte do media, e na direita eu, por exemplo,
+
+00:05:51.550 --> 00:05:58.990
+tinha um mapeamento sobre a MACET 3D, o que o grupo, ele se leone no recinto e aí marca
+
+00:05:58.990 --> 00:06:05.070
+só do MACET 3D, quais seriam os pontos mais importantes relevantes para aquela situação
+
+00:06:05.070 --> 00:06:10.210
+que está sendo mapiada, analisada naquele momento.
+
+00:06:10.210 --> 00:06:16.370
+O projeto gráfico voluntária, essa expressão foi cunhada por Proto-Excusado Woodchild
+
+00:06:16.370 --> 00:06:26.330
+em 2007, ele também criou uma expressão chamada Cidadão Sensor, então se dizem as censors,
+
+00:06:26.330 --> 00:06:33.810
+ele dizia o seguinte que com a popularização da internet e a atuação das pessoas no
+
+00:06:33.810 --> 00:06:41.770
+ambiente virtual, cada vez maior, na parte do final do século passado, ele criou essa expressão
+
+00:06:41.770 --> 00:06:46.770
+da informação de gráfico voluntária que seria exatamente a informação já espacial que
+
+00:06:46.770 --> 00:06:53.130
+foi necessidade diretamente pelas pessoas, pelos habitantes do lugar, pelos visitantes,
+
+00:06:53.130 --> 00:06:58.050
+ou por aqueles que estejam trabalhando determinados projetos, sentivos ou não.
+
+00:06:58.050 --> 00:07:03.530
+E ela pode ser de dois tipos, mas sempre a pessoa tem que ser conscientes, está conscientes
+
+00:07:03.530 --> 00:07:09.850
+de que ela está informando esses dados e as paciais, pela Lei brasileira, a LGPD, a
+
+00:07:09.850 --> 00:07:15.090
+Lei de Proteção de Dados Brasileira, você não pode tomar as coordenadas de uma pessoa
+
+00:07:15.090 --> 00:07:16.930
+sem que ela saiba.
+
+00:07:16.930 --> 00:07:22.090
+Então lembrando que nesses dois tipos ela está consente do invito dos dados, só que
+
+00:07:22.090 --> 00:07:27.810
+eles podem ser de dois tipos, um é um dia involuntário, ou seja, a pessoa vai lá em
+
+00:07:27.810 --> 00:07:34.210
+um formo parte coordenado, o idólar marca um ponto em uma peloetrônica ou oportunística,
+
+00:07:34.210 --> 00:07:41.450
+ou seja, quando ela cria uma conta no software, no termo de uso do software já está embutido
+
+00:07:41.450 --> 00:07:46.250
+que ela vai fornecer seus dados de modo passivo.
+
+00:07:46.250 --> 00:07:52.430
+Aí uma pessoa, uma vez me perguntou, esses aplicativos podem pegar a nossa informação
+
+00:07:52.430 --> 00:07:58.850
+de espacial, aí o que eu comentei foi que quando vocês criam uma conta nesses aplicativos,
+
+00:07:58.850 --> 00:08:04.870
+normalmente, isso está inserido no termo de uso, mas normalmente também as pessoas não
+
+00:08:04.870 --> 00:08:10.290
+param para ler aquilo, elas criam a conta, clica numa caixinha de verificação e dá o
+
+00:08:10.290 --> 00:08:11.290
+OK.
+
+00:08:11.290 --> 00:08:17.930
+Ali dentro está escrito que os dados serão coletados, só que de modo passivo, ou seja,
+
+00:08:17.930 --> 00:08:24.470
+sempre o usuário tem que estar ciente de que seus dados já as passeis vão ser informados,
+
+00:08:24.470 --> 00:08:29.560
+tanto de modo voluntário ou como modo oportunístico.
+
+00:08:29.560 --> 00:08:35.200
+Algumas referências de freme orque, não é importante nesse contexto da redução de riscos
+
+00:08:35.200 --> 00:08:41.800
+de exército, o principal deles é o Marco de Sendae, em 2015, 30, eu também coloquei a referência
+
+00:08:41.800 --> 00:08:47.800
+no final da apresentação para vocês baixarem documento, ele está acessível, imperdece
+
+00:08:47.800 --> 00:08:54.400
+na internet, esse outro documento de referência já é do IH aditat, então vocês vejam
+
+00:08:54.400 --> 00:09:02.880
+que ele cria um ciclo de módulos, em que você vai aumentando o nível informacional,
+
+00:09:02.880 --> 00:09:08.200
+começando com o modo A, que sabe o que está acontecendo, o modo Lubia, o que que importa
+
+00:09:08.200 --> 00:09:13.920
+mais, conforme a professora Fabiane falou, de todas as informações que estavam chegando,
+
+00:09:13.920 --> 00:09:19.680
+que são fluxos de informações de dados muito grandes, o que naquele momento seria
+
+00:09:19.680 --> 00:09:23.840
+mais importante dos pesquisadores, hoje histórios observarem.
+
+00:09:23.840 --> 00:09:31.920
+O modo Lubia é o que pode ser feito a respeito, de posses desses dados informações que
+
+00:09:31.920 --> 00:09:37.120
+são considerados mais importantes, mais relevantes para analisar o fenômeno, você parte
+
+00:09:37.120 --> 00:09:43.560
+para o que pode ser feito com isso tudo, com toda essa informação, e o módulo final
+
+00:09:43.560 --> 00:09:49.360
+seria o que nós estamos fazendo, o que pode ser feito e que nós estamos fazendo efetivamente
+
+00:09:49.360 --> 00:09:56.080
+elas são isso, então são freinônicas que nos ajudam também, técnicamente, a avaliar
+
+00:09:56.080 --> 00:10:01.560
+as situações, aqui também os squaricerdes que são utilizados principalmente a parte
+
+00:10:01.560 --> 00:10:07.680
+do ano passado aqui no Brasil, tem sido até realizados cursos com gestores para que eles
+
+00:10:07.680 --> 00:10:14.160
+utilizem esse freinôrque, eles têm dois níveis de avaliação, um nível preliminar, também
+
+00:10:14.160 --> 00:10:18.880
+com a referência no final do documento e a avaliação de nível detalhado, e todos
+
+00:10:18.880 --> 00:10:26.520
+os níveis local também, para fazer avaliação dessa situação de risco, também o freinôrque
+
+00:10:26.520 --> 00:10:35.560
+da começar a união europeia junto a divisão de riscos da Arnazua Unidas, mais especificamente
+
+00:10:35.560 --> 00:10:43.840
+falando sobre a resiliência da cidade, como as cidades podem estar preparadas para enfrentar
+
+00:10:43.840 --> 00:10:49.960
+os riscos e os danos causados pelos desados, conforme eu sempre falo, os eventos, eles não
+
+00:10:49.960 --> 00:10:56.400
+vão cessar a previsão de que os eventos, eles vão se intensivicar, infrequência,
+
+00:10:56.400 --> 00:11:03.120
+também, eles vão acontecer cada vez mais frequentemente e com cada vez maior intensidade,
+
+00:11:03.120 --> 00:11:10.680
+então é bastante importante que as cidades estejam adaptadas para lidar com os riscos e
+
+00:11:10.680 --> 00:11:16.680
+os danos causados por esses eventos que vão se tornar cada vez mais frequentes e intensos,
+
+00:11:16.680 --> 00:11:24.240
+também o freinôrque do rote, o Manitério Opersitmétitin, Manitério Opersitmétitin é uma
+
+00:11:24.240 --> 00:11:30.520
+grande internacional que vem trabalhando muito afetivamente sobre principalmente a causa
+
+00:11:30.520 --> 00:11:37.160
+humanitária, e dentro desse escopo da causa humanitária e redução de risco de desarque,
+
+00:11:37.160 --> 00:11:43.160
+eles têm um freinôrque, inclusive indica quais são os conjuntos de dados que nós podemos
+
+00:11:43.160 --> 00:11:51.800
+utilizar no próprio Opersitmétitin, então tem transportes, odobias, ferrovia, água, saneamento,
+
+00:11:51.800 --> 00:12:00.880
+intermolecação, oca geográficos, uso de solo, corpos hidricos, ambientes, etc., e quais são os
+
+00:12:00.880 --> 00:12:07.640
+conjuntos de dados do Opersitmétitin, que são relacionados também a essa questão, então
+
+00:12:07.640 --> 00:12:13.280
+facilites relacionadas a saúde, ou seja, todos aparelhos de saúde onde estão localizados as
+
+00:12:13.280 --> 00:12:21.680
+hospitais, por saúde, etc., serviços financeiros, corpos idicos de novo, uso da terra de novo,
+
+00:12:21.680 --> 00:12:27.640
+e o conhecimento comunitário em relação às desastres, ou seja, onde estão os centros sociais,
+
+00:12:27.640 --> 00:12:35.080
+por exemplo, onde estão localizados centros de abrigo, no caso de ocorrência de algum
+
+00:12:35.080 --> 00:12:45.000
+evento desse agudo, tudo isso é informação, tudo isso são dados que são importantes para
+
+00:12:45.000 --> 00:12:51.680
+eles estão especificamente das gestão dos riscos e das gestão dos danos, são causados pelo
+
+00:12:51.680 --> 00:12:58.900
+desastre, entrando agora em dados abertos, lembrando a vocês que dados abertos não se encerrem
+
+00:12:58.900 --> 00:13:06.260
+em si, eles fazem parte de um contexto muito amplo, na verdade, de uma mudança de mentalidade,
+
+00:13:06.260 --> 00:13:11.820
+então nós podemos encontrar na literatura uma série de conceitos que vocês podem depois
+
+00:13:11.820 --> 00:13:17.260
+procurar que são relacionadas à abertura, então a gente pode falar em sistema de formação
+
+00:13:17.260 --> 00:13:25.620
+geográfico aberto, uma pianeta aberto, rarda aberto, o solto aberto que já é mais antigo
+
+00:13:25.620 --> 00:13:32.300
+do que esses outros, mais recentemente também as cidades inteligentes abertas, a própria
+
+00:13:32.300 --> 00:13:39.860
+gelção é assim, a gelcência também aberta, e o conhecimento aberto e sencidade de dados abertos,
+
+00:13:39.860 --> 00:13:48.030
+é todo o ecossistema que é pautado nessa mentalidade da abertura, da abertura compartilhamento
+
+00:13:48.030 --> 00:13:54.390
+dos dados informações, aqui tem apenas algumas definições para você ler em depois, mas
+
+00:13:54.390 --> 00:14:01.560
+eu vou destacar uma que eu gosto, bastante que é da OpenDefinista, dados abertos, só que
+
+00:14:01.560 --> 00:14:07.520
+eles podem ser acessados livremente modificados distribuídos para qualquer propósito, ou seja,
+
+00:14:07.520 --> 00:14:13.800
+as cidades que estão ali a disposição das pessoas para ser utilizadas, e aí tem uma série de
+
+00:14:13.800 --> 00:14:19.200
+cuidados também, que as pessoas têm que ter no sentido de fazer referência a fonte, que
+
+00:14:19.200 --> 00:14:24.760
+a gente sempre fala sobre isso também, lembre-se de citar a fonte quando vocês tiver utilizando
+
+00:14:24.760 --> 00:14:31.040
+dados abertos, e o outro cuidado é manter os dados abertos como lição, não pega dados abertos
+
+00:14:31.040 --> 00:14:37.080
+para fechar, encerrar, num sorta, não para um plataforma, o que as pessoas depois não vão poder
+
+00:14:37.080 --> 00:14:44.430
+dar a loja daquilo, lembre-se de manter os dados abertos como lição, e lembrando vocês que essa
+
+00:14:44.430 --> 00:14:51.150
+cultura dos dados abertos e toda o ecossistema que eu mostrei para vocês, ele tem contribuído muito
+
+00:14:51.150 --> 00:14:58.950
+para o avanço tecnológico, eu sempre brinco falando que há um tempo atrás até pelo menos o final
+
+00:14:58.950 --> 00:15:05.710
+do seu ocup passado, a comunidade sóftoolívio, o próprio sóftoolívio era algo assim um pouco
+
+00:15:05.710 --> 00:15:11.990
+negligenciado, marginalizado, mas hoje em dia ele está em tudo, o sóftoolívio está em tudo,
+
+00:15:11.990 --> 00:15:17.470
+se você gosta do seu smartphone, saiba que aquele sistema para a somólica Rodão Nandroide, ele é só
+
+00:15:17.470 --> 00:15:24.630
+feliz, se você gosta da sua, as masteleira, saiba que muitas vezes ali tem um sistema BSD que também
+
+00:15:24.630 --> 00:15:30.590
+é um sistema livre, então hoje em dia toda essa avanço tecnológica que a gente pode ter essa
+
+00:15:30.590 --> 00:15:38.180
+avanço de presenciar, ele foi causado, ele tem sido causado por essa abertura dos dados, e aqui eu
+
+00:15:38.180 --> 00:15:44.460
+coloco também outras observações que vocês podem ler depois que só as vantagens em relação a essa
+
+00:15:44.460 --> 00:15:50.260
+abertura dos dados, e qual é a relação dos dados abertos com essas cidades inteligentes abertas,
+
+00:15:50.260 --> 00:16:01.400
+só apenas fazendo assim um reforçando que a cidade inteligente aberta é aquela que é participativa,
+
+00:16:01.400 --> 00:16:07.520
+colaborativa e responsivo, ou seja tudo aquilo que a professor Afa Beno já falou, que eu vou falar
+
+00:16:07.520 --> 00:16:13.280
+para vocês hoje, que também wona vai falar na sequência, tem relação com isso, ou seja,
+
+00:16:13.280 --> 00:16:22.880
+as soluções que são preparadas, disponibilizadas para acesso ao público e para cuidar da própria
+
+00:16:22.880 --> 00:16:29.720
+gestão da cidade, tem que ser soluções abertas que promove a participação, a coloboração e a
+
+00:16:29.720 --> 00:16:36.920
+responsabilidade dessas cidades em relação a tudo aquilo que está acontecendo com a população que
+
+00:16:36.920 --> 00:16:42.080
+está acontecendo também mais uma vez tem outras observações que eu não vou ficar lendo, mas
+
+00:16:42.080 --> 00:16:48.680
+vocês podem consultar no documento que eu vou deixar disponibilizado, e aí nesse contexto dos dados
+
+00:16:48.680 --> 00:16:55.440
+aberts, e do mapeamento, especificamente, tem o adivento do Opristitmet, porque na verdade é
+
+00:16:55.440 --> 00:17:05.760
+bastante, já tem bastante tempo, foi criado de 2004 por um projeto pessoal de um britânico, e hoje em
+
+00:17:05.760 --> 00:17:13.880
+20 anos ele conta como a comunidade de milhões de usuários e bilhões de feitos amapiadas, ou seja,
+
+00:17:13.880 --> 00:17:20.260
+é um projeto que cride, tem buidado de agogrado por do mundo todo, que funciona sob uma licença
+
+00:17:20.260 --> 00:17:25.700
+livre, que é mais adequada para mais idade, então a dbl, eu vou mostrar um pouquinho a diante,
+
+00:17:25.700 --> 00:17:31.820
+ele tem a vontade de independer de rada, o sistema operacional, ou seja, ele funciona diretamente na
+
+00:17:31.820 --> 00:17:37.780
+internet, então eu só não preciso de ficar se preocupando, se a pessoa vai conseguir instalar
+
+00:17:37.780 --> 00:17:43.220
+determinada aplicativo ou não, porque ele funciona diretamente no browser, obviamente que tem os
+
+00:17:43.220 --> 00:17:49.740
+aplicativos que utiliza os dados do SN, mas ele em si para você utilizar a plataforma e a
+
+00:17:49.740 --> 00:17:56.780
+inseridade nela, você não precisa ter um computador especial com o sistema operacional específico,
+
+00:17:56.780 --> 00:18:02.980
+porque ele funciona diretamente na verdade da internet, ele funciona de moda distribuído, obviamente,
+
+00:18:02.980 --> 00:18:08.540
+porque ele é global e ele é mantido por comunidades dos países, tem um resultado isso nas
+
+00:18:08.540 --> 00:18:14.700
+apresentações, que tem as comunidades dos países que fazem a guarda dos dados, então não é algo
+
+00:18:14.700 --> 00:18:22.020
+balançado, não é algo que não tem um controle, existe um controle que é feito pelas comunidades
+
+00:18:22.020 --> 00:18:29.100
+dos países e pela própria Fundação Pistitmet, que faz então a vigilância dos dados, se há
+
+00:18:29.100 --> 00:18:35.260
+a ocorrência de algum vandalismo, alguma coisa assim, porque como é uma plataforma aberta que está
+
+00:18:35.260 --> 00:18:41.940
+disponível direto no navegador, às vezes acontece ainda para se afriar um usuário e começar a
+
+00:18:41.940 --> 00:18:48.140
+vandalizar a base, só que o próprio sistema tem o mecanismo de alerta, de alerta, então recebem
+
+00:18:48.140 --> 00:18:59.400
+alertas e já deixem fazia aquilo que foi feito no mapa, da última vez, comporta a representação
+
+00:18:59.400 --> 00:19:05.400
+de feições variados tipos, tantas feções simples como ponto linear e quantas feções como compostas,
+
+00:19:05.400 --> 00:19:11.680
+complexas, como multipontes, motilinhas e multiplicos, permitem também a edição de rotos,
+
+00:19:11.680 --> 00:19:17.640
+que são as etiquetas para indecificar e descrever os atributos das feições, então eu posso
+
+00:19:17.640 --> 00:19:24.600
+matiar feições que inserir uma série de dados a respeito delas, por exemplo, horário de abertura
+
+00:19:24.600 --> 00:19:30.240
+e fechamento de escolas, telefone da escola, telefone de porção, de endereço completo por
+
+00:19:30.240 --> 00:19:38.430
+saúde, etc. e permite também a sistema a criação de novas etiquetas, de novos rôtulos,
+
+00:19:38.430 --> 00:19:45.750
+mediante a provação da comunidade, ou seja, é uma estrutura que tem controle, é global e
+
+00:19:45.750 --> 00:19:52.390
+permite a participação cidadã em diversos níveis, tanto daquele cidadão que não tem nenhuma
+
+00:19:52.390 --> 00:19:57.950
+experiência técnica quanto aquelas pessoas que já têm mais experiência, que até programam,
+
+00:19:57.950 --> 00:20:04.420
+e podem até desenvolver novos aplicações com os dados do opoestitimento, ou seja, nesse
+
+00:20:04.420 --> 00:20:10.340
+sentido ele é bastante democrático, apesar de que não goste usar essa palavra para isso,
+
+00:20:10.340 --> 00:20:16.980
+mas ele é um sistema que socializa, vamos dizer assim, a participação pública, que permite a
+
+00:20:16.980 --> 00:20:23.180
+participação pública, e a conta do usuário é criada aqui nesse endereço, que é o SNM.org,
+
+00:20:23.180 --> 00:20:30.180
+se você que dá nos assistindo, que quer ir a participada da mapatona, a partir do media,
+
+00:20:30.180 --> 00:20:37.450
+você precisa criar sua conta aqui no SNM.org também, só fazendo parentes. Algumas licences
+
+00:20:37.450 --> 00:20:44.370
+abertas, elas não são apenas essas, tem outras, mas essas daqui são as que eu penso que são
+
+00:20:44.370 --> 00:20:49.530
+mais utilizadas, então já tem o dbl, que é a licença que o próprio opoestitimento é
+
+00:20:49.530 --> 00:20:58.970
+criativa, como principalmente a cc0, a licença do ametil, licença do bsd, e a licença
+
+00:20:58.970 --> 00:21:07.170
+vivo, que é a gpl da free software foundation, então cada uma dessas licences daqui, ela é
+
+00:21:07.170 --> 00:21:15.210
+aberta, só que ela tem as suas condições, então vocês têm que procurar e entrar na documentação
+
+00:21:15.210 --> 00:21:21.730
+de cada uma delas para ver como elas funcionam, o que pode, o que não pode fazer, de modo
+
+00:21:21.730 --> 00:21:28.450
+geral, com a licença aberta, você está livre para compartilhar, criar, adaptar, enquanto isso
+
+00:21:28.450 --> 00:21:34.850
+foi o que eu falei para vocês, vocês precisam atribuir o crédito, a fonte dos dados, você deve
+
+00:21:34.850 --> 00:21:41.490
+manter geralmente a mesma licença e deve manter os dados abertos, não feitos dados que já
+
+00:21:41.490 --> 00:21:47.830
+são abertos, algumas fontes de dados então nesse contexto, redução de riscos de desastre,
+
+00:21:47.830 --> 00:21:53.670
+toda essa gestão do risco, principalmente do ocha das nossas unidas, então ele está
+
+00:21:53.670 --> 00:21:59.950
+um portal com ferramentas e serviços que vocês podem acessar, tanto para obter dados,
+
+00:21:59.950 --> 00:22:05.830
+principalmente a monetary data exchange, que é o HDX, mas uma série de outros serviços,
+
+00:22:05.830 --> 00:22:11.070
+inclusive o cobo-tubox, que é um formulário eletrônico para vocês utilizar em um campo,
+
+00:22:11.070 --> 00:22:19.690
+eu vou mostrar o final adiante, aqui é o HDX que eu comento anteriormente, vocês podem
+
+00:22:19.690 --> 00:22:26.570
+fazer busca também de acordo com a organização, proveadora dos dados, geralmente são dados
+
+00:22:26.570 --> 00:22:32.250
+humanitários, então vocês podem filtrar tanto por organização quanto por feição, então
+
+00:22:32.250 --> 00:22:37.890
+por exemplo quero obter dados de built, que são os edifícios, ou quero obter dados de
+
+00:22:37.890 --> 00:22:45.450
+vias, que vocês já hoje vocês podem fazer filtragem diretamente no portal e verificar se
+
+00:22:45.450 --> 00:22:52.310
+para o Brasil ou para o seu país tem os dados nessa plataforma, e são dados abertos a ser
+
+00:22:52.310 --> 00:23:00.570
+seus ao público, também o relief web normalmente no relief web são anunciados os eventos
+
+00:23:00.570 --> 00:23:06.130
+desastrosos, então os alertas também são em serem dos aqui quando há uma grande
+
+00:23:06.130 --> 00:23:16.490
+ocorrência de desastre, e o a ROT tem um ROT test manager que recentemente disponibilizou essa
+
+00:23:16.490 --> 00:23:22.370
+plataforma que a gente vai mostrar também a partir de media, eles incluiram um recurso em cada
+
+00:23:22.370 --> 00:23:28.890
+projeto lá que está na plataforma de mapeamento, eles incluiram um recurso muito bom, que eu achei
+
+00:23:28.890 --> 00:23:35.090
+que você pode escortar aquilo que foi mapeado naquele projeto, então por exemplo eu creo um projeto
+
+00:23:35.090 --> 00:23:42.650
+para o Vale Tacoariantes, né, Tacoariantes, eu posso depois de mapeamento, qualquer um inclusive pode
+
+00:23:42.650 --> 00:23:48.010
+depois de mapeamento, entrando na página do projeto, fazer exportação, então você pode fazer
+
+00:23:48.010 --> 00:23:55.330
+exportação de idifícios, da gelo localização de edifícios, de vias e de cor pusidos, bastante
+
+00:23:55.330 --> 00:24:01.970
+interessante também, e eu tenho deixado nos slide também o link para vocês acessarem cada página
+
+00:24:01.970 --> 00:24:08.490
+desses. Algumas fontes aqui no Brasil, relação também a RED, o próprio portal de dados abertos,
+
+00:24:08.490 --> 00:24:16.050
+vocês podem procurar pela palavra chave de isastes, no catálogo também de metadados da Indie, vocês
+
+00:24:16.050 --> 00:24:22.970
+podem procurar por palavras chaves e encontrar neus conjuntos de dados que já foram produzidos e que estão
+
+00:24:22.970 --> 00:24:31.250
+lá registrados na plataforma, o sistema integrado de informação de desastre, o S2D, do Ministério
+
+00:24:31.250 --> 00:24:39.330
+da Integração Regional, o Atlas Digital Disastre do Brasil, com a mapa interativo do Ministério do
+
+00:24:39.330 --> 00:24:46.930
+Desenvolvimento Regional, uma para a prevenção de desastre, tá aqui o endereço também, vocês podem depois
+
+00:24:46.930 --> 00:24:53.850
+consultar cada um deles. Esses foram os dados abertos em relação à RED, as principais fontes que eu considero,
+
+00:24:53.850 --> 00:24:59.970
+estão das internacionais quanto as nacionais. Agora entrando nos programas livros, para a gente não
+
+00:24:59.970 --> 00:25:07.650
+entender muito, eu vou mostrar bastante casos aqui do mapa Web, que é constrido com o Map.
+
+00:25:07.650 --> 00:25:16.250
+E o Map é uma plataforma para você, um online, para vocês criarem rapidamente mapas o Web e ela tem uma série de
+
+00:25:16.250 --> 00:25:21.410
+características muito interessantes, só contando um pouco da história desse projeto, uma história bastante
+
+00:25:21.410 --> 00:25:30.410
+imprível, ele vinha sendo desenvolvida pela comunidade do Opensite Map France, a comunidade dos
+
+00:25:30.410 --> 00:25:37.850
+mapadores do Opensite Map, lá da França, e recentemente, o governo francês adotou o projeto e está
+
+00:25:37.850 --> 00:25:51.420
+fazendo a porte tanto financeiro quanto pessoal, hoje em dia o principal desenvolvedor do Eumap, que é o Eurham, ele tem uma equipe
+
+00:25:51.420 --> 00:26:00.220
+de posão dele, então esse Eumap ele tem melhorado bastante, derdo ano passado, antigamente ele travava um pouco,
+
+00:26:00.220 --> 00:26:06.420
+ficava um pouco lento, mas hoje em dia ele já tem uma performance muito, muito melhor, porque ouvesse
+
+00:26:06.420 --> 00:26:12.580
+apoio o governo mental, nesse sentido eu preciso dizer também que é bastante importante que o governo,
+
+00:26:12.580 --> 00:26:18.700
+os governo no modo geral, apoem os projetos só para o teu livre, porque a partir deles você consegue
+
+00:26:18.700 --> 00:26:26.980
+fazer desenvolvimento muito mais rápido, você consegue com o apoio da comunidade desenvolver os programas de uma forma
+
+00:26:26.980 --> 00:26:37.740
+muito mais rápida, então aqui a rápida mente as características do Eumap, ele tem um código fonte aberto, ou seja, ele está disponível para você pegar e
+
+00:26:37.740 --> 00:26:48.700
+utilizar o seu próprio portal, fazer adaptação dele, ele tem um suporte multilínguo, ou seja, ele tem menis, já traduzidos, por exemplo, para o português,
+
+00:26:48.700 --> 00:27:01.020
+tem camada, trabalha com camadas estáticas e dinâmicas, nas camadas estáticas, o criador do Eumap, ou aquele que está editando o Eumap, pode fazer inserção de uma
+
+00:27:01.020 --> 00:27:10.900
+camada de dados que a pessoa já tenha, então por exemplo tem um aqui o CSV, eu tenho um de Audésium, eu consigo fazer importação para dentro do Eumap
+
+00:27:11.460 --> 00:27:24.860
+e camadas dinâmicas, o que seria essas camadas dinâmicas, você tem pequenas consultas que você coloca na camada, que são consultas da OVPES, da PI OVPES, que faz a consulta
+
+00:27:24.860 --> 00:27:33.020
+diretamente dos dados do pensitimento para aquela área, então eu posso criar uma camada automática para mostrar as colas, eu posso criar uma
+
+00:27:33.020 --> 00:27:38.460
+camada automática dinâmica para mostrar a força saúde, hospitais, etc.
+
+00:27:38.460 --> 00:27:47.140
+Ele permite a personalização dos ícones e das etiquetas de modo geral, inclusive para você colocar formatação, você consegue colocar até
+
+00:27:47.140 --> 00:27:57.900
+figuras e fotografias, vídeos dentro da etiqueta do ponto, a personalização do fundo, ele trabalha com serviços já os
+
+00:27:57.900 --> 00:28:07.260
+espaciais, o WMTS e o TMS, importação de dados em lote, já falei que aquela questão de você já tem conjunto de dados e consegui
+
+00:28:07.260 --> 00:28:18.450
+importar para dentro do programa, ele permite exportação de camadas escolhidas por você ou do mapa todo, ou seja você pode
+
+00:28:18.450 --> 00:28:27.850
+colocar o mapa completo, por exemplo, ele controla o IMEP, você é chão interessante, você pode fazer exportação de todas as camadas para o seu próprio
+
+00:28:27.850 --> 00:28:35.660
+computador, e ele também permite a colonagem de projetos, ou seja, se você criar um projeto, vamos se colocar um projeto onde é
+
+00:28:35.660 --> 00:28:44.460
+terminada a cidade, porque é projeto del serpo, eu não preciso recomeçar do zero, seu corpo é que ele não dá uma tradicidade, eu posso utilizar
+
+00:28:44.460 --> 00:28:56.260
+uma carcaça dele fazendo a colonagem de projetos, basicamente você vai colocar no botão, e ele vai reproduzir, repetir toda aquela estrutura no outro
+
+00:28:56.260 --> 00:29:05.520
+IMEP, e aí você vai fazer só o ajuste, a desinformação está dentro dele, você não precisa começar tudo do zero, de novo,
+
+00:29:05.520 --> 00:29:17.960
+a importação do mapa em página do web, ou seja, ele permite que você faça embed, você vai embutir o mapa dentro da página, isso vou mostrar no exemplo
+
+00:29:17.960 --> 00:29:28.580
+de antes, e ele também permite, também, algo muito interessante, que você tem a pequena equipes editores, então, se as pessoas já tiveram conta do
+
+00:29:28.580 --> 00:29:40.100
+projeto, você consegue criar grupos editores daquele IMEP, ou seja, você pode criar tanto um IMEP de edição pública quanto o IMEP fechado,
+
+00:29:40.100 --> 00:29:48.630
+em que você só tenha um grupo de pessoas alterando aquele mapa, que seria as equipes editores, alguns exemplos...
+
+00:29:48.630 --> 00:29:51.630
+Então, naquel, só pra te avisar aqui do horário, tá?
+
+00:29:51.630 --> 00:30:03.230
+Eu vou correr aqui, alguns exemplos de IMEP nesse contexto da redução de risco de desastre, esse daqui foi o IMEP elaborado na época do
+
+00:30:03.230 --> 00:30:17.700
+Cyclone Kennedy, em Moçambito 2019, e ele mostra tanto as tarefas, essa área mais azul aqui no centro, quanto os raios, com a velocidade do vento,
+
+00:30:17.700 --> 00:30:34.280
+do Cyclone naquela região, esse outro IMEP, ele atendeu a ação em relação a terremoto de Marrocos, em May 23, também, esse daqui ele mostra os projetos de
+
+00:30:34.280 --> 00:30:47.540
+mapeamento que estavam sendo realizados pela ROT, e ele foi elaborado pelo Sânne, o Sânne Colco-Chester. Aqui, o mapa dos prédios é interessante, porque esse daqui ele mostra os prédios em São Francisco,
+
+00:30:47.540 --> 00:30:58.830
+que tem seguro contra terremotos, também pode ser uma informação importante para o público, o IMEP já na área de saúde, com o rastramento dos casos de Ebola,
+
+00:30:58.830 --> 00:31:13.830
+na África, em 2014, todos eles estão com o link pra vocês visitarem o IMEP, como vocês explorarem na cada mapa, aqui, o mapa do Jocado de Vacinação contra a COVID-19, na República Democrática do Congo, na África,
+
+00:31:13.830 --> 00:31:38.890
+então, o Jocado de Vacinação também bastante importante, o mapa dos casos de COVID também nos municípios da Guatemala, em junos do 2020, e, além do IMEP, que é essa plataforma que vocês montam rapidamente em o WebMep, existe o teste manage, que é um programa que também tem um socódio do Fonte aberto,
+
+00:31:38.890 --> 00:31:50.890
+está no link to on, aqui tem um link para ele e o link para a página link do projeto, e ele tem sido utilizado como gestor de tarefas para várias entidades,
+
+00:31:50.890 --> 00:32:07.890
+então a própria HOT tem o TITUASEM test que manage, que utiliza sinúcleo de gestor de tarefas, a plataforma HOT test que manage, qual seria a diferença entre elas, principalmente no TITUASEM, tem sido utilizado como o próprio nome de esprancinánea,
+
+00:32:07.890 --> 00:32:16.890
+HOT test que manage, já seria mais uma plataforma para as ações durante os desastres, vamos dizer assim,
+
+00:32:16.890 --> 00:32:30.890
+mas se em MEP também utiliza test que manage no seu núcleo e um projeto também interessante, que não tem a ver com o grande desastro, mas tem a ver com a sensibilidade, perigo, risco, que é o open,
+
+00:32:30.890 --> 00:32:47.890
+sai de oO alfos que também utiliza o teste manage, e qual é a vontade de utilizar essa plataforma, a gente vai mostrar a partir de metia, ela tem um controle automático que evita que dois mapeadores estejam uma penda mesma a área,
+
+00:32:47.890 --> 00:32:59.890
+então quando alguém entrar no quadrado desses, no quadrículo, ele fecha pros demais participantes do mapeamento, então nesse controle apenas uma pessoa mapei em cada quadrado desses,
+
+00:32:59.890 --> 00:33:11.920
+além disso você promove a homogenização do mapeamento, porque tem uma série de regras que são colocadas com os mapeadores antes, desde começar a mapear, e aí você consegue ter,
+
+00:33:11.920 --> 00:33:29.690
+ou espera que a gente tenha homogenização desses dados que são no serem dos na base, ainda no software livre, no software livre, eu apresento o POI MEP, o POI MEP ele tem uma categoria que é só sobre desastres,
+
+00:33:29.690 --> 00:33:39.690
+então se vocês tiverem curiosidades também, vocês podem acessar, e aqui no roto ele mostra como eles são mapeados no próprio opinste de metia,
+
+00:33:39.690 --> 00:33:53.750
+então clicando no ponto quando vocês forem explorar o mapa ele mostra um roto já com a feição, com o rótulo que está lá mapeado no opinste de metia, como os software de campo são vários software que podem ser utilizados,
+
+00:33:53.750 --> 00:34:05.850
+mas hoje está que idores, um é o oisma porque ele tem essa navegação offline, principalmente, quando você precisa fazer ações de seu cor no campo, em muitas vezes nas áreas de amotas,
+
+00:34:05.850 --> 00:34:22.850
+a gente não tem cobertura de dados, já os passeais, em palatafomas proprietários, então o oisma de como ele trabalha com dados do opinste de metia, que tem a sua branjecia global, e ele tem essa característica de poder fazer navegação offline,
+
+00:34:22.850 --> 00:34:43.850
+ele é bastante importante nas ações de resgate, por exemplo, essa navegação offline para quem não conhece significa o seguinte, se vocês veem que para o campo, numa região que tem baixo, senão de internet, ou nenhum sinal você pode baixar o mapa, onde você estiver no laboratório, no escritório,
+
+00:34:43.850 --> 00:35:00.850
+e você vai para o campo e acesse esse mapa, a navegação do mapa, sem necessidade de ligar o Wi-Fi, sem necessidade de estar conectado com a internet, apenas com a antena do GPS, você consegue fazer navegação nele,
+
+00:35:00.850 --> 00:35:14.070
+e tem outros recursos como criação de rotas, marcadores, a busca de pontos de interesse, a propriedição de feções, diretamente no obstetimeta através dele, também bastante recursos,
+
+00:35:14.070 --> 00:35:30.070
+o outro solto é de campo, para utilizar, você pode utilizar tanto no navegador Web quanto, no celular diretamente no aplicativo como colégio, é um inquietro como tu box, que também é uma plataforma bastante robusta,
+
+00:35:30.070 --> 00:35:58.420
+você pode criar formulários eletrônicos e levar o formulário eletrônico na palma da sua mão diretamente por campo para fazer uma permanente, ele tem a contagratuíta, todos esses aqui, o ojmo de ioequeto, eles têm contagratuíta e contapaga, sendo que a contapaga oferece mais recursos ainda, mas com a contagratuíta já satisfaz a maior parte das necessidades das pessoas, já vou me caminando para o final,
+
+00:35:58.420 --> 00:36:27.490
+a armazenamento das imagens abertas, o grande exemplo é o OpenAeromap, ou seja, vocês podem subir imagens para esse servidor e aí você é transformado num serviço de alespacial, de tais, de raster, melhor dizendo, e você pode subir tanto em mais satélites quanto fotografia aérea, imagens de modo geral, e essas imagens são acessadas depois pelas aplicações,
+
+00:36:27.490 --> 00:36:56.520
+por isso todo caso que eu quero mostrar vocês o primeiro foi o mapeamento que nós realizamos no Rio Grande Sul, o Mepa do Desastre, então esse o Mepa que o primeiro tinha, acho que tem ainda a taladiponíme, as camadas de hidrografia, da região afetada, na época o jocar de abastecimento de água potável, que são esses continhos aqui próximo a porta-legre, e o índice de imagens do OpenAeromap, então as imagens que tinham aqui, no OpenAeromap,
+
+00:36:56.520 --> 00:37:06.520
+na época do Desastre do Brançu, a gente também colocou o índice aqui com o índice, nessa pessoa clicar no colígono, ela cessava lá a página da imagem,
+
+00:37:06.520 --> 00:37:25.740
+também ainda nesse mapeamento no Brançu, nós tivemos ainda, estamos tendo um trabalho bastante especial do Fernand Trebean, Fernand Trebean, ele é uma piador do OpenStateMepo Brasil, e do OpenStateMepo Rio Grande Sul, e ele mapeou Nói O Mepo, as redes destruidas,
+
+00:37:25.740 --> 00:37:40.740
+na verdade é mapeou Nói O Mepo, as redes destruidas ou totalmente bloqueadas, e são utilizadas as essas duas etiquetas que eu vou deixar para vocês, e detalhe, vocês podem ainda associar ao entrada na oitidata,
+
+00:37:40.740 --> 00:37:49.740
+então bastante interessante também para essa parte de documentação, e importante dizer que através dele vocês podem ver a diferença também,
+
+00:37:49.740 --> 00:37:59.740
+aqui é a situação de ontem, na verdade que eu fiz a captura dessa tela, ctm 24, a situação das vezes na mesma região, e maio,
+
+00:37:59.740 --> 00:38:12.740
+e maio 24, que foi a fase mais crítica do desastre, então maio, ctm, com todo esse mapeamento do Fernand, ele se queixou de duas coisas principalmente,
+
+00:38:12.740 --> 00:38:21.740
+da ocorrência de muitas fequenílias, então ele tinha que ficar fazendo verificação de tudo que chegavam, e tudo que ele via na internet,
+
+00:38:21.740 --> 00:38:28.740
+tinha que haver ficado com outras fontes para ver se era fequeníuso ou não, e a outra reclamação que ele fez foi dessa encuherência dos dados,
+
+00:38:28.740 --> 00:38:38.740
+que a professora Fabiana já falou, ou seja, os próprios dados do estado Rio Grande Sul não eram coerentes, então as vezes tinha uma vi que estava dada como aberta,
+
+00:38:38.740 --> 00:38:47.740
+e ela estava fechada, ou vice-versa, o estado dizia que havia estar fechada, mas ela estava aberta, teve até o ocorrência de um grande engarrafamento,
+
+00:38:47.740 --> 00:38:55.740
+porque indicou o estado onde qualquer uma vi estava liberada, ela não estava, e a gerou um grande engarrafamento na época,
+
+00:38:55.740 --> 00:39:05.740
+ainda sobre o estúdio de casma, pe amendo no Gran Sul, desse evento desse ano, foi desenvolvedo também um serviço de filtros,
+
+00:39:05.740 --> 00:39:19.740
+o WFS, pelo mapeador Servo Irraminar, o Servo Irramar Elenho Francês, mas já recejo no Brasil há muitos anos, e aí ele criou essa entrada aqui no georquesta,
+
+00:39:19.740 --> 00:39:32.130
+e aí podem ser baixadas, as camadas temáticas são três camadas temáticas, diariamente atualizadas, e a partir dos arquivos, o accent.pb, do georfabric,
+
+00:39:32.130 --> 00:39:40.800
+então bastante interessante também se o curso tem um link ali para vocês encontrar, o segundo estúdio de casa já estou terminando,
+
+00:39:40.800 --> 00:39:47.800
+é só de uma p-meida em infraestrutura para a redução de riscos de desas, com isso do nosso projeto, a distenção no ano passado,
+
+00:39:47.800 --> 00:39:55.800
+no meu peso a pejorta, a gente está testando essa metodologia, que é justamente criar o map em que já tem as informações,
+
+00:39:55.800 --> 00:40:03.800
+ou seja, que a gente não precisa passar pelo desastre para coletar os dados, que a gente já tenha os principais dados,
+
+00:40:03.800 --> 00:40:12.800
+coletados antes que aconteça o desastre, então por exemplo, localização de escolas, pode saúde, as próprias áreas de risco,
+
+00:40:12.800 --> 00:40:20.570
+tudo isso pode ser colocado no iomé, aqui é só uma visão dessa de uma das áreas de interesse que nós temos,
+
+00:40:20.570 --> 00:40:27.570
+são 7 áreas de interesse, uma delas no editor Jorge, então isso daqui é o jardim atlântico, que fica na barra de marcar,
+
+00:40:27.570 --> 00:40:37.820
+e se vocês puderem reparar é um grande lotiamento, vocês vêm aqui pela grade do lotiamento, e toda essa parte que está com mancha rosa,
+
+00:40:37.820 --> 00:40:46.820
+são os edifícios foram mapados, ou seja, ainda falta mapia bastante, nessas áreas aqui, que são vazias, de modo geral,
+
+00:41:16.820 --> 00:41:24.820
+e a gente vai ser conseguido certificado às vezes por ano, e tem o próprio curso do iomépis Lanier Hub,
+
+00:41:24.820 --> 00:41:33.820
+também ligado ao NMAPS, tem um grupo ioméppers, que são os mapiadores, dar nas suas unidas, e tem dois cursos,
+
+00:41:33.820 --> 00:41:40.820
+fundamentos do SM, que não costumam muito bons, os ídios de 30 horas, e o SM é lançado também muito bom,
+
+00:41:40.820 --> 00:41:47.820
+e isso não é mais sobrevalidação, então mostras os aplicativos que vocês podem utilizar para a validação dos dados,
+
+00:41:47.820 --> 00:41:56.820
+foram mapeados no pensatimento, ambos os cursos são 100% online, de auto aprendizado, e do ioméps também tem um certificado
+
+00:41:56.820 --> 00:42:03.820
+mediante a realização das atividades, a educação da biografia, muito obrigada.
